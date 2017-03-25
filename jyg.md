@@ -6,12 +6,12 @@
 
 **发现有效网址，赶快收藏备用，推广给需要的朋友使用！**
 
-[动态网入口](https://ee33.jdao.tk/747/d)|
+[动态网入口](https://ee33.jdao.tk/947/d)|
 
-[动态网入口](https://ee33.jdao.tk/494/d)|
+[动态网入口](https://ee33.jdao.tk/424/d)|
  
 
- [三退入口](https://ee33.jdao.tk/8/479)  |  
+ [三退入口](https://ee33.jdao.tk/8/4749)  |  
 
 [聚缘阁代理安卓版下载](https://github.com/hao369/a/raw/master/j.apk)
 
