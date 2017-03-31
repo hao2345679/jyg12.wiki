@@ -8,7 +8,7 @@
 
 [动态网入口](http://sj8.de33.ml/27/52d)|
 
-[翻墙入口](https://ee33.jdao.tk/6443)
+[翻墙入口](http://tiao.zyd9.ga/6443)
  
  [三退入口](http://sj8.de33.ml/8/39)  | 
 
