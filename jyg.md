@@ -14,7 +14,7 @@
 
  
 
-[聚缘阁代理安卓版下载](https://github.com/hao369/a/raw/master/j.apk)
+
 
 本站域名：https://x.co/hao369
 
