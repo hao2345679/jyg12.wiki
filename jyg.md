@@ -18,7 +18,7 @@
 [翻墙入口](http://tz88.r4ee.ml/)
 
 
-[翻墙入口](http:/tz88.r4ee.ml/)
+[翻墙入口](http:/sj99.r4ee.ml/)
 
 
 [无界网络](http:/tz88.r4ee.ml/2)
