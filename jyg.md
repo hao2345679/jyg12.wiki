@@ -15,17 +15,17 @@
 
  
 
-[翻墙入口](http://tz88.ha78.cf/599)
+[翻墙入口](http://tz88.r4ee.ml/)
 
 
-[翻墙入口](http:/tz88.ha78.cf/368)
+[翻墙入口](http:/tz88.r4ee.ml/)
 
 
-[无界网络](http:/jt8.fei99.ml/2)
+[无界网络](http:/tz88.r4ee.ml/2)
 
 
 
-[三退入口](http://tz88.ha78.cf/8/987)
+[三退入口](http://tz88.r4ee.ml/8)
 
 [SSL入口](http://369.tcc7.ml/abc)
 
