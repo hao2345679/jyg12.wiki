@@ -1,22 +1,46 @@
 
+![](https://raw.githubusercontent.com/juyuange9/jygtv6/master/jyg.jpg)
+![](https://raw.githubusercontent.com/juyuange9/jygtv6/master/150.png)
 ### 轻松翻墙，从聚缘阁开始！
 
-*** 
-## 加密代理
+请推荐给需要的朋友使用，谢谢！
 
-**发现有效网址，赶快收藏备用，推广给需要的朋友使用！**
+以前访问过本站，请清除浏览器的缓存，再点击。。。
 
-[动态网入口](http://tz88.ha78.cf/2311/58)|
+全天24小时维护，更新。。。
 
-[翻墙入口](http://tz88.ha78.cf/3388)
+--------------------------------------
+
+**◆高速入口◆**
+
  
- [三退入口](http://tz88.ha78.cf/8/699)  | 
 
- 
-
+[翻墙入口](http://tz88.ha78.cf/599)
 
 
-本站域名：https://x.co/hao369
+[翻墙入口](http:/tz88.ha78.cf/368)
+
+
+[无界网络](http:/jt8.fei99.ml/2)
+
+
+
+[三退入口](http://tz88.ha78.cf/8/987)
+
+[SSL入口](http://369.tcc7.ml/abc)
+
+[SSL入口](http://369.tcc7.ml/abc/1)
+
+
+
+***
+
+
+
+本站固定域名
+[https://x.co/hao369](https://x.co/hao369)
+
+
 
 
 
