@@ -27,19 +27,25 @@
 
 [三退入口](http://tz88.r4ee.ml/8)
 
-[SSL入口](http://369.tcc7.ml/abc)
+[聚缘阁](http://jhao.36mh.gq/home) | 
 
-[SSL入口](http://369.tcc7.ml/abc/1)
+[聚缘阁视频网](http://jhao.36mh.gq/tv)
 
+
+
+***
+**聚缘阁**
+
+ [海外禁歌](http://jhao.36mh.gq/home/t-22-27)|[九评共产党](http://jhao.36mh.gq/home/t-22-1) 
+
+ [天下奇书](http://jhao.36mh.gq/home/t-13-48)  |[江泽民卖国](http://jhao.36mh.gq/home/t-22-13)
+
+
+
+ [六四视频](http://jhao.36mh.gq/home/t-22-28)  |[风雨天地行](http://jhao.36mh.gq/home/t-22-2)
 
 
 ***
-
-***
-**聚缘阁视频**
-
- [九评共产党](http://jhao.9958.cf/home/t-22-1)  |[海外禁歌](http://jhao.9958.cf/home/t-22-27)
-
 
 本站固定域名
 [https://x.co/hao369](https://x.co/hao369)
