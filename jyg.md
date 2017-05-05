@@ -7,29 +7,21 @@
 
 以前访问过本站，请清除浏览器的缓存，再点击。。。
 
-全天24小时维护，更新。。。
+
+[聚缘阁代理安卓版](https://github.com/hao369/a/raw/master/jyg409.apk)
 
 --------------------------------------
 
 **◆高速入口◆**
 
- 
+ [动态网](http://tz88.yuan1.cf/)  |[手机版](http://tz88.yuan1.cf/1/455)
 
-[翻墙入口](http://tz88.r4ee.ml/)
+[退党网](http://tz88.yuan1.cf/8/987)  |[明慧网](http://tz88.yuan1.cf/3/kk)
 
-
-[翻墙入口](http:/sj99.r4ee.ml/)
-
-
-[无界网络](http:/tz88.r4ee.ml/2)
+[大纪元](http://tz88.yuan1.cf/7/4) |[新唐人](http://tz88.yuan1.cf/5) 
 
 
-
-[三退入口](http://tz88.r4ee.ml/8)
-
-[聚缘阁](http://jhao.36mh.gq/home) | 
-
-[聚缘阁视频网](http://jhao.36mh.gq/tv)
+[聚缘阁](http://jhao.36mh.gq/home) | [聚缘阁视频网](http://jhao.36mh.gq/tv)
 
 
 
@@ -44,13 +36,13 @@
 
  [六四视频](http://jhao.36mh.gq/home/t-22-28)  |[风雨天地行](http://jhao.36mh.gq/home/t-22-2)
 
-
 ***
 
-本站固定域名
+本网页已经被uc屏障，如果想手机uc上使用代理，请使用以下镜像
+
 [https://x.co/hao369](https://x.co/hao369)
 
 
-
+本站固定域名https://git.io/jyg10
 
 
