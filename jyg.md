@@ -18,14 +18,14 @@
 
 **◆高速入口◆**
 
- [动态网](http://vcd2.haojg.info/4828)  |[手机版](http://vcd2.haojg.info/1/38241)
+ [动态网](https://hao123.vxsza3.ml/?hao123)  |[手机版](https://hao123.vxsza3.ml/1/21241)
 
-[退党网](http://vcd2.haojg.info/8/94299487)  |[明慧网](http://vcd2.haojg.info/3/42u254hk)
+[退党网](https://hao123.vxsza3.ml/8/765)  |[明慧网](https://hao123.vxsza3.ml/3/876)
 
-[大纪元](http://vcd2.haojg.info/7/42657r) |[新唐人](http://vcd2.haojg.info/5/582je3) 
+[大纪元](https://hao123.vxsza3.ml/7/658) |[新唐人](https://hao123.vxsza3.ml/5/321) 
 
 
-[看中国](http://vcd2.haojg.info/11)  |[希望之星](http://vcd2.haojg.info/9/3841)
+[看中国](https://hao123.vxsza3.ml/11)  |[希望之星](https://hao123.vxsza3.ml/9/3824)
 
 
 [聚缘阁](http://jhao.36mh.gq/blog9) | [聚缘阁视频网](http://jhao.36mh.gq/tv)
