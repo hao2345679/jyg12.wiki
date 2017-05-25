@@ -10,22 +10,22 @@
 
 以前访问过本站，请清除浏览器的缓存，再点击。。。
 
-[【视频】法轮大法纽约万人交流会 创始人亲临讲法](http://jhao.36mh.gq/blog9/t-2-79)
+[新增视频--大法神奇故事](http://jhao.36mh.gq/blog9/t-22-40)
 
-[聚缘阁代理安卓版](https://github.com/hao369/a/raw/master/jyg409.apk)
+[聚缘阁代理安卓版](https://github.com/hao369/a/raw/master/jyg409.apk)![](https://raw.githubusercontent.com/jtup/hao/master/j2.gif)
 
 --------------------------------------
 
 **◆高速入口◆**
 
- [动态网](https://hao123.vxsza3.ml/?hao123)  |[手机版](https://hao123.vxsza3.ml/1/21241)
+ [动态网](https://e99e.zgsfd2.ml/?jyg)  |[手机版](https://e99e.zgsfd2.ml/1/657)
 
-[退党网](https://hao123.vxsza3.ml/8/765)  |[明慧网](https://hao123.vxsza3.ml/3/876)
+[退党网](https://e99e.zgsfd2.ml/8/789)  |[明慧网](https://e99e.zgsfd2.ml/3/123)
 
-[大纪元](https://hao123.vxsza3.ml/7/658) |[新唐人](https://hao123.vxsza3.ml/5/321) 
+[大纪元](https://e99e.zgsfd2.ml/7/687) |[新唐人](https://e99e.zgsfd2.ml/5/687) 
 
 
-[看中国](https://hao123.vxsza3.ml/11)  |[希望之星](https://hao123.vxsza3.ml/9/3824)
+[看中国](https://e99e.zgsfd2.ml/121)  |[希望之星](https://e99e.zgsfd2.ml/9/384)
 
 
 [聚缘阁](http://jhao.36mh.gq/blog9) | [聚缘阁视频网](http://jhao.36mh.gq/tv)
@@ -34,6 +34,8 @@
 
 ***
 **聚缘阁**
+
+ [大法神奇故事](http://jhao.36mh.gq/blog9/t-22-40)![](https://raw.githubusercontent.com/jtup/hao/master/05bb85add6d9444c7aa6948343b04cd5.gif)
 
  [海外禁歌](http://jhao.36mh.gq/blog9/t-22-27)|[九评共产党](http://jhao.36mh.gq/blog9/t-22-1) 
 
