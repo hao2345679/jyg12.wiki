@@ -18,14 +18,8 @@
 
 **◆高速入口◆**
 
- [动态网](http://jyghao.xhdy3.ga)  |[手机版](https://e99e.zgsfd2.ml/1/657)
+ [动态网](http://jyghao.xhdy3.ga)  |[明慧网](http://jyghao.xhdy3.ga/mh)
 
-[退党网](https://e99e.zgsfd2.ml/8/789)  |[明慧网](https://e99e.zgsfd2.ml/3/123)
-
-[大纪元](https://e99e.zgsfd2.ml/7/687) |[新唐人](https://e99e.zgsfd2.ml/5/687) 
-
-
-[看中国](https://e99e.zgsfd2.ml/121)  |[希望之星](https://e99e.zgsfd2.ml/9/384)
 
 
 [聚缘阁](http://jhao.36mh.gq/blog9) | [聚缘阁视频网](http://jhao.36mh.gq/tv)
