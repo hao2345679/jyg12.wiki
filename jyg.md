@@ -18,7 +18,7 @@
 
 **◆高速入口◆**
 
- [动态网](https://e99e.zgsfd2.ml/?jyg)  |[手机版](https://e99e.zgsfd2.ml/1/657)
+ [动态网](http://jyghao.xhdy3.ga)  |[手机版](https://e99e.zgsfd2.ml/1/657)
 
 [退党网](https://e99e.zgsfd2.ml/8/789)  |[明慧网](https://e99e.zgsfd2.ml/3/123)
 
