@@ -22,7 +22,7 @@
 
 
 
-[聚缘阁](http://jyg.sfgb4.cf/jyg) | [聚缘阁视频网](http://jyg.sfgb4.cf/djy)
+[聚缘阁](http://jyg.sfgb4.cf/jyg) | [大纪元](http://jyg.sfgb4.cf/djy)
 
 
 
