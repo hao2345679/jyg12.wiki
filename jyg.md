@@ -22,7 +22,7 @@
 
 
 
-[聚缘阁](http://jhao.36mh.gq/blog9) | [聚缘阁视频网](http://jhao.36mh.gq/tv)
+[聚缘阁](http://jyg.sfgb4.cf/jyg) | [聚缘阁视频网](http://jyg.sfgb4.cf/djy)
 
 
 
