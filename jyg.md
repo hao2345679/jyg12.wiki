@@ -10,7 +10,7 @@
 
 以前访问过本站，请清除浏览器的缓存，再点击。。。
 
-[结束一党专政，建设民主中国，拒绝遗忘，六四视频。。。](http://hao123.dhjl3.ga/64)
+[大法神奇故事](http://hao123.dhjl3.ga/64)
 
 [聚缘阁代理安卓版](https://github.com/hao369/a/raw/master/jyg409.apk)![](https://raw.githubusercontent.com/jtup/hao/master/j2.gif)
 
