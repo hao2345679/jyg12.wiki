@@ -24,7 +24,7 @@
 
 [聚缘阁](http://jyg.sfgb4.cf/jyg) | [大纪元](http://jyg.sfgb4.cf/djy)
 
-[禁书网](http://33q.bnhe4.cf/jsw/) |[新唐人](http://2477.zthu0.ml/xtr/) 
+[禁书网](http8.fei99.tk/16) |[新唐人](http8.fei99.tk/5) 
 
 
 ***
