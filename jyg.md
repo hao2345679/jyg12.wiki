@@ -18,7 +18,7 @@
 
 **◆高速入口◆**
 
- [动态网](http://jyghao.xhdy3.ga)  |[明慧网](http://jyghao.xhdy3.ga/mh)
+ [动态网](http://s4.ethk2.ga)  |[明慧网](http://s4.ethk2.ga/mh)
 
 
 
