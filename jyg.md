@@ -10,6 +10,8 @@
 
 以前访问过本站，请清除浏览器的缓存，再点击。。。
 
+[聚缘阁代理论坛](https://github.com/ju99/e/wiki)
+
 [聚缘阁代理论坛](http://hao123.dhjl3.ga/64)
 
 [聚缘阁代理安卓版](https://github.com/hao369/a/raw/master/jyg409.apk)![](https://raw.githubusercontent.com/jtup/hao/master/j2.gif)
