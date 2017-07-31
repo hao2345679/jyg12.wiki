@@ -20,13 +20,13 @@
 
 **◆高速入口◆**
 
- [动态网](http://s4.ethk2.ga)  |[明慧网](http://s4.ethk2.ga/mh)
+ [动态网](https://s4.ethk2.ga)  |[明慧网](https://s4.ethk2.ga/mh)
 
 
 
-[聚缘阁](http://jyg.sfgb4.cf/jyg) | [大纪元](http://jyg.sfgb4.cf/djy)
+[聚缘阁](https://jyg.sfgb4.cf/jyg) | [大纪元](https://jyg.sfgb4.cf/djy)
 
-[禁书网](http://http8.fei99.tk/16) |[新唐人](http://http8.fei99.tk/5) 
+[禁书网](https://http8.fei99.tk/16) |[新唐人](https://http8.fei99.tk/5) 
 
 
 ***
