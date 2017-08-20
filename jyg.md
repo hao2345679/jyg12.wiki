@@ -20,15 +20,15 @@
 
 **◆高速入口◆**
 
- [动态网](https://s4.ethk2.ga)  |[明慧网](https://s4.ethk2.ga/mh)
+ [动态网](http://jt99.udgl2.ga)  |[明慧网](http://jt99.udgl2.ga/3)
 
 
 
-[聚缘阁](http://jyg.thjk0.tk/jyg) | [大纪元](http://jyg.thjk0.tk/djy)
+[聚缘阁](http://jyg.thjk0.tk/jyg) | [大纪元](http://jt99.udgl2.ga/7)
 
-[禁书网](https://http8.fei99.tk/16) |[新唐人](https://http8.fei99.tk/5) 
+[禁书网](http://jt99.udgl2.ga/16) |[新唐人](http://jt99.udgl2.ga/5) 
 
-[退党网](https://http8.fei99.tk/8)  |[看中国](https://http8.fei99.tk/11)
+[退党网](http://jt99.udgl2.ga/8)  |[看中国](http://jt99.udgl2.ga/11)
 
 
 ***
