@@ -28,6 +28,8 @@
 
 [禁书网](https://http8.fei99.tk/16) |[新唐人](https://http8.fei99.tk/5) 
 
+[退党网](https://http8.fei99.tk/8)  |[看中国](https://http8.fei99.tk/11)
+
 
 ***
 
