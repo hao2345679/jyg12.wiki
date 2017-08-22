@@ -20,7 +20,7 @@
 
 **◆高速入口◆**
 
- [动态网](http://jt99.udgl2.ga)  |[明慧网](http://jt99.udgl2.ga/3)
+ [动态网](http://d99.noy.li/dtw/)  |[明慧网](http://jt99.udgl2.ga/3)
 
 
 
