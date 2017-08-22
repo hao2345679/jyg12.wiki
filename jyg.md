@@ -24,11 +24,7 @@
 
 
 
-[聚缘阁](http://jyg.thjk0.tk/jyg) | [大纪元](http://jt99.udgl2.ga/7)
 
-[禁书网](http://jt99.udgl2.ga/16) |[新唐人](http://jt99.udgl2.ga/5) 
-
-[退党网](http://jt99.udgl2.ga/8)  |[看中国](http://jt99.udgl2.ga/11)
 
 
 ***
