@@ -22,6 +22,7 @@
 
  [动态网](http://d99.noy.li/dtw/)  
 
+ [新唐人](http://xtr.vklds2.ga/xtr/)  
 
 
 
