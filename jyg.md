@@ -14,7 +14,7 @@
 
 [聚缘阁代理论坛](http://b32.flhr4.cf/bbs/)
 
-[聚缘阁代理安卓版](https://github.com/hao369/a/raw/master/jyg409.apk)![](https://raw.githubusercontent.com/jtup/hao/master/j2.gif)
+[聚缘阁代理安卓版20170803](https://github.com/hao369/a/raw/master/jyg2017082301.apk)![](https://raw.githubusercontent.com/jtup/hao/master/j2.gif)
 
 --------------------------------------
 
