@@ -24,6 +24,7 @@
 
  [新唐人](http://xtr.vklds2.ga/xtr/)  
 
+ [新唐人](http://xtr.vklds2.ga/abl/)  
 
 
 
