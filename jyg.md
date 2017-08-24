@@ -12,7 +12,7 @@
 
 [聚缘阁代理论坛](https://github.com/ju99/e/wiki)
 
-[聚缘阁代理论坛](http://bb4.ogks4.gq/bbs/)
+[聚缘阁代理论坛](http://jyg.zljg0.ml/bbs/)
 
 [聚缘阁代理安卓版201708023](https://github.com/hao369/a/raw/master/jyg2017082301.apk)![](https://raw.githubusercontent.com/jtup/hao/master/j2.gif)
 
