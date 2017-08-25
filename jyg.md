@@ -8,13 +8,13 @@
 
 请推荐给需要的朋友使用，谢谢！
 
-聚缘阁代理安卓版已经更新，请赶快下载2017/8/24/
+聚缘阁代理安卓版已经更新，请赶快下载2017/8/25/
 
 [聚缘阁代理论坛](https://github.com/ju99/e/wiki)
 
 [聚缘阁代理论坛](http://jyg.zljg0.ml/bbs/)
 
-[聚缘阁代理安卓版201708023](https://github.com/hao369/a/raw/master/jyg2017082301.apk)![](https://raw.githubusercontent.com/jtup/hao/master/j2.gif)
+[聚缘阁代理安卓版201708024](https://github.com/hao369/a/raw/master/jygV2.2.2017082401.apk)![](https://raw.githubusercontent.com/jtup/hao/master/j2.gif)
 
 --------------------------------------
 
