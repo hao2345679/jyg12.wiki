@@ -19,8 +19,9 @@
 --------------------------------------
 
 **◆高速入口◆**
+ [新唐人网络高速直播](http://xtr.vklds2.ga/jyg/)  
 
- [动态网](http://d99.noy.li/dtw/)  
+[动态网](http://d99.noy.li/dtw/)  
 
  [新唐人](http://xtr.vklds2.ga/xtr/)  
 
@@ -31,6 +32,8 @@
 [看中国](http://xtr.vklds2.ga/kzg/) 
  
 [禁书网](http://xtr.vklds2.ga/jsw/)  
+
+[明慧网](http://xtr.vklds2.ga/mhw/)  
 
 
 
