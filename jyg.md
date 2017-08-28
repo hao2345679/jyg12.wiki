@@ -26,7 +26,13 @@
 
  [阿波罗](http://xtr.vklds2.ga/abl/)  
 
- [大纪元](http://djy.zljg0.ml/djy/)  
+ [大纪元](http://djy.zljg0.ml/djy/)
+
+[看中国](http://xtr.vklds2.ga/kzg/) 
+ 
+[禁书网](http://xtr.vklds2.ga/jsw/)  
+
+
 
 
 
