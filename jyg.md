@@ -28,7 +28,7 @@
 
  [阿波罗](http://xtr.vklds2.ga/abl/)  
 
- [大纪元](http://djy.zljg0.ml/djy/)
+ [大纪元](http://xtr.vklds2.ga/djy)
 
 [看中国](http://xtr.vklds2.ga/kzg/) 
  
