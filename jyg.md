@@ -19,26 +19,9 @@
 --------------------------------------
 
 **◆高速入口◆**
-
- [新唐人网络高速直播](http://xtr.vklds2.ga/jyg/)  
+代理在升级中，请使用临时通道翻墙。
 
 [动态网](http://d99.noy.li/dtw/)  
-
- [新唐人](http://xtr.vklds2.ga/xtr/)  
-
- [阿波罗](http://xtr.vklds2.ga/abl/)  
-
- [大纪元](http://xtr.vklds2.ga/djy)
-
-[看中国](http://xtr.vklds2.ga/kzg/) 
- 
-[禁书网](http://xtr.vklds2.ga/jsw/)  
-
-[明慧网](http://xtr.vklds2.ga/mhw/)  
-
-
-
-
 
 
 
