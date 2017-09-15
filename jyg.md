@@ -10,9 +10,7 @@
 
 **请下载最新版的聚缘阁代理安卓版，高速稳定，轻松翻墙。【2017年8月25日】**
 
-[聚缘阁代理论坛](https://github.com/ju99/e/wiki)
 
-[聚缘阁代理论坛](http://xtr.vklds2.ga/bbs/) 
 
 [聚缘阁代理安卓版201708024](https://github.com/hao369/a/raw/master/jygV2.2.2017082401.apk)![](https://raw.githubusercontent.com/jtup/hao/master/j2.gif)
 
