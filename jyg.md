@@ -22,7 +22,9 @@
 
 代理在升级中，请使用临时通道翻墙。
 
-[动态网](http://d99.noy.li/dtw/)  
+[动态网](http://d99.noy.li/dtw/) 
+
+ [聚缘阁代理论坛](http://d99.noy.li/bbs/)  
 
 
 
