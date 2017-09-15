@@ -18,15 +18,17 @@
 
 **◆高速入口◆**
 
+[聚缘阁代理论坛](http://d99.noy.li/bbs/) 
 
 [动态网](http://d99.noy.li/dtw/) 
 
-[聚缘阁代理论坛](http://d99.noy.li/bbs/) 
 
- [新唐人](http://d99.noy.li/xtr/)  
-
+[新唐人](http://d99.noy.li/xtr/)  
 
 
+[聚缘阁](http://d99.noy.li/jyg/) 
+
+[大纪元](http://d99.noy.li/djy/) 
 
 ***
 
