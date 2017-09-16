@@ -18,7 +18,7 @@
 
 **◆高速入口◆**
 
-[聚缘阁代理论坛](http://d99.noy.li/bbs/) 
+[聚缘阁代理论坛](http://k88.wgdz8.gq/bbs/) 
 
 [动态网](http://d99.noy.li/dtw/) 
 
