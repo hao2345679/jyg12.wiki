@@ -25,10 +25,15 @@
 
 [新唐人](http://d99.noy.li/xtr/)  
 
+[看中国](http://d5.hao369.info/kzg)
+
+ [明慧网](http://d5.hao369.info/mhw) 
 
 [聚缘阁](http://d99.noy.li/jyg/) 
 
 [大纪元](http://d99.noy.li/djy/) 
+
+[禁书网](http://d99.noy.li/jsw/) 
 
 ***
 
