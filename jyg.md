@@ -38,6 +38,8 @@
 
 [阿波罗](http://d99.noy.li/abl/) 
 
+[自由上网](https://git.io/free99) 
+
 
 ***
 
