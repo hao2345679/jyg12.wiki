@@ -3,6 +3,8 @@
 ![](https://raw.githubusercontent.com/juyuange9/jygtv6/master/150.png)
 ### 轻松翻墙，从聚缘阁开始！
 
+本站新增域名https://git.io/jw1  请收藏备用及推广！
+
 本站代理，支持国内的360浏览器，uc浏览器访问。
 
 支持https，如果你打开的网址失效，请改为https访问。
@@ -44,7 +46,7 @@
 ***
 
 
-2本站好记域名：
+**2本站好记域名：**
 
 [https://x.co/hao369](https://x.co/hao369)
 
