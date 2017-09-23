@@ -31,7 +31,7 @@
 
  [明慧网](http://d5.hao369.info/mhw) 
 
-[聚缘阁](http://d99.noy.li/jyg/) 
+[聚缘阁](http://jyg.ybkr9.ml/home) 
 
 [大纪元](http://d99.noy.li/djy/) 
 
