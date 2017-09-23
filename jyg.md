@@ -20,7 +20,7 @@
 
 **◆高速入口◆**
 
-
+[聚缘阁代理论坛](http://ge.yujd6.ml/bbs) 
 
 [动态网](http://d99.noy.li/dtw/) 
 
