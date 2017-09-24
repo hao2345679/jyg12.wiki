@@ -33,6 +33,8 @@
 
 [聚缘阁](http://443.bpru1.ga) 
 
+[聚缘阁](http://j66.qhja4.ml) 
+
 [大纪元](http://d99.noy.li/djy/) 
 
 [禁书网](http://d99.noy.li/jsw/) 
