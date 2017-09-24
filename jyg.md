@@ -20,7 +20,7 @@
 
 **◆高速入口◆**
 
-[聚缘阁代理论坛](http://ge.yujd6.ml/bbs) 
+
 
 [动态网](http://d99.noy.li/dtw/) 
 
@@ -31,7 +31,7 @@
 
  [明慧网](http://d5.hao369.info/mhw) 
 
-[聚缘阁](http://jyg.ybkr9.ml/home) 
+[聚缘阁](http://443.bpru1.ga) 
 
 [大纪元](http://d99.noy.li/djy/) 
 
