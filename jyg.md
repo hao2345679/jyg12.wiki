@@ -22,25 +22,23 @@
 
 
 
-[动态网](http://d99.noy.li/dtw/) 
+[动态网](http://789.sgjf3.cf/dtw/) 
 
 
-[新唐人](http://d99.noy.li/xtr/)  
+[新唐人](http://789.sgjf3.cf/xtr/)  
 
 [看中国](http://d5.hao369.info/kzg)
 
  [明慧网](http://d5.hao369.info/mhw) 
 
-[聚缘阁](http://443.bpru1.ga) 
-
-[聚缘阁](http://j66.qhja4.ml) 
-
-[大纪元](http://d99.noy.li/djy/) 
-
-[禁书网](http://d99.noy.li/jsw/) 
 
 
-[阿波罗](http://d99.noy.li/abl/) 
+[大纪元](http://789.sgjf3.cf/djy/) 
+
+[禁书网](http://789.sgjf3.cf/jsw/) 
+
+
+[阿波罗](http://789.sgjf3.cf/abl/) 
 
 [自由上网](https://git.io/free99) 
 
