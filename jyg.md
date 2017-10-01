@@ -20,7 +20,7 @@
 
 **◆高速入口◆**
 
-[聚缘阁](https://66t.wjfh2.ga) 
+[聚缘阁](http://hao.jyg8.tk/home) 
 
 [动态网](http://789.sgjf3.cf/dtw/) 
 
