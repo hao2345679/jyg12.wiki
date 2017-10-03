@@ -44,7 +44,7 @@
 
 [网门](https://git.io/ogate2) 
 
-[红尘梦醒](http://e99.fch9.cf) 
+[红尘梦醒](http://e99.fch9.cf/?8) 
 ***
 
 
