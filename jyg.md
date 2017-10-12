@@ -20,12 +20,12 @@
 
 **◆高速入口◆**
 
-[聚缘阁](http://789.sgjf3.cf/jyg/) 
+[聚缘阁](https://789.sgjf3.cf/jyg/) 
 
-[动态网](http://789.sgjf3.cf/dtw/) 
+[动态网](http://d5.hao369.info/dtw/) 
 
 
-[新唐人](http://789.sgjf3.cf/xtr/)  
+[新唐人](http://d5.hao369.info/xtr/)  
 
 [看中国](http://d5.hao369.info/kzg)
 
@@ -33,9 +33,9 @@
 
 
 
-[大纪元](http://789.sgjf3.cf/djy/) 
+[大纪元](http://d5.hao369.info/djy/) 
 
-[禁书网](http://789.sgjf3.cf/jsw/) 
+[禁书网](http://d5.hao369.info/jsw/) 
 
 
 [阿波罗](http://789.sgjf3.cf/abl/) 
