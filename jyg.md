@@ -20,7 +20,7 @@
 
 **◆高速入口◆**
 
-[聚缘阁](https://789.sgjf3.cf/jyg/) 
+[聚缘阁](http://87nb.ztv5.gq/jyg/) 
 
 [动态网](http://d5.hao369.info/dtw/) 
 
