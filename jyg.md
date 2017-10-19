@@ -23,6 +23,9 @@ hao.jyg8.ga/bbs
 
 翻墙代理：j77.255mh.ga/77/j
 
+q88.qkn0.tk/88/b
+e554.qsg2.ml/55/e
+
 **◆高速入口◆**
 
 [聚缘阁](http://87nb.ztv5.gq/jyg/)   [动态网](http://d5.hao369.info/dtw/) 
