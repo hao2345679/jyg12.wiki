@@ -24,7 +24,7 @@ j9.jyg2.tk/bbs
 
 **◆高速入口◆**
 
-[动态网]（http://t44.ngg4.info/?254)   [动态网](http://d5.hao369.info/dtw/) 
+[动态网](http://t44.ngg4.info/?47)    [动态网](http://d5.hao369.info/dtw/) 
 
 
 [新唐人](http://d5.hao369.info/xtr/)    [看中国](http://d5.hao369.info/kzg)
