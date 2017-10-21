@@ -24,6 +24,8 @@ j9.jyg2.tk/bbs
 
 **◆高速入口◆**
 
+[特殊入口](http://dong.ju99.info/?254)弹出的网址如果没有出现动态网首页，等一分钟再访问。
+
 [动态网](http://t44.ngg4.info/?47)    [动态网](http://d5.hao369.info/dtw/) 
 
 
