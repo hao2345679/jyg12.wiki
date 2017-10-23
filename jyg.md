@@ -35,7 +35,6 @@ j9.jyg2.tk/
 [验证入口](http://887.5525.ga/25)    [聚缘阁](http://jyg.vcd2.cf/blog9) 
 
 
-jyg.vcd2.cf/blog9/t-1-1
 [新唐人](http://d5.hao369.info/xtr/)    [看中国](http://d5.hao369.info/kzg)
 
  [明慧网](http://d5.hao369.info/mhw)   [大纪元](http://d5.hao369.info/djy/) 
