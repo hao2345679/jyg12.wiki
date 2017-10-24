@@ -30,7 +30,7 @@ j9.jyg2.tk/
 
 
 
-[动态网](http://t44.ngg4.info/?47)    [动态网](http://d5.hao369.info/dtw/) 
+[动态网](http://t44.ngg4.info/?47)    [动态网](http://d5.hao369.info/dtw/)![](https://raw.githubusercontent.com/jtup/hao/master/j2.gif) 
 
   [聚缘阁](http://jyg.vcd2.cf/blog9) 
 
