@@ -29,7 +29,7 @@ bbs4.j887.cf  可以在前面加https访问
 
 
 
-[动态网](http://t44.ngg4.info/?47)    [动态网](http://jyg.vcd2.cf/dtw/)![](https://raw.githubusercontent.com/jtup/hao/master/j2.gif) 
+[动态网](http://t44.ngg4.info/?47)    [动态网](http://tz99.vcd2.cf/dtw/)![](https://raw.githubusercontent.com/jtup/hao/master/j2.gif) 
 
   [聚缘阁](http://tz99.vcd2.cf/blog9)     [验证入口](http://887.5525.ga) 
 
