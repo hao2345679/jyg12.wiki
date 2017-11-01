@@ -29,7 +29,8 @@ w33.tb44.gq复制网址访问
 
 
 
-[动态网](http://yz.654k.cf)    [动态网](http://tz9.8832.ga/dtw/)
+[动态网](http://rnqvx.bockhctr.cf/01dtw
+)    [动态网](http://tz9.8832.ga/dtw/)
 
   [聚缘阁](http://jyg.vcd2.cf/home)     [验证入口](http://9s.ce33.cf) 
 
