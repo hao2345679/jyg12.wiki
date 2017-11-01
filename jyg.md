@@ -29,17 +29,17 @@ w33.tb44.gq复制网址访问
 
 
 
-[动态网](http://yz.654k.cf)    [动态网](http://tz99.vcd2.cf/dtw/)
+[动态网](http://yz.654k.cf)    [动态网](http://tz9.8832.ga/dtw/)
 
   [聚缘阁](http://jyg.vcd2.cf/home)     [验证入口](http://9s.ce33.cf) 
 
 
 
-[新唐人](http://tz99.vcd2.cf/xtr/)    [看中国](http://tz99.vcd2.cf/kzg)
+[新唐人](http://tz99.vcd2.cf/xtr/)    [看中国](http://tz9.8832.ga/kzg)
 
- [明慧网](http://tz99.vcd2.cf/mhw)   [大纪元](http://tz99.vcd2.cf/djy/) 
+ [明慧网](http://tz9.8832.ga/mhw)   [大纪元](http://tz9.8832.ga/djy/) 
 
-[禁书网](http://tz99.vcd2.cf/jsw/)    [阿波罗](http://tz99.vcd2.cf/abl/) 
+[禁书网](http://tz9.8832.ga/jsw/)    [阿波罗](http://tz9.8832.ga/abl/) 
 
 [退党网](http://yz.654k.cf/8) [希望之声](http://yz.654k.cf/9) 
 
