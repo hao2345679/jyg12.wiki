@@ -29,17 +29,17 @@ https://x.co/jygbbs
 
 
 [动态网](http://rnqvx.bockhctr.cf/01dtw
-)    [动态网](http://tz9.8832.ga/dtw/)
+)    [动态网](http://yz.654k.cf/?dtw)
 
-  [聚缘阁](http://jyg.vcd2.cf/home)     [验证入口](http://9s.ce33.cf) 
+  [聚缘阁](http://jyg.vcd2.cf/home)     [验证入口](http://yz.654k.cf) 
 
 
 
-[新唐人](http://tz99.vcd2.cf/xtr/)    [看中国](http://tz9.8832.ga/kzg)
+[新唐人](http://yz.654k.cf/5)    [看中国](http://yz.654k.cf/11)
 
- [明慧网](http://tz9.8832.ga/mhw)   [大纪元](http://tz9.8832.ga/djy/) 
+ [明慧网](http://yz.654k.cf/3)   [大纪元](http://yz.654k.cf/7) 
 
-[禁书网](http://tz9.8832.ga/jsw/)    [阿波罗](http://tz9.8832.ga/abl/) 
+[禁书网](http://yz.654k.cf/16)    [阿波罗](http://yz.654k.cf/13) 
 
 [退党网](http://yz.654k.cf/8) [希望之声](http://yz.654k.cf/9) 
 
