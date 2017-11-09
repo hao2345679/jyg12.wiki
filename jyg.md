@@ -29,9 +29,9 @@ https://x.co/jygbbs
 
 
 [动态网](http://rnqvx.bockhctr.cf/01dtw
-)    [动态网](http://yz.654k.cf/?dtw)
+)    [动态网](http://54.fc54.cf/?dtw)
 
-  [聚缘阁](http://jyg.vcd2.cf/blog9)     [验证入口](http://yz.654k.cf) 
+  [聚缘阁](http://jyg.vcd2.cf/blog9)     [验证入口](http://54.fc54.cf) 
 
 
 
