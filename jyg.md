@@ -35,13 +35,13 @@ https://x.co/jygbbs
 
 
 
-[新唐人](http://yz.654k.cf/5)    [看中国](http://yz.654k.cf/11)
+[新唐人](http://54.fc54.cf/5)    [看中国](http://54.fc54.cf/11)
 
- [明慧网](http://yz.654k.cf/3)   [大纪元](http://yz.654k.cf/7) 
+ [明慧网](http://54.fc54.cf/3)   [大纪元](http://54.fc54.cf/7) 
 
-[禁书网](http://yz.654k.cf/16)    [阿波罗](http://yz.654k.cf/13) 
+[禁书网](http://54.fc54.cf/16)    [阿波罗](http://54.fc54.cf/13) 
 
-[退党网](http://yz.654k.cf/8) [希望之声](http://yz.654k.cf/9) 
+[退党网](http://54.fc54.cf/8) [希望之声](http://54.fc54.cf/9) 
 
 
 
