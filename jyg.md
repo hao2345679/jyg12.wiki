@@ -31,7 +31,7 @@ https://x.co/jygbbs
 [动态网](http://rnqvx.bockhctr.cf/01dtw
 )    [动态网](http://54.fc54.cf/?dtw)
 
-  [聚缘阁](http://jyg.vcd2.cf/blog9)     [验证入口](http://hao123.fc54.cf) 
+  [聚缘阁](http://jyg.vcd2.cf/blog9)     [聚缘阁视频网](http://hao123.fc54.cf/tv) 
 
 
 
