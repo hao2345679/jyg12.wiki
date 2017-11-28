@@ -35,13 +35,13 @@ https://x.co/jygbbs
 
 
 
-[新唐人](http://jyg8.syr7.ml/5)    [看中国](http://jyg8.syr7.ml/11)
+[新唐人](http://66r.8yyt.cf/5)    [看中国](http://jyg8.syr7.ml/11)
 
- [明慧网](http://jyg8.syr7.ml/3)   [大纪元](http://jyg8.syr7.ml/7) 
+ [明慧网](http://jyg8.syr7.ml/3)   [大纪元](http://66r.8yyt.cf/7) 
 
 [禁书网](http://jyg8.syr7.ml/16)    [阿波罗](http://jyg8.syr7.ml/13) 
 
-[退党网](http://jyg8.syr7.ml/8) [希望之声](http://jyg8.syr7.ml/9) 
+[退党网](http://66r.8yyt.cf/8) [希望之声](http://66r.8yyt.cf/9) 
 
 
 
