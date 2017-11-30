@@ -31,7 +31,7 @@ https://x.co/jygbbs
 [动态网](http://rnqvx.bockhctr.cf/01dtw
 )    [动态网](http://jyg8.syr7.ml/?jyg8)
 
-  [聚缘阁](http://jyg.vcd2.cf/blog9)     [聚缘阁视频网](http://yz.654k.cf/tv) 
+  [聚缘阁](http://jyg.vcd2.cf/blog9)     [聚缘阁视频网](http://jyg.vcd2.cf/tv) 
 
 
 
