@@ -26,7 +26,9 @@ https://x.co/jygbbs
 
 **◆高速入口◆**
 
-[新唐人电视在线播放](http://jyg.vcd2.cf/blog9/t-1-1)
+[【视频】昏睡百年国人渐已醒](http://jyg.vcd2.cf/blog9/t-22-42)
+
+[【视频】低端人口歌](http://jyg.vcd2.cf/blog9/t-22-46)
 
 [动态网](http://rnqvx.bockhctr.cf/01dtw
 )    [动态网](http://jyg8.syr7.ml/?jyg8)
