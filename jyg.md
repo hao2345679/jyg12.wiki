@@ -26,7 +26,7 @@ https://x.co/jygbbs
 
 **◆高速入口◆**
 
-[【视频】昏睡百年国人渐已醒](http://jyg.vcd2.cf/blog9/t-22-42)
+[【视频】昏睡百年国人渐已醒](http://jyg.vcd2.cf/home/t-22-42)
 
 [【视频】低端人口歌](http://jyg.vcd2.cf/blog9/t-22-46)
 
