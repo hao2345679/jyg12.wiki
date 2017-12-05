@@ -25,15 +25,12 @@
 https://x.co/jygbbs
 
 **◆高速入口◆**
-
-[【视频】昏睡百年国人渐已醒](http://jyg.vcd2.cf/home/t-22-42)
-
-[【视频】低端人口歌](http://jyg.vcd2.cf/blog9/t-22-46)
+[聚缘阁视频网](http://jyg.vcd2.cf/tv) 
 
 [动态网](http://rnqvx.bockhctr.cf/01dtw
 )    [动态网](http://jyg8.syr7.ml/?jyg8)
 
-  [聚缘阁](http://jyg.vcd2.cf/blog9)     [聚缘阁视频网](http://jyg.vcd2.cf/tv) 
+  [聚缘阁](http://jyg.vcd2.cf/blog9)     
 
 
 
