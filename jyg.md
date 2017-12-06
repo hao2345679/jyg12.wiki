@@ -33,19 +33,19 @@ https://x.co/jygbbs
 [聚缘阁视频网](http://jyg.vcd2.cf/tv) 
 
 [动态网](http://rnqvx.bockhctr.cf/01dtw
-)    [动态网](http://jyg8.syr7.ml/?jyg8)
+)    [动态网](http://98.jdao.tk/?jyg8)
 
   [聚缘阁](http://jyg.vcd2.cf/blog9)     
 
 
 
-[新唐人](http://jyg8.syr7.ml/5)    [看中国](http://jyg8.syr7.ml/11)
+[新唐人](http://98.jdao.tk/5)    [看中国](http://98.jdao.tk/11)
 
- [明慧网](http://jyg8.syr7.ml/3)   [大纪元](http://jyg8.syr7.ml/7) 
+ [明慧网](http://98.jdao.tk/3)   [大纪元](http://98.jdao.tk/7) 
 
-[禁书网](http://jyg8.syr7.ml/16)    [阿波罗](http://jyg8.syr7.ml/13) 
+[禁书网](http://98.jdao.tk/16)    [阿波罗](http://98.jdao.tk/13) 
 
-[退党网](http://jyg8.syr7.ml/8) [希望之声](http://jyg8.syr7.ml/9) 
+[退党网](http://98.jdao.tk/8) [希望之声](http://98.jdao.tk/9) 
 
 
 
