@@ -20,22 +20,19 @@
 
 
 
-聚缘阁代理论坛网址：
-
-https://x.co/jygbbs
 
 **◆高速入口◆**
 
-[【文昭评论】为什么共产党倒了天下没有乱](http://jyg.vcd2.cf/blog9/t-22-41)   
 
 
 
-[聚缘阁视频网](http://jyg.vcd2.cf/tv) 
+
+
 
 [动态网](http://rnqvx.bockhctr.cf/01dtw
 )    [动态网](http://z9.jdao.tk/)
 
-  [聚缘阁](http://jyg.vcd2.cf/blog9)     
+
 
 
 
