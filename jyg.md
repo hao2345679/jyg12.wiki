@@ -24,9 +24,9 @@
 **◆高速入口◆**
 
 
+[昏睡百年国人渐已醒](http://jyg.fxsa.ga/tv) 
 
-
-
+[愚民洗脑 党化思维 共产党的邪恶驭心术](http://jyg.fxsa.ga/home/t-13-76) 
 
 
 [动态网](http://rnqvx.bockhctr.cf/01dtw
