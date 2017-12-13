@@ -30,19 +30,19 @@
 
 
 [动态网](http://rnqvx.bockhctr.cf/01dtw
-)    [动态网](http://e33.fxsa.ga/)
+)    [动态网](http://jyg.jdao.tk/)
 
 
 
 
 
-[新唐人](http://e33.fxsa.ga/5)    [看中国](http://e33.fxsa.ga/11)
+[新唐人](http://jyg.jdao.tk/5)    [看中国](http://jyg.jdao.tk/11)
 
- [明慧网](http://e33.fxsa.ga/3)   [大纪元](http://e33.fxsa.ga/7) 
+ [明慧网](http://jyg.jdao.tk/3)   [大纪元](http://jyg.jdao.tk/7) 
 
-[禁书网](http://e33.fxsa.ga/16)    [阿波罗](http://e33.fxsa.ga/13) 
+[禁书网](http://jyg.jdao.tk/16)    [阿波罗](http://jyg.jdao.tk/13) 
 
-[退党网](http://e33.fxsa.ga/8) [希望之声](http://e33.fxsa.ga/9) 
+[退党网](http://jyg.jdao.tk/8) [希望之声](http://jyg.jdao.tk/9) 
 
 
 
