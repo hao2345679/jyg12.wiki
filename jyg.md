@@ -34,7 +34,7 @@
 
 
 
-
+[聚缘阁](http://jyg.fxsa.ga/home)  [聚缘阁代理论坛](https://x.co/jygbbs)   
 
 [新唐人](http://tz.fxsa.ga/5)    [看中国](http://tz.fxsa.ga/11)
 
