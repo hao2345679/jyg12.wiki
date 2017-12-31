@@ -24,7 +24,7 @@
 **◆高速入口◆**
 
 
-[昏睡百年国人渐已醒](http://jyg.fxsa.ga/tv) 
+
 
 [愚民洗脑 党化思维 共产党的邪恶驭心术](http://jyg.fxsa.ga/home/t-13-76) 
 
@@ -35,6 +35,8 @@
 
 
 [聚缘阁](http://jyg.fxsa.ga/home)  [聚缘阁代理论坛](https://x.co/jygbbs)   
+
+[聚缘阁视频网](http://jyg.fxsa.ga/tv)  [聚缘阁禁闻导航](http://sj.fs32.tka/news.php) 
 
 [新唐人](http://sj.fs32.tk/5)    [看中国](http://sj.fs32.tk/11)
 
