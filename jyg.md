@@ -38,9 +38,6 @@
 
 [聚缘阁视频网](http://jyg.fxsa.ga/tv)  [聚缘阁禁闻导航](http://tz.fs32.tk/news.php) 
 
-[新唐人](http://sj.fs32.tk/5)    [看中国](http://sj.fs32.tk/11)
-
- [明慧网](http://sj.fs32.tk/3)   [大纪元](http://sj.fs32.tk/7) 
 
 [禁书网](http://sj.fs32.tk/16)    [阿波罗](http://sj.fs32.tk/13) 
 
