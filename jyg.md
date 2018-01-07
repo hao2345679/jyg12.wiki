@@ -23,9 +23,8 @@
 
 **◆高速入口◆**
 
+[聚缘阁禁闻导航](http://tz.fxsa.ga/news.php) 
 
-
-[愚民洗脑 党化思维 共产党的邪恶驭心术](http://jyg.fxsa.ga/home/t-13-76) 
 
 
 [动态网](http://rnqvx.bockhctr.cf/01dtw
