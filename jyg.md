@@ -17,7 +17,7 @@
 [聚缘阁代理安卓版201708024](https://github.com/hao369/a/raw/master/jygV2.2.2017082401.apk)![](https://raw.githubusercontent.com/jtup/hao/master/j2.gif)
 
 -------------------------------------
-
+注：由于动态网里面的新闻都是大纪元，新唐人，看中国的链接，为了节约网址资源，本站这里就不再提供这几个网站的链接了。
 
 
 
