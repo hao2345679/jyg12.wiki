@@ -23,7 +23,7 @@
 
 **◆高速入口◆**
 
-[聚缘阁禁闻导航](http://tz.fxsa.ga/news.php) 
+[聚缘阁禁闻导航](http://yz2.fe34.cf/news.php) 
 
 
 [动态网](http://rnqvx.bockhctr.cf/01dtw
