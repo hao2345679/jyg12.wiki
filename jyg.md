@@ -29,6 +29,8 @@
 [动态网](http://rnqvx.bockhctr.cf/01dtw
 )   
 
+[动态网2](http://yz2.fe34.cf) 
+
 [动态网](http://sj.fs32.tk/)
 
 [无界网](http://sj.fs32.tk/2)
