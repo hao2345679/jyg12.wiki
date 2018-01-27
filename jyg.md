@@ -29,10 +29,10 @@
 [动态网](http://rnqvx.bockhctr.cf/01dtw
 )   
 
-[动态网](http://yz2.fe34.cf) 
+[动态网](http://z.fe34.cf) 
 
 
-[无界网](http://yz2.fe34.cf/2)
+[无界网](http://z.fe34.cf/2)
 
 [聚缘阁](http://jyg.fxsa.ga/home) 
  
@@ -41,9 +41,9 @@
 [聚缘阁视频网](http://jyg.fxsa.ga/tv)  
 
 
-[禁书网](http://yz2.fe34.cf/16)  
+[禁书网](http://z.fe34.cf/16)  
  
- [退党网](http://yz2.fe34.cf/8) 
+ [退党网](http://z.fe34.cf/8) 
 
 
 
