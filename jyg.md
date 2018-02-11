@@ -29,10 +29,15 @@
 [动态网](http://rnqvx.bockhctr.cf/01dtw
 )   
 
-[动态网](http://z.fe34.cf) 
+[动态网](http://yz.j74v.ml) 
 
+[明慧网](http://yz.j74v.ml/3)
 
-[无界网](http://z.fe34.cf/2)
+[无界网](http://yz.j74v.ml/2)
+
+[大纪元网](http://yz.j74v.ml/7)
+
+[新唐人](http://yz.j74v.ml/5)
 
 [聚缘阁](http://jyg.fxsa.ga/home) 
  
