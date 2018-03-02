@@ -23,24 +23,24 @@
 
 **◆高速入口◆**
 
-[聚缘阁禁闻导航](https://yz2.fe34.cf/news.php) 
+[聚缘阁禁闻导航](http://yz.b66c.cf/news.php) 
 
 [新唐人电视在线播放](http://jyg.fxsa.ga/home/t-1-1) 
 
 
 
-[动态网](https://yz.j74v.ml) 
+[动态网](http://yz.b66c.cf) 
 
 [动态网](http://t.cn/RW999di)   
 
 
-[明慧网](https://yz.j74v.ml/3)
+[明慧网](http://yz.b66c.cf/3)
 
-[无界网](https://yz.j74v.ml/2)
+[无界网](http://yz.b66c.cf/2)
 
-[大纪元网](https://yz.j74v.ml/7)
+[大纪元网](http://yz.b66c.cf/7)
 
-[新唐人](http://yz.j74v.ml/5)
+[新唐人](http://yz.b66c.cf/5)
 
 [聚缘阁](http://jyg.fxsa.ga/home) 
  
@@ -49,9 +49,9 @@
 [聚缘阁视频网](http://jyg.fxsa.ga/tv)  
 
 
-[禁书网](https://z.fe34.cf/16)  
+[禁书网](http://yz.b66c.cf/16)  
  
- [退党网](https://z.fe34.cf/8) 
+ [退党网](http://yz.b66c.cf/8) 
 
 
 
