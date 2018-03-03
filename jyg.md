@@ -29,18 +29,18 @@
 
 
 
-[动态网](http://yz.b66c.cf) 
+[动态网](http://y99.b98g.ga) 
 
 [动态网](http://t.cn/RW999di)   
 
 
-[明慧网](http://yz.b66c.cf/3)
+[明慧网](http://y99.b98g.ga/3)
 
-[无界网](http://yz.b66c.cf/2)
+[无界网](http://y99.b98g.ga/2)
 
-[大纪元网](http://yz.b66c.cf/7)
+[大纪元网](http://y99.b98g.ga/7)
 
-[新唐人](http://yz.b66c.cf/5)
+[新唐人](http://y99.b98g.ga/5)
 
 [聚缘阁](http://jyg.fxsa.ga/home) 
  
@@ -49,9 +49,9 @@
 [聚缘阁视频网](http://jyg.fxsa.ga/tv)  
 
 
-[禁书网](http://yz.b66c.cf/16)  
+[禁书网](http://y99.b98g.ga/16)  
  
- [退党网](http://yz.b66c.cf/8) 
+ [退党网](http://y99.b98g.ga/8) 
 
 
 
