@@ -23,7 +23,7 @@
 
 **◆高速入口◆**
 
-[聚缘阁禁闻导航](http://yz.b66c.cf/news.php) 
+[聚缘阁禁闻导航](http://y66.fmbb.cf/news.php) 
 
 [新唐人电视在线播放](http://jyg.fxsa.ga/home/t-1-1) 
 
