@@ -29,18 +29,18 @@
 
 
 
-[动态网](http://z.fe34.cf) 
+[动态网](http://z9.fe34.cf) 
 
 [动态网](http://t.cn/RW999di)   
 
 
-[明慧网](http://z.fe34.cf/3)
+[明慧网](http://z9.fe34.cf/3)
 
-[无界网](http://3z.fe34.cf/2)
+[无界网](http://z9.fe34.cf/2)
 
-[大纪元网](http://z.fe34.cf/7)
+[大纪元网](http://z9.fe34.cf/7)
 
-[新唐人](http://3y.j74v.ml/5)
+[新唐人](http://z9.fe34.cf/5)
 
 [聚缘阁](http://jyg.fxsa.ga/home) 
  
