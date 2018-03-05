@@ -49,9 +49,9 @@
 [聚缘阁视频网](http://jyg.fxsa.ga/tv)  
 
 
-[禁书网](http://z.fe34.cf/16)  
+[禁书网](http://z9.fe34.cf/16)  
  
- [退党网](http://z.fe34.cf/8) 
+ [退党网](http://z9.fe34.cf/8) 
 
 
 
