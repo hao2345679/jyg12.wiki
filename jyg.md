@@ -29,16 +29,16 @@
 
 
 
-[动态网](http://3y.j74v.ml) 
+[动态网](http://z.fe34.cf) 
 
 [动态网](http://t.cn/RW999di)   
 
 
-[明慧网](http://3y.j74v.ml/3)
+[明慧网](http://z.fe34.cf/3)
 
-[无界网](http://3y.j74v.ml/2)
+[无界网](http://3z.fe34.cf/2)
 
-[大纪元网](http://3y.j74v.ml/7)
+[大纪元网](http://z.fe34.cf/7)
 
 [新唐人](http://3y.j74v.ml/5)
 
@@ -49,9 +49,9 @@
 [聚缘阁视频网](http://jyg.fxsa.ga/tv)  
 
 
-[禁书网](http://3y.j74v.ml/16)  
+[禁书网](http://z.fe34.cf/16)  
  
- [退党网](http://3y.j74v.ml/8) 
+ [退党网](http://z.fe34.cf/8) 
 
 
 
