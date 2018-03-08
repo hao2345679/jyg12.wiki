@@ -34,11 +34,11 @@
 [动态网](http://t.cn/RW999di)   
 
 
-[明慧网](http://dh.b66f.tk/3)
+[明慧网](http://z9.fe34.cf/3)
 
-[无界网](http://dh.b66f.tk/2)
+[无界网](http://z9.fe34.cf/2)
 
-[大纪元网](http://dh.b66f.tk/7)
+[大纪元网](http://z9.fe34.cf/7)
 
 [新唐人](http://z9.fe34.cf/5)
 
@@ -49,7 +49,7 @@
 [聚缘阁视频网](http://jyg.fxsa.ga/tv)  
 
 
-[禁书网](http://dh.b66f.tk/16)  
+[禁书网](http://z9.fe34.cf/16)  
  
  [退党网](http://z9.fe34.cf/8) 
 
