@@ -1,6 +1,11 @@
+## **聚缘阁公告：**
 
 
-[翻墙入口](https://github.com/hao369/a/wiki/jd99)   
+网页被监控，网址被自动封杀
+
+请来信索取有效翻墙网址
+
+juyuange@gmail.com
 
 
 
