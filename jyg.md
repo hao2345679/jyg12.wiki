@@ -29,7 +29,7 @@
 
 [聚缘阁禁闻导航](https://x.co/jyg8) 
 
-[动态网](http://dh.b66f.tk) 
+[动态网](http://z9.fe34.cf) 
 
 [动态网](http://t.cn/RW999di)   
 
