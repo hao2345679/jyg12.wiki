@@ -12,8 +12,14 @@
 
  [聚缘阁代理](http://jyghao.fmbb.cf/jyg/)
 
- [动态网](http://r.qgoaiyb.gq/01dtw)
+ [动态网](http://d99.fs32.tk/?999)
 
+[明慧网](http://d99.fs32.tk/?id=3)
+
+[大纪元](http://d99.fs32.tk/?id=7)
+
+
+[看中国](http://d99.fs32.tk/?id=11)
 
 
  
