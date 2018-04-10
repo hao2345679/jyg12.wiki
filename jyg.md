@@ -10,18 +10,17 @@
 
 
 
- [聚缘阁代理](http://jyghao.fmbb.cf/jyg/)
 
- [动态网](http://d99.fs32.tk/?999)
+ [动态网](http://fym.fs32.tk/?999)
 
-[退党网](http://d99.fs32.tk/?id=8)
+[退党网](http://fym.fs32.tk/?id=8)
 
-[明慧网](http://d99.fs32.tk/?id=3)
+[明慧网](http://fym.fs32.tk/?id=3)
 
-[大纪元](http://d99.fs32.tk/?id=7)
+[大纪元](http://fym.fs32.tk/?id=7)
 
 
-[看中国](http://d99.fs32.tk/?id=11)
+[看中国](http://fym.fs32.tk/?id=11)
 
 
  
