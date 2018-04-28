@@ -17,14 +17,14 @@
 
 [退党网](http://fym.fs32.tk/?id=8)
 
-[新唐人](http://fym.fs32.tk/home/?id=5)
+[新唐人](http://fym.fs32.tk/?id=5)
 
-[明慧网](http://fym.fs32.tk/home/?id=3)
+[明慧网](http://fym.fs32.tk/?id=3)
 
-[大纪元](http://fym.fs32.tk/homek/?id=7)
+[大纪元](http://fym.fs32.tk/?id=7)
 
 
-[看中国](http://fym.fs32.tk/home/?id=11)
+[看中国](http://fym.fs32.tk/?id=11)
 
 
  
