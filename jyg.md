@@ -13,18 +13,18 @@
 [聚缘阁](http://jjt2.f44e4.cf/home)
 
 
- [动态网](http://ju9.6433.cf/home/?999)
+ [动态网](http://fym.fs32.tk/?999)
 
-[退党网](http://ju9.6433.cf/home/?id=8)
+[退党网](http://fym.fs32.tk/?id=8)
 
-[新唐人](http://ju9.6433.cf/home/?id=5)
+[新唐人](http://fym.fs32.tk/home/?id=5)
 
-[明慧网](http://ju9.6433.cf/home/?id=3)
+[明慧网](http://fym.fs32.tk/home/?id=3)
 
-[大纪元](http://ju9.6433.cf/homek/?id=7)
+[大纪元](http://fym.fs32.tk/homek/?id=7)
 
 
-[看中国](http://ju9.6433.cf/home/?id=11)
+[看中国](http://fym.fs32.tk/home/?id=11)
 
 
  
