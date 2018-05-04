@@ -4,7 +4,7 @@
 ![](https://raw.githubusercontent.com/hao369/a/master/j.jpg)
 
 
-[聚缘阁视频网](http://jyg.fs32.tk/tv)
+[聚缘阁视频网](http://jjt2.f44e4.cf/tv)
 
 [聚缘阁](http://jjt2.f44e4.cf/home)
 
