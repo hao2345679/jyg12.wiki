@@ -7,9 +7,9 @@
 
 
 
- [动态网](http://dc.fm98.cf)
+ [动态网](https://krd.9966.netdraw.it/?bb)
 
-[退党网](http://dc.fm98.cf/)
+[退党网](https://krd.9966.netdraw.it/?id=8)
 
 [新唐人](http://dc.fm98.cf)
 
