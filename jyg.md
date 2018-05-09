@@ -1,5 +1,7 @@
 ![](https://raw.githubusercontent.com/hao369/a/master/j.jpg)
 
+ [聚缘阁](http://j99.214g.gq/home)
+
  [聚缘阁视频网](http://jtv.2588e.ga/tv/)
 
  [动态网](http://j99.214g.gq/dtw/?bb)
