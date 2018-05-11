@@ -1,6 +1,6 @@
 **请来信索取长久稳定网址**
 
-# 本站固定域名https://git.i/jw1   【**jw就是禁网的缩写**】
+# 本站固定域名https://git.io/jw1   【**jw就是禁网的缩写**】
 
 
 联系聚缘阁 juyuange@gmail.com
