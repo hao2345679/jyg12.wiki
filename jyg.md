@@ -1,6 +1,6 @@
 ![](https://raw.githubusercontent.com/hao369/a/master/j.jpg)
 
- [聚缘阁](http://hao.u77t.cf/)
+ [聚缘阁](https://trr4.2h4g.ml/)
 
  [聚缘阁视频网](http://jtv.2588e.ga/tv/)
 
