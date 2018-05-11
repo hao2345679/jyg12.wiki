@@ -1,8 +1,11 @@
 ![](https://raw.githubusercontent.com/hao369/a/master/j.jpg)
 
- [聚缘阁](https://trr4.2h4g.ml/)
+  [聚缘阁代理安卓版](https://github.com/hao369/a/raw/master/j8.apk)
 
- [聚缘阁视频网](http://jtv.2588e.ga/tv/)
+
+[聚缘阁视频网](http://jtv.2588e.ga/tv/)
+
+ [聚缘阁](https://trr4.2h4g.ml/)
 
  [动态网](http://j99.214g.gq/dtw/?bb)
 
