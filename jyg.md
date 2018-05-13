@@ -5,7 +5,7 @@
 
 [聚缘阁视频网](http://jtv.2588e.ga/tv/)
 
- [聚缘阁](https://ju77.pr23.eu.org/)
+ [聚缘阁](http://j99.214g.gq/tz/)
 
  [动态网](http://j99.214g.gq/dtw/?bb)
 
