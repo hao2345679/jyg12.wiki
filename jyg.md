@@ -9,7 +9,7 @@
 
  [动态网](http://j99.214g.gq/1dtw/?bb)
 
-[退党网](http://j99.214g.gq/dtw/?id=8)
+[退党网](http://j99.214g.gq/1dtw/?id=8)
 
 [新唐人](http://j99.214g.gq/1dtw/?id=5)
 
