@@ -1,5 +1,7 @@
 ![](https://raw.githubusercontent.com/hao369/a/master/j.jpg)
 
+**代理升级中。。。。。。。。。。。。**
+
   [聚缘阁代理安卓版](https://github.com/hao369/a/raw/master/j8.apk)
 
 
