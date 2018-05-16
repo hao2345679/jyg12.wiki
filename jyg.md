@@ -7,19 +7,19 @@
 
  [聚缘阁](https://j99.214g.gq/tz/)
 
- [动态网](http://j99.214g.gq/2dtw/?bb)
+ [动态网](http://j99.214g.gq/3dtw/?bb)
 
-[退党网](http://j99.214g.gq/2dtw/?id=8)
+[退党网](http://j99.214g.gq/3dtw/?id=8)
 
-[新唐人](http://j99.214g.gq/2dtw/?id=5)
+[新唐人](http://j99.214g.gq/3dtw/?id=5)
 
-[明慧网](http://j99.214g.gq/2dtw/?id=8)
+[明慧网](http://j99.214g.gq/3dtw/?id=8)
 
-[大纪元](http://j99.214g.gq/2dtw/?id=7)
+[大纪元](http://j99.214g.gq/3dtw/?id=7)
 
 
-[看中国](http://j99.214g.gq/2dtw/?id=11)
+[看中国](http://j99.214g.gq/3dtw/?id=11)
 
-[禁书网](http://j99.214g.gq/2dtw/?id=16)
+[禁书网](http://j99.214g.gq/3dtw/?id=16)
 
  
