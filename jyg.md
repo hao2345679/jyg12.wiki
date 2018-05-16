@@ -5,7 +5,7 @@
 
 [聚缘阁视频网](http://com.vcd2.cf/tv/)
 
- [聚缘阁](http://j99.214g.gq/tz/)
+ [聚缘阁](https://j99.214g.gq/tz/)
 
  [动态网](http://j99.214g.gq/2dtw/?bb)
 
