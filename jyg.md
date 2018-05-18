@@ -7,7 +7,7 @@
 
 [聚缘阁视频网](http://dee.y66t.ml/tv/)
 
- [聚缘阁](https://j99.214g.gq/jt/)
+ [聚缘阁](https://j99.214g.gq/ju/)
 
  [无界网](https://i-jyg.herokuapp.com/?id=2)
 
