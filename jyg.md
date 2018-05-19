@@ -4,8 +4,7 @@
 
   [聚缘阁代理安卓版](https://github.com/hao369/a/raw/master/j8.apk)
 
-
-[聚缘阁视频网](http://dee.y66t.ml/tv/)
+ [聚缘阁视频网](https://j99.214g.gq/tv)
 
  [聚缘阁](https://j99.214g.gq/ju/)
 
