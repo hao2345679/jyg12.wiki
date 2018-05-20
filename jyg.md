@@ -8,7 +8,7 @@
 
  [聚缘阁](https://j99.214g.gq/ju/)
 
- [无界网](https://i-jyg.herokuapp.com/?id=2)
+ [聚缘阁二站](http://s3.zaas.cf)
 
 
  [动态网](https://j99.214g.gq/369a/?bb)
