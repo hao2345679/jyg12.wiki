@@ -10,20 +10,17 @@
 
  [聚缘阁二站](http://s3.zaas.cf)
 
- [动态网](https://j99.214g.gq/519/?hfe)
+ [动态网](http://hj.521f.cf/by/?3654)
 
-[退党网](https://j99.214g.gq/519/?id=8)
+[退党网](http://hj.521f.cf/by/?id=8)
 
-[新唐人](https://j99.214g.gq/519/?id=5)
+[新唐人](http://hj.521f.cf/by/?id=5)
 
-[明慧网](https://j99.214g.gq/519/?id=3)
+[明慧网](http://hj.521f.cf/by/?id=3)
 
-[大纪元](https://j99.214g.gq/519/?id=7)
+[大纪元](http://hj.521f.cf/by/?id=7)
 
 
-[看中国](https://j99.214g.gq/519/?id=11)
+[看中国](http://hj.521f.cf/by/?id=11)
 
-[禁书网](https://j99.214g.gq/?id=16)
-
- 
- 
+[禁书网](http://hj.521f.cf/by/?id=16)
