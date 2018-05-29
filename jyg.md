@@ -3,7 +3,7 @@
 
  [聚缘阁代理安卓版](https://github.com/hao369/a/raw/master/j8.apk)
 
- [聚缘阁视频网](http://a34.98uz.ga/9.html)
+ [聚缘阁视频网](http://fd.f44e4.cf/9.html)
 
  [聚缘阁一站](http://a1.bygg.tk)
 
