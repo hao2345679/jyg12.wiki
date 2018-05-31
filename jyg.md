@@ -7,7 +7,7 @@
 
  [聚缘阁一站](http://ju12.b67g.ga)
 
-[聚缘阁二站](http://yuan4.654e.gq)
+[聚缘阁二站](http://ju2.daa2.ga)
 
 
  [动态网](http://fd.f44e4.cf/524/?3625554)
