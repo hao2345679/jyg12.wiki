@@ -5,7 +5,7 @@
 
  [聚缘阁代理安卓版](https://github.com/hao369/a/raw/master/j8.apk)
 
- [聚缘阁视频网](http://3321.2588e.ga/9.html)
+
 
  [聚缘阁一站](http://3321.2588e.ga/j2)
 
