@@ -5,7 +5,7 @@
 
  [聚缘阁代理安卓版](https://github.com/hao369/a/raw/master/j8.apk)
 
- [新唐人在线播放](https://juyuange9.github.io/tvttr/xtr.html)
+ [新唐人在线播放](https://xtr-tv.github.io/tv/xtr.html)
 
 
  [聚缘阁视频网](http://re21.bygg.tk/tv)
