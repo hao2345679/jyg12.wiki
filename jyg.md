@@ -8,25 +8,25 @@
  [新唐人在线播放](https://xtr-tv.github.io/tv/xtr.html)
 
 
- [聚缘阁视频网](http://re21.bygg.tk/tv)
+ [聚缘阁视频网](http://cde3.521f.cf/tv)
 
 
- [聚缘阁一站](http://re21.bygg.tk/j2)
+ [聚缘阁一站](http://cde3.521f.cf/j2)
 
 
- [动态网](http://re21.bygg.tk/?3625554)
+ [动态网](http://cde3.521f.cf/?3625554)
 
-[退党网](http://re21.bygg.tk/?id=8)
+[退党网](http://cde3.521f.cf/?id=8)
 
-[大纪元](http://re21.bygg.tk/?id=7)
+[大纪元](http://cde3.521f.cf/?id=7)
 
-[新唐人](http://re21.bygg.tk/?id=5)
+[新唐人](http://cde3.521f.cf/?id=5)
 
-[明慧网](http://re21.bygg.tk/?id=3)
+[明慧网](http://cde3.521f.cf/?id=3)
 
-[禁闻网](http://re21.bygg.tk/?id=16)
+[禁闻网](http://cde3.521f.cf/?id=16)
 
-[法轮大法](http://re21.bygg.tk/?id=15)
+[法轮大法](http://cde3.521f.cf/?id=15)
 
-[youtube视频](http://re21.bygg.tk/?id=17)
+[youtube视频](http://cde3.521f.cf/?id=17)
 
