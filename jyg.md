@@ -1,11 +1,4 @@
-
 ![](https://raw.githubusercontent.com/hao369/a/master/j.jpg)
-
-**【公告】代理大升级，全程SSL加密传送，支持youtube视频、新唐人视频、大纪元视频播放。。。**
-
-### 本站新增好记域名https://git.io/juyuange
-
- ![](https://raw.githubusercontent.com/hao369/a/master/j.jpg)
 
 **【公告】代理大升级，全程SSL加密传送，支持youtube视频、新唐人视频、大纪元视频播放。。。**
 
