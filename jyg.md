@@ -5,30 +5,26 @@
 
 ### 本站新增好记域名https://git.io/juyuange
 
- [聚缘阁代理安卓版](https://github.com/hao369/a/raw/master/j8.apk)
+ ![](https://raw.githubusercontent.com/hao369/a/master/j.jpg)
 
- [新唐人在线播放](https://xtr-tv.github.io/tv/xtr.html)
+**【公告】代理大升级，全程SSL加密传送，支持youtube视频、新唐人视频、大纪元视频播放。。。**
 
-
- [聚缘阁视频网](http://cde3.521f.cf/tv)
-
-
- [聚缘阁一站](http://cde3.521f.cf/j2)
+聚缘阁代理安卓版已经升级,浏览网页特别快，视频播放支持全屏。。。[点击下载](https://github.com/dtw9/9/raw/master/201861502.apk)
 
 
- [动态网](http://cde3.521f.cf/?3625554)
+##  [聚缘阁代理一]( https://jyg-2.github.io/jyg/)
 
-[退党网](http://cde3.521f.cf/?id=8)
+##  [聚缘阁代理二]( https://dtw9.github.io/jyg/)
 
-[大纪元](http://cde3.521f.cf/?id=7)
+##  [聚缘阁代理三]( https://jyg-1.github.io/jyg/)![](https://raw.githubusercontent.com/jyg-1/jyg/master/new.gif)
 
-[新唐人](http://cde3.521f.cf/?id=5)
 
-[明慧网](http://cde3.521f.cf/?id=3)
 
-[禁闻网](http://cde3.521f.cf/?id=16)
+##  [聚缘阁视频网](https://xtr-tv.github.io/tv/)
 
-[法轮大法](http://cde3.521f.cf/?id=15)
+##  [新唐人在线播放](https://xtr-tv.github.io/tv/xtr.html)
 
-[youtube视频](http://cde3.521f.cf/?id=17)
+##  [聚缘阁代理安卓201861502版本](https://github.com/dtw9/9/raw/master/201861502.apk)![](https://raw.githubusercontent.com/jyg-1/jyg/master/new.gif)
+
+
 
