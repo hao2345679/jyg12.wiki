@@ -6,7 +6,7 @@
 
 **本站新增好记域名https://git.io/juyuange**
 
-##  [聚缘阁代理一]( https://jyg-2.github.io/jyg/)
+##  [聚缘阁代理一]( https://jyg3.github.io/jyg/)
 
 ##  [聚缘阁代理二](https://fq99.github.io/jyg/)
 
