@@ -6,9 +6,9 @@
 
 **本站新增好记域名https://git.io/juyuange**
 
-##  [聚缘阁代理一](https://fei99.github.io/jyg/)
+##  [聚缘阁代理一](https://hao91.github.io/jyg/index.html)
 
-##  [聚缘阁代理二](https://fei99.github.io/jyg/)
+##  [聚缘阁代理二](https://hao91.github.io/jyg/index.html)
 
 
 ##  [聚缘阁代理安卓201861502版本](https://github.com/dtw9/9/raw/master/201861502.apk)![](https://raw.githubusercontent.com/jyg-1/jyg/master/new.gif)
