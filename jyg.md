@@ -11,6 +11,8 @@
 ##  [聚缘阁代理二](http://e54353.acc.white.ru/)
 
 
+##  [新唐人在线播放](http://tv-4r.acc.white.ru/xtr.html)
+
 ##  [聚缘阁代理安卓201861502版本](https://github.com/dtw9/9/raw/master/201861502.apk)![](https://raw.githubusercontent.com/jyg-1/jyg/master/new.gif)
 
 
