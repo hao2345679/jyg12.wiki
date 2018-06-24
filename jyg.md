@@ -14,7 +14,7 @@
 
 ##  [聚缘阁代理五](http://5y78faf5xt.swqm.cesedria.com/)
 
-##  [新唐人在线播放](http:/54jfak75.tre.iloile.com/xtr9.html)
+##  [新唐人在线播放](http:/54jfak75.tre.iloile.com/xtr.html)
 
 
 
