@@ -6,11 +6,11 @@
 
 **本站新增好记域名https://git.io/juyuange**
 
-##  [聚缘阁代理三](http://3ewd.vsa.corriee.org/)
+##  [聚缘阁代理三](http://3erwd.vsa.corriee.org/)
 
-##  [聚缘阁代理四](http://3fde.swq.cesedria.com/)
+##  [聚缘阁代理四](http://3frde.swq.cesedria.com/)
 
-##  [新唐人在线播放](http://32e4.vsa.corriee.org/xtr.html)
+##  [新唐人在线播放](http://32ree4.vsa.corriee.org/xtr.html)
 
 
 ##  [聚缘阁代理安卓201861502版本](https://github.com/dtw9/9/raw/master/201861502.apk)![](https://raw.githubusercontent.com/jyg-1/jyg/master/new.gif)
