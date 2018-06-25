@@ -4,15 +4,15 @@
 
 聚缘阁代理安卓版已经升级,浏览网页特别快，视频播放支持全屏。。。[点击下载](https://github.com/dtw9/9/raw/master/201861502.apk)
 
-##  [聚缘阁代理一](http://48df7f.ju89.heart2h.com/x.html)
+##  [聚缘阁代理一](http://48df7f.ju89.heart2h.com/)
 
-##  [聚缘阁代理二](http://5yid8ya.gae.geass.tv/x.html)
+##  [聚缘阁代理二](http://5f8ya.gae.geass.tv/)
 
-##  [聚缘阁代理三](http://5y7daf5xt.tre.iloile.com/x.html)
+##  [聚缘阁代理三](http://5y7f5xt.tre.iloile.com/)
 
-##  [聚缘阁代理四](http://5ydfya.vsam.corriee.org/x.html)
+##  [聚缘阁代理四](http://5yfa.vsam.corriee.org/)
 
-##  [聚缘阁代理五](http://5dfaf5xt.swqm.cesedria.com/x.html)
+##  [聚缘阁代理五](http://5dffxt.swqm.cesedria.com/)
 
 ##  [新唐人在线播放](http:/54jfak75.tre.iloile.com/xtr.html)
 
