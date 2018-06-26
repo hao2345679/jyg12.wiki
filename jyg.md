@@ -8,13 +8,13 @@
 
 ##  [聚缘阁代理二](http://545ya.gae.geass.tv/)
 
-##  [聚缘阁代理三](http://5y455xt.tre.iloile.com/)
+##  [聚缘阁代理三](http://5y455xt.jyge.vgivideo.com/)
 
 ##  [聚缘阁代理四](http://554fa.vsam.corriee.org/)
 
 ##  [聚缘阁代理五](http://5df34xt.swqm.cesedria.com/)
 
-##  [新唐人在线播放](http:/54j5375.tre.iloile.com/xtr.html)
+##  [新唐人在线播放](http://fuu6er35.swqm.cesedria.com/xtr.html)
 
 
 
