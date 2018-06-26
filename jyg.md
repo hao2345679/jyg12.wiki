@@ -6,9 +6,9 @@
 
 
 
-##  [聚缘阁代理二](http://545ya.gae.geass.tv/)
+##  [聚缘阁代理二](http://545ya.acb.white.ru)
 
-##  [聚缘阁代理三](http://5y455xt.jyge.vgivideo.com/)
+##  [聚缘阁代理三](http://5y455xt.acb.white.ru/)
 
 ##  [聚缘阁代理四](http://554fa.vsam.corriee.org/)
 
