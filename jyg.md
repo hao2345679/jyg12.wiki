@@ -6,11 +6,11 @@
 
 ##  [聚缘阁代理一](http://25re9y4.aew.izki.me/)
 
-##  [聚缘阁代理二](http://5y7ry9ra.aew.izki.me/)
+##  [聚缘阁代理二](http://5y7ry9ra.eggs.eggsample.com.au/)
 
-##  [聚缘阁代理三](http://5ycrt.626a.prilohy.sk/)
+##  [聚缘阁代理三](http://5ycrt.eggs.eggsample.com.au/)
 
-##  [聚缘阁代理四](http://57x64ga.626a.prilohy.sk/)
+##  [新唐人在线直播](http://57xrt.eggs.eggsample.com.au/xtr.html)
 
 
 
