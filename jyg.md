@@ -6,7 +6,7 @@
 
 ##  [聚缘阁代理一](http://25re9y4.eggs.eggsample.com.au/)
 
-##  [聚缘阁代理二](http://5y7ry9ra.eggs.eggsample.com.au/)
+##  [聚缘阁代理二](http://5y7ry9ra.asfw.bbhlover.com/)
 
 ##  [聚缘阁代理三](http://5ycrt.eggs.eggsample.com.au/)
 
