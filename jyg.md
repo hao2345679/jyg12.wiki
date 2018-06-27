@@ -8,9 +8,9 @@
 
 ##  [聚缘阁代理二](http://123q.cer4.ga)
 
-##  [聚缘阁代理三](http://r55475y.juyuange2.ramenofnyc.com/20180422/)
+##  [聚缘阁代理三](http://r55685y.juyuange2.ramenofnyc.com/20180422/)
 
-##  [新唐人在线直播](http://ytrt.627.aser.com.ve/xtr.html)
+##  [新唐人在线直播](http://yt325.627.aser.com.ve/xtr.html)
 
 
 
