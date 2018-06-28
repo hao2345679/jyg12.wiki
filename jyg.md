@@ -6,6 +6,7 @@
 
 ##  [聚缘阁代理一](http://t.cn/RrORQyD)
 
+##  [聚缘阁代理二](https://s3.amazonaws.com/dtw/index.html)
 
 ##  [新唐人在线直播](http://t.cn/RrORSdI)
 
