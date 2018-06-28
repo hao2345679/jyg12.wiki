@@ -8,6 +8,8 @@
 
 ##  [聚缘阁代理二](https://s3.amazonaws.com/dtw/index.html)
 
+##  [聚缘阁代理四](https://s3-ap-southeast-1.amazonaws.com/jyg4/index.html)
+
 ##  [新唐人在线直播](http://t.cn/RrORSdI)
 
 
