@@ -7,7 +7,7 @@
 ##  [聚缘阁代理一](http://t.cn/Rr0Xfd3)
 
 
-##  [新唐人在线直播](http://t.cn/RrC5meO)
+##  [新唐人在线直播](http://225414.cdd3.promotionalbabyproducts.com/xtr.html)
 
 
 
