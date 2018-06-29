@@ -6,12 +6,18 @@
 
 ##  [聚缘阁代理一](http://t.cn/RrORQyD)
 
-##  [聚缘阁代理二](https://s3.amazonaws.com/dtw/index.html)
-
-##  [聚缘阁代理四](https://s3-ap-southeast-1.amazonaws.com/jyg4/index.html)
 
 ##  [新唐人在线直播](http://t.cn/RrORSdI)
 
+## 亚马逊镜像  
+
+时而可访问，全凭好运气！
+
+## [镜像一](https://s3.amazonaws.com/dtw/index.html)
+
+## [镜像二](https://s3.ap-northeast-2.amazonaws.com/haojyg/index.html)
+
+## [镜像三](https://s3-ap-southeast-1.amazonaws.com/jyg4/index.html)
 
 
 
