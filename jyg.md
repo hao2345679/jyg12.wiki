@@ -6,7 +6,9 @@
 
 ##  [聚缘阁代理一](http://u6.gg/dFE2p)
 
-##  [新唐人网络直播](http://u6.gg/dFJwT)
+##  [新唐人网络直播电脑版](http://u6.gg/dFJwT)
+
+##  [新唐人网络直播手机版](http://u6.gg/dFJC2)
 
 ## 亚马逊镜像  
 
