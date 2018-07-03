@@ -6,9 +6,8 @@
 
 **新唐人直播只是晚上对外开放**
 
-##  [聚缘阁代理一](http://x.co/jygtz)
+##  [聚缘阁代理一](https://x.co/dtwtz3)
 
-##  [聚缘阁代理二](http://u6.gg/dGNQT)
 
 ##  [新唐人网络直播电脑版](http://x.co/dtwwz)
 
