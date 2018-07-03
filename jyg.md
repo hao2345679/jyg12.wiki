@@ -11,7 +11,7 @@
 
 ##  [新唐人网络直播电脑版](http://x.co/xtrzb2)
 
-##  [新唐人网络直播手机版](https://x.co/xtrsj)
+##  [新唐人网络直播手机版](https://x.co/xtrsj1)
 
 
 
