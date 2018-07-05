@@ -18,13 +18,7 @@
 
 ## 亚马逊镜像  
 
-时而可访问，全凭好运气！
-
-## [镜像一](https://s3.amazonaws.com/dtw/index.html)
-
-## [镜像二](https://s3.ap-northeast-2.amazonaws.com/haojyg/index.html)
-
-## [镜像三](https://s3-ap-southeast-1.amazonaws.com/jyg4/index.html)
+_维护中。。。_
 
 
 
