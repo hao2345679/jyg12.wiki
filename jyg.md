@@ -4,7 +4,9 @@
 
 聚缘阁代理安卓版已经升级,浏览网页特别快，视频播放支持全屏。。。[点击下载](https://github.com/dtw9/9/raw/master/201861502.apk)
 
-**本站域名https://git.io/juyuange 请收藏备用**
+**本站域名请收藏备用：https://git.io/juyuange **
+
+**免费提供翻墙看禁闻，看youtube视频，无限宽带，欢迎使用**
 
 ##  [动态网](https://dt99.zw24f.ga/588)
 
