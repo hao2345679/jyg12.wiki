@@ -6,12 +6,18 @@
 
 **请推荐给大家访问**
 
-##  [聚缘阁代理一](http://x.co/98857478)
+##  [动态网](https://dt99.zw24f.ga/588)
+
+##  [新唐人](https://xtv.zw24f.ga/5)
+
+##  [youtube](https://you9.zw24f.ga/17)
+
+##  [聚缘阁](https://j8.hc3e.cf/)
 
 
-##  [新唐人网络直播电脑版](http://x.co/hao369tv)
+##  [新唐人网络直播电脑版](http://j84fk5.e45.esticoders.com/xtr.html)
 
-##  [新唐人网络直播手机版](https://x.co/xtrsj1)
+##  [新唐人网络直播手机版](http://j84fk5.e45.esticoders.com/sj.html)
 
 
 
