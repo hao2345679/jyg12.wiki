@@ -10,9 +10,7 @@
 
 **新唐人在线播放及翻墙新镜像**https://git.io/ntdtv
 
-##  [新唐人直播](http://u915ryx.xtv.xmrlab.com/tv.html)
 
-##  [新唐人直播](http://u913ryx.xtv.xmrlab.com/sj.html)
 
 
 ##  [动态网](https://dt89.zw24f.ga/588)
