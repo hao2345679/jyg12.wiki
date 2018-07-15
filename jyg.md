@@ -10,6 +10,11 @@
 
 **新唐人在线播放及翻墙新镜像**https://git.io/ntdtv
 
+##  [新唐人直播](http://54a.ty2.tygyx.cc/tv.html)
+
+##  [新唐人直播](http://54a2.ty2.tygyx.cc/sj.html)
+
+
 ##  [动态网](https://dt89.zw24f.ga/588)
 
 ##  [新唐人](https://xtv.zw24f.ga/5)
@@ -19,9 +24,6 @@
 ##  [youtube](https://you9.zw24f.ga/17)
 
 
-##  [新唐人直播](http://2585.jgw.886vod.cc/tv.html)
-
-##  [新唐人直播](http://2658.jgw.886vod.cc/sj.html)
 
 
 
