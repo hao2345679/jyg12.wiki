@@ -8,6 +8,8 @@
 
 **免费提供翻墙看真实新闻，看youtube视频，无限宽带，欢迎使用**
 
+**新唐人在线播放及翻墙新镜像**https://git.io/ntdtv
+
 ##  [动态网](https://dt99.zw24f.ga/588)
 
 ##  [新唐人](https://xtv.zw24f.ga/5)
