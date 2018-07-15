@@ -1,6 +1,6 @@
 **请来信索取长久稳定网址**
 
-# 本站新的好记域名：https://git.io/juyuange
+
 
 # 本站固定域名https://git.io/jw1   【**jw就是禁网的缩写**】
 
