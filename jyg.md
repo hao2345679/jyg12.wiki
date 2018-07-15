@@ -19,9 +19,9 @@
 ##  [youtube](https://you9.zw24f.ga/17)
 
 
-##  [新唐人网络直播电脑版](http://25e2.jgw.886vod.cc/tv.html)
+##  [新唐人直播](http://2585.jgw.886vod.cc/tv.html)
 
-##  [新唐人网络直播手机版](http://2w32.jgw.886vod.cc/sj.html)
+##  [新唐人直播](http://2658.jgw.886vod.cc/sj.html)
 
 
 
