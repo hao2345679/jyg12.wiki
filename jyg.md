@@ -1,21 +1,16 @@
 ![](https://raw.githubusercontent.com/hao369/a/master/j.jpg)
 
-**【公告】代理大升级，全程SSL加密传送，支持youtube视频、新唐人视频、大纪元视频播放。。。**
+
 
 聚缘阁代理安卓版已经升级,浏览网页特别快，视频播放支持全屏。。。[点击下载](https://github.com/dtw9/9/raw/master/201861502.apk)
 
 **本站域名请收藏备用：**https://git.io/juyuange 
 
-**免费提供翻墙看真实新闻，看youtube视频，无限宽带，欢迎使用**
-
-**新唐人在线播放及翻墙新镜像**https://git.io/ntdtv
 
 
+##  [代理入口一](http://21.23.1ag.co.za/)
 
-
-##  [动态网](https://a652.a33r.tk/588)
-
-##  [新唐人](https://a65f3.a33r.tk/5)
+##  [代理入口二](http://21.23.1ag.co.za/)
 
 ##  [聚缘阁](https://feuw.hc3e.cf/)
 
