@@ -13,13 +13,13 @@
 
 
 
-##  [动态网](https://aasf2.a33r.tk/588)
+##  [动态网](https://a652.a33r.tk/588)
 
-##  [新唐人](https://aasf3.a33r.tk/5)
+##  [新唐人](https://a65f3.a33r.tk/5)
 
-##  [聚缘阁](https://few.hc3e.cf/)
+##  [聚缘阁](https://feuw.hc3e.cf/)
 
-##  [youtube](https://aeder.a33r.tk/17)
+##  [youtube](https://a87r.a33r.tk/17)
 
 
 
