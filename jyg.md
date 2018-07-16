@@ -17,7 +17,7 @@
 
 ##  [新唐人](https://aas3.zw24f.ga/5)
 
-##  [聚缘阁](https://j8.hc3e.cf/)
+##  [聚缘阁](https://588v.hc3e.cf/)
 
 ##  [youtube](https://aeer.zw24f.ga/17)
 
