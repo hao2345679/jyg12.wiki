@@ -17,7 +17,7 @@
 
 ##  [新唐人](https://aasf3.a33r.tk/5)
 
-##  [聚缘阁](https://5857.hc3e.cf/)
+##  [聚缘阁](https://few.hc3e.cf/)
 
 ##  [youtube](https://aeder.a33r.tk/17)
 
