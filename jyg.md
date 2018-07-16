@@ -1,9 +1,9 @@
 ![](https://raw.githubusercontent.com/hao369/a/master/j.jpg)
 
 
-[聚缘阁代理安卓版](https://github.com/dtw9/9/raw/master/201861502.apk)
 
-**本站域名请收藏备用：**https://git.io/juyuange 
+
+
 
 
 
@@ -11,9 +11,11 @@
 
 ##  [代理入口二](http://21.23.1ag.co.za/)
 
-##  [聚缘阁](https://feuw.hc3e.cf/)
+##  [聚缘阁代理安卓版](https://github.com/dtw9/9/raw/master/201861502.apk)
 
-##  [youtube](https://a87r.a33r.tk/17)
+
+
+
 
 
 
