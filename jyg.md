@@ -9,7 +9,7 @@
 
 ##  [代理入口一](http://21.23.1ag.co.za/)
 
-##  [代理入口二](http://21.23.1ag.co.za/)
+##  [代理入口二](http://25.23.1ag.co.za/)
 
 ##  [聚缘阁代理安卓版](https://github.com/dtw9/9/raw/master/201861502.apk)
 
