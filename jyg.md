@@ -9,7 +9,7 @@
 
 ##  [代理入口一](https://daili-2.herokuapp.com/254)
 
-##  [代理入口二](https://ddfe.j88h.ga/2547)
+##  [代理入口二](https://daili9.herokuapp.com/214)
 
 ##  [聚缘阁代理安卓版](https://github.com/dtw9/9/raw/master/201861502.apk)
 
