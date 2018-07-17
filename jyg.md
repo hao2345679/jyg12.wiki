@@ -7,9 +7,9 @@
 
 
 
-##  [代理入口一](http://254.fc3.fclin.me)
+##  [代理入口一](https://2try.j88h.ga/2547)
 
-##  [代理入口二](http://365.fc3.fclin.me/147)
+##  [代理入口二](https://2tr5.j88h.ga/2547)
 
 ##  [聚缘阁代理安卓版](https://github.com/dtw9/9/raw/master/201861502.apk)
 
