@@ -7,9 +7,9 @@
 
 
 
-##  [代理入口一](http://147ung9.ea.epigen.tk/5874)
+##  [代理入口一](http://254.fc3.fclin.me)
 
-##  [代理入口二](http://147ung9.ea.epigen.tk/147)
+##  [代理入口二](http://365.fc3.fclin.me/147)
 
 ##  [聚缘阁代理安卓版](https://github.com/dtw9/9/raw/master/201861502.apk)
 
