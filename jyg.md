@@ -7,7 +7,7 @@
 
 
 
-##  [代理入口一](https://54re3.j88h.ga/2547)
+##  [代理入口一](https://daili-2.herokuapp.com/254)
 
 ##  [代理入口二](https://ddfe.j88h.ga/2547)
 
