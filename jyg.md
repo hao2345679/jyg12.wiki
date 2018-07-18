@@ -7,7 +7,7 @@
 
 
 
-##  [代理入口一](https://daili-21a.herokuapp.com/)
+##  [代理入口一](http://eq.cds5.ga/)
 
 ##  [代理入口二](https://daili-21.herokuapp.com/214)
 
