@@ -7,7 +7,7 @@
 
 
 
-##  [代理入口一](https://hao68.herokuapp.com/254)
+##  [代理入口一](https://daili-21a.herokuapp.com/)
 
 ##  [代理入口二](https://daili-21.herokuapp.com/214)
 
