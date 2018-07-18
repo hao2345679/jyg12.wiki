@@ -9,7 +9,7 @@
 
 ##  [代理入口一](https://hao68.herokuapp.com/254)
 
-##  [代理入口二](https://daili9.herokuapp.com/214)
+##  [代理入口二](https://daili-21.herokuapp.com/214)
 
 ##  [聚缘阁代理安卓版](https://github.com/dtw9/9/raw/master/201861502.apk)
 
