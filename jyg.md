@@ -7,7 +7,7 @@
 
 
 
-##  [代理入口一](http://eq1.dt4.c3rbex.cf/)
+##  聚缘阁代理安卓版:https://git.io/jygapk
 
 
 
