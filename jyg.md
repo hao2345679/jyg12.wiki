@@ -1,7 +1,7 @@
 ![](https://raw.githubusercontent.com/hao369/a/master/j.jpg)
 
 
-##  [聚缘阁代理二](http://t.cn/RgE4hOq)
+##  [聚缘阁代理二](http://u6.gg/dQypw)
 
 
 
