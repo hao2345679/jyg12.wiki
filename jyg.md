@@ -1,11 +1,9 @@
 ![](https://raw.githubusercontent.com/hao369/a/master/j.jpg)
 
 
-
-
+##  [聚缘阁代理二](http://dwz.cn/mSgE2BV5)
 
 ##  [聚缘阁代理一](http://t.cn/RgReYED)
-
 
 ##  聚缘阁代理安卓版:https://git.io/jygapk
 
