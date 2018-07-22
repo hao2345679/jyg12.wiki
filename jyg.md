@@ -1,7 +1,7 @@
 ![](https://raw.githubusercontent.com/hao369/a/master/j.jpg)
 
 
-##  [聚缘阁代理二](http://5324.g43.gleichsam.org)
+##  [聚缘阁代理二](https://0x9.me/tPZ36)
 
 
 
