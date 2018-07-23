@@ -29,7 +29,7 @@ https://git.io/jygapk
 
 时而可访问 请逐一点击
 
-### **[入口一](https://s3-ap-northeast-1.amazonaws.com/dtw1/dtw.html)** **[入口二](https://s3.ap-northeast-2.amazonaws.com/dtw2/dtw.html)**
+### **[入口一](https://2xrhcac322.execute-api.us-east-1.amazonaws.com/e)** **[入口二](https://s3.ap-northeast-2.amazonaws.com/dtw2/dtw.html)**
 
 ### **[入口三](https://s3-ap-southeast-2.amazonaws.com/dtw3/dtw.html)**  **[入口四](https://s3.ca-central-1.amazonaws.com/dtw4/dtw.html)**
 
