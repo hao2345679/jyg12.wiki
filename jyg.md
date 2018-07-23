@@ -1,7 +1,7 @@
 ![](https://raw.githubusercontent.com/hao369/a/master/j.jpg)
 
 
-##  [聚缘阁代理二](https://k9u.katakatamutiara.club/2546987)
+##  [聚缘阁代理二](https://x.co/ddg)
 
 
 
