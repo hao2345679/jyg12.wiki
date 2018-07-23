@@ -8,7 +8,9 @@
 
 
 
-##  聚缘阁代理安卓版:https://git.io/jygapk
+##  聚缘阁代理安卓版
+
+https://git.io/jygapk
 
 
 
