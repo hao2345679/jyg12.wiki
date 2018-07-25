@@ -1,28 +1,6 @@
 ![](https://raw.githubusercontent.com/hao369/a/master/j.jpg)
 
 
-
-
-##  [聚缘阁代理二](https://x.co/ddg)
-
-
-##  聚缘阁代理安卓版
-
-https://git.io/jygapk
-
-
-
-##  [聚缘阁代理安卓版](https://github.com/dtw9/9/raw/master/201861502.apk)
-
-
-
-
-
-
-
-
-
-
 ## 亚马逊翻墙代理 
 
 时而可访问 请逐一点击
@@ -37,3 +15,6 @@ https://git.io/jygapk
 ###  **[入口七](https://s3-us-west-1.amazonaws.com/dtw7/dtw.html)**  **[入口八](https://s3-ap-northeast-1.amazonaws.com/dtw0/dtw.html)**
 
 
+##  聚缘阁代理安卓版
+
+https://git.io/jygapk
