@@ -1,9 +1,6 @@
 ![](https://raw.githubusercontent.com/hao369/a/master/j.jpg)
 
 
-##  [聚缘阁代理二](https://x.co/ddg)
-
-##  [聚缘阁]( https://nnpsmlz7u8.execute-api.us-east-2.amazonaws.com/hao)
 
 
 
