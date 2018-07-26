@@ -7,7 +7,7 @@
 
 ### **[入口一](https://s3.amazonaws.com/dtw/jyg.html)** **[入口二](https://s3.ap-northeast-2.amazonaws.com/haojyg/jyg.html)**
 
-### **[入口三](https://s3-ap-southeast-2.amazonaws.com/dtw3/dtw.html)**  **[入口四](https://s3.ca-central-1.amazonaws.com/dtw4/dtw.html)**
+### **[入口三](https://s3-ap-southeast-1.amazonaws.com/jyg4/jyg.html)**  **[入口四](https://s3.ca-central-1.amazonaws.com/dtw4/dtw.html)**
 
 ### **[入口五](https://s3.amazonaws.com/dtw5/dtw.html)**  **[入口六](https://s3-us-west-2.amazonaws.com/dtw6/dtw.html)**
 
