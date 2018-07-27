@@ -1,4 +1,10 @@
 
-# 本站固定域名https://git.io/juyuange
+# 本站固定域名
 
-联系聚缘阁 juyuange@gmail.com
+https://git.io/juyuange
+
+联系聚缘阁： juyuange@gmail.com
+
+**突破封锁、获取信息**
+
+**解禁思想、重获自由**
