@@ -2,6 +2,9 @@
 
 ## 轻松翻墙、从聚缘阁开始
 
+###  [新唐人在线播放](https://40z00uhnp1.execute-api.us-east-2.amazonaws.com/xtr)
+
+###  [在线播放手机版](https://3r5lhxe3n9.execute-api.us-east-2.amazonaws.com/xtrsj)
 
 ## 亚马逊翻墙代理 
 
