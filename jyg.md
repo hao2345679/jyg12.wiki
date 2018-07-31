@@ -3,9 +3,9 @@
 
 
 
-## 亚马逊翻墙代理 
+## 聚缘阁代理 
 
-时而可访问 请逐一点击
+ 请逐一点击 
 
 ### **[入口一](https://s3.amazonaws.com/dtw/jyg.html)** **[入口二](https://s3.eu-west-2.amazonaws.com/jyg2/jyg.html)**
 
@@ -22,4 +22,6 @@
 
 ##  聚缘阁代理安卓版
 
-https://git.io/jygapk
+高速稳定，全程加密，可以观看youtube
+
+### https://git.io/jygapk
