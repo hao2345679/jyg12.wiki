@@ -17,6 +17,9 @@
 ###  **[入口七](https://s3-us-west-1.amazonaws.com/jyg6/jyg.html)**  **[入口八](https://s3-eu-west-1.amazonaws.com/jyg8/jyg.html)**
 
 
+###  **[入口九](https://s3.eu-central-1.amazonaws.com/jyg3/jyg.html)**  **[入口十](https://s3-ap-southeast-2.amazonaws.com/jyg1/jyg.html)**
+
+
 ##  聚缘阁代理安卓版
 
 https://git.io/jygapk
