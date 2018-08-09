@@ -1,7 +1,7 @@
 
 ![](https://raw.githubusercontent.com/hao369/a/master/j.jpg)
 
-
+### [高速入口](https://1l11vqw1kc.execute-api.ap-northeast-2.amazonaws.com/d)
 
 ## 聚缘阁翻墙代理 
 
