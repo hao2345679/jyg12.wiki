@@ -9,6 +9,7 @@
 
 ###  [聚缘阁视频网]( https://6tzjzrriw9.execute-api.ap-northeast-2.amazonaws.com/jygtv)
 
+###  [新唐人在线播放]( https://cmlm3qmcy4.execute-api.us-east-2.amazonaws.com/v2)
 
 ### [新唐人高速入口](https://ds3fhsuuwg.execute-api.ap-northeast-2.amazonaws.com/99/?id=5)
 
