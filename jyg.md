@@ -5,6 +5,8 @@
 
 ## 轻松翻墙、从聚缘阁开始
 
+_全程SSL加密传送_
+
 ### [动态网高速入口](https://ds3fhsuuwg.execute-api.ap-northeast-2.amazonaws.com/99)
 
 ###  [聚缘阁高速入口]( https://nnpsmlz7u8.execute-api.us-east-2.amazonaws.com/hao)
