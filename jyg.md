@@ -5,6 +5,8 @@
 
 ## 轻松翻墙、从聚缘阁开始
 
+**本站固定域名https://git.io/juyuange**
+
 _全程SSL加密传送_
 
 ### [动态网高速入口](https://ds3fhsuuwg.execute-api.ap-northeast-2.amazonaws.com/99)
