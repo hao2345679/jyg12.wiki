@@ -9,24 +9,25 @@
 
 _全程SSL加密传送_
 
-### [动态网高速入口](https://ds3fhsuuwg.execute-api.ap-northeast-2.amazonaws.com/99)
-
-
-
+### [动态网高速入口](https://qq2bgj5g93.execute-api.ap-northeast-1.amazonaws.com/ok)
 
 ###  [聚缘阁视频网](https://dca4hqir96.execute-api.ap-southeast-1.amazonaws.com/tv2)
 
 ###  [新唐人在线播放]( https://cmlm3qmcy4.execute-api.us-east-2.amazonaws.com/v2)
 
-### [新唐人高速入口](https://ds3fhsuuwg.execute-api.ap-northeast-2.amazonaws.com/99/?id=5)
+### [新唐人高速入口](https://qq2bgj5g93.execute-api.ap-northeast-1.amazonaws.com/ok/?id=5)
 
-### [明慧网高速入口](https://ds3fhsuuwg.execute-api.ap-northeast-2.amazonaws.com/99/?id=3)
+### [明慧网高速入口](https://qq2bgj5g93.execute-api.ap-northeast-1.amazonaws.com/ok/?id=3)
 
-### [大纪元高速入口](https://ds3fhsuuwg.execute-api.ap-northeast-2.amazonaws.com/99/?id=7)
+### [大纪元高速入口](https://qq2bgj5g93.execute-api.ap-northeast-1.amazonaws.com/ok/?id=7)
 
-### [退党网高速入口](https://ds3fhsuuwg.execute-api.ap-northeast-2.amazonaws.com/99/?id=8)
+### [退党网高速入口](https://qq2bgj5g93.execute-api.ap-northeast-1.amazonaws.com/ok/?id=8)
 
-### [youtube视频网](https://ds3fhsuuwg.execute-api.ap-northeast-2.amazonaws.com/99/?id=17)
+### [禁闻网高速入口](https://qq2bgj5g93.execute-api.ap-northeast-1.amazonaws.com/ok/?id=16)
+
+### [youtube视频网](https://qq2bgj5g93.execute-api.ap-northeast-1.amazonaws.com/ok/?id=17)
+
+
 
 ## 聚缘阁翻墙代理 
 
