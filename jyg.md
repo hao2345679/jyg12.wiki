@@ -11,7 +11,7 @@ _全程SSL加密传送_
 
 
 
-###  [动态网高速口二](https://2bn9nebjz1.execute-api.us-east-2.amazonaws.com/ds)
+
 
 ###  [动态网高速口二](https://x.co/ddg)
 
