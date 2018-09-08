@@ -12,7 +12,7 @@ _全程SSL加密传送_
 
 
 
-
+###  [动态网高速入口](https://lbs3fqw945.execute-api.ap-northeast-1.amazonaws.com/jx)
 
 ###  [动态网高速口一](https://x.co/ddg)
 
