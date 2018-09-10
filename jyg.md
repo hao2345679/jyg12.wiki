@@ -12,9 +12,6 @@ _全程SSL加密传送_
 
 
 
-###  [动态网高速入口](https://lbs3fqw945.execute-api.ap-northeast-1.amazonaws.com/jx)
-
-###  [动态网高速口一](https://neshv501d3.execute-api.us-east-1.amazonaws.com/om)
 
 ###  [动态网高速口二](https://x.co/ddg)
 
@@ -23,7 +20,7 @@ _全程SSL加密传送_
 
 ###  [聚缘阁视频网](https://dca4hqir96.execute-api.ap-southeast-1.amazonaws.com/tv2)
 
-###  [聚缘阁高速入口](https://nnpsmlz7u8.execute-api.us-east-2.amazonaws.com/hao)
+
 
 
 ## 聚缘阁翻墙代理 
