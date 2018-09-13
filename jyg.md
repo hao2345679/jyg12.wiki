@@ -9,7 +9,7 @@
 
 _全程SSL加密传送_
 
-
+### [动态网高速入口](https://me1yafdgw9.execute-api.ap-northeast-2.amazonaws.com/j?id=2)
 
 ###  [动态网高速口二](https://x.co/ddg)
 
