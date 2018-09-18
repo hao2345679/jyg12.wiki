@@ -24,6 +24,10 @@ _全程SSL加密传送_
 
 ### [明慧网高速入口](https://me1yafdgw9.execute-api.ap-northeast-2.amazonaws.com/j/?id=3)
 
+### [法轮大法网入口](https://me1yafdgw9.execute-api.ap-northeast-2.amazonaws.com/j/?id=15)
+
+### [禁闻网高速入口](https://me1yafdgw9.execute-api.ap-northeast-2.amazonaws.com/j/?id=16)
+
 ###  [动态网高速口二](https://x.co/ddg)
 
 ###  [动态网高速口三](https://x.co/ddf)
