@@ -9,7 +9,7 @@
 
 _全程SSL加密传送_
 
-###  [动态网高速入口](http://lin1.yapiforum.net/2)
+###  [动态网高速入口](http://lin2.yapiforum.net/2)
 
  ###  [聚缘阁代理镜像](https://lbs3fqw945.execute-api.ap-northeast-1.amazonaws.com/b)
 
