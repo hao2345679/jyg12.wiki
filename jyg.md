@@ -13,9 +13,9 @@ _全程SSL加密传送_
 
 ###  [退党网高速入口](http://y22a.yapiforum.net/8)
 
-###  [大纪元高速入口](http://y22a.yapiforum.net/7)
+###  [大纪元高速入口](http://lin1.9987.us/7)
 
-###  [新唐人高速入口](http://y22a.yapiforum.net/5)
+###  [新唐人高速入口](http://lin1.9987.us/5)
 
  ###  [聚缘阁代理镜像](https://lbs3fqw945.execute-api.ap-northeast-1.amazonaws.com/b)
 
