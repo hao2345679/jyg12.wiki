@@ -9,13 +9,13 @@
 
 _全程SSL加密传送_
 
-###  [动态网高速入口](https://0es6ll4086.execute-api.us-east-2.amazonaws.com/h/?id=2)
+###  [动态网高速入口](https://dhps96it0d.execute-api.ap-northeast-2.amazonaws.com/j1/?id=2)
 
-###  [退党网高速入口](https://0es6ll4086.execute-api.us-east-2.amazonaws.com/h/?id=8)
+###  [退党网高速入口](https://dhps96it0d.execute-api.ap-northeast-2.amazonaws.com/j1/?id=8)
 
-###  [大纪元高速入口](https://0es6ll4086.execute-api.us-east-2.amazonaws.com/h/?id=7)
+###  [大纪元高速入口](https://dhps96it0d.execute-api.ap-northeast-2.amazonaws.com/j1/?id=7)
 
-###  [新唐人高速入口](https://0es6ll4086.execute-api.us-east-2.amazonaws.com/h/?id=5)
+###  [新唐人高速入口](https://dhps96it0d.execute-api.ap-northeast-2.amazonaws.com/j1/?id=5)
 
  ###  [聚缘阁代理镜像](https://lbs3fqw945.execute-api.ap-northeast-1.amazonaws.com/b)
 
@@ -27,6 +27,7 @@ _全程SSL加密传送_
 ###  [动态网高速口二](https://x.co/ddg)
 
 ###  [动态网高速口三](https://x.co/ddf)
+
 
 
 
