@@ -26,6 +26,11 @@ _全程SSL加密传送_
 
 ###  [聚缘阁视频网](https://39fk9p24uk.execute-api.ap-northeast-2.amazonaws.com/k)
 
+###  [禁闻网高速入口](http://12r.ghvj.ga/16)
+
+###  [明慧网高速入口](http://12r.ghvj.ga/3)
+
+###  [法轮大法入口一](http://12r.ghvj.ga/15)
 
 ###  [动态网高速口二](https://x.co/ddg)
 
