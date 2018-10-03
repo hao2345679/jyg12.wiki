@@ -9,6 +9,8 @@
 
 _全程SSL加密传送_
 
+###  [新唐人在线播放](http://xtr1.1jje.lvuk.cf)![](https://raw.githubusercontent.com/hao369/a/master/benzoutuijian.gif)
+
 ### [动态网高速入口](https://borzughiib.execute-api.us-east-2.amazonaws.com/c/?id=2)
 
 ### [退党网高速入口](https://borzughiib.execute-api.us-east-2.amazonaws.com/c/?id=8)
