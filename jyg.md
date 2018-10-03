@@ -9,7 +9,7 @@
 
 _全程SSL加密传送_
 
-###  [新唐人在线播放](http://xtr1.1jje.lvuk.cf)![](https://raw.githubusercontent.com/hao369/a/master/benzoutuijian.gif)
+###  [新唐人在线播放](http://xtra.1jje.lvuk.cf)![](https://raw.githubusercontent.com/hao369/a/master/benzoutuijian.gif)
 
 ###  [聚缘阁视频网](http://tv1.1jje.lvuk.cf)
 
