@@ -11,7 +11,7 @@ _全程SSL加密传送_
 
 ###  [新唐人在线播放](http://xtra.1jje.lvuk.cf)![](https://raw.githubusercontent.com/hao369/a/master/benzoutuijian.gif)
 
-###  [聚缘阁视频网](http://tv.bihy.gq)
+###  [聚缘阁视频网](http://tv2.fs32.tk)
 
 
 ### [动态网高速入口](https://0dtjf6gvye.execute-api.ap-northeast-2.amazonaws.com/n/?id=2)
