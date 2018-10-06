@@ -11,7 +11,6 @@ _全程SSL加密传送_
 
 
 
- ###  [聚缘阁代理论坛](http://bbs.ijyg.izki.me)
 
 ###  [聚缘阁-古典音乐](http://j1a.ijyg.izki.me/t-1-7)![](https://raw.githubusercontent.com/hao369/a/master/mianfei.gif)
 
