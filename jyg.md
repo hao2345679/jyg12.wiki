@@ -22,7 +22,7 @@ _全程SSL加密传送_
 
  ###  [聚缘阁代理镜像](https://1w6ovt0hsi.execute-api.us-east-2.amazonaws.com/1)
 
-###  [新唐人在线播放](http://xa.ijyg.izki.me)![](https://raw.githubusercontent.com/hao369/a/master/benzoutuijian.gif)
+###  [新唐人在线播放](http://x33r.ijyg.izki.me)![](https://raw.githubusercontent.com/hao369/a/master/benzoutuijian.gif)
 
 ### [退党网高速入口](https://rs82s2y7zh.execute-api.us-east-2.amazonaws.com/f/?id=8)
 
