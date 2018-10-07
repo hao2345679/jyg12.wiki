@@ -20,6 +20,7 @@ _全程SSL加密传送_
 
 ###  [聚缘阁视频网](http://v22a.ijyg.izki.me)
 
+ ###  [聚缘阁代理镜像](https://1w6ovt0hsi.execute-api.us-east-2.amazonaws.com/1)
 
 ###  [新唐人在线播放](http://xa.ijyg.izki.me)![](https://raw.githubusercontent.com/hao369/a/master/benzoutuijian.gif)
 
