@@ -14,10 +14,10 @@ _全程SSL加密传送_
 
 ### [动态网高速入口](https://3k7vhdz9f3.execute-api.us-east-2.amazonaws.com/v/?id=2)
 
-###  [聚缘阁视频网](http://v22a.ijyg.izki.me)
 
 
-###  [新唐人在线播放](http://x33r.ijyg.izki.me)![](https://raw.githubusercontent.com/hao369/a/master/benzoutuijian.gif)
+
+###  [新唐人在线播放](http://sa12.fert.gq)![](https://raw.githubusercontent.com/hao369/a/master/benzoutuijian.gif)
 
 ### [退党网高速入口](https://3k7vhdz9f3.execute-api.us-east-2.amazonaws.com/v/?id=8)
 
