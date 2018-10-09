@@ -17,9 +17,9 @@ _全程SSL加密传送_
 
 ### [大纪元高速入口]( https://1m6x3sy8b1.execute-api.ap-northeast-2.amazonaws.com/858/?id=7)
 
-### [退党网高速入口]( https://4tmf9agwec.execute-api.ap-northeast-2.amazonaws.com/fd/?id=8)
+### [退党网高速入口](  https://64jdzbuctj.execute-api.ap-southeast-1.amazonaws.com/grer/?id=8)
 
-### [明慧网高速入口]( https://4tmf9agwec.execute-api.ap-northeast-2.amazonaws.com/fd/?id=3)
+### [明慧网高速入口](  https://64jdzbuctj.execute-api.ap-southeast-1.amazonaws.com/grer/?id=3)
 
 
 ### [法轮大法网入口]( https://4tmf9agwec.execute-api.ap-northeast-2.amazonaws.com/fd/?id=15)
