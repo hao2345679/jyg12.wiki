@@ -15,13 +15,13 @@ _全程SSL加密传送_
 
 ###  [新唐人在线播放](http://sa12.fert.gq)![](https://raw.githubusercontent.com/hao369/a/master/benzoutuijian.gif)
 
-### [退党网高速入口]( http://hao369.hirf.ga/?id=8)
-
-### [明慧网高速入口]( http://hao369.hirf.ga/?id=3)
-
 ### [新唐人高速入口]( http://hao369.hirf.ga/?id=5)
 
 ### [大纪元高速入口]( http://hao369.hirf.ga/?id=7)
+
+### [退党网高速入口]( http://hao369.hirf.ga/?id=8)
+
+### [明慧网高速入口]( http://hao369.hirf.ga/?id=3)
 
 ### [法轮大法网入口]( http://hao369.hirf.ga/?id=15)
 
