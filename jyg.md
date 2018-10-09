@@ -9,7 +9,7 @@
 
 _全程SSL加密传送_
 
-### [动态网高速入口]( https://4tmf9agwec.execute-api.ap-northeast-2.amazonaws.com/fd/?id=2)
+### [动态网高速入口]( https://8wfb5d57uk.execute-api.ap-southeast-1.amazonaws.com/k/?id=2)
 
 ###  [新唐人在线播放](http://sa12.fert.gq)![](https://raw.githubusercontent.com/hao369/a/master/benzoutuijian.gif)
 
