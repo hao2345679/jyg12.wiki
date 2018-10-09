@@ -22,11 +22,11 @@ _全程SSL加密传送_
 ### [明慧网高速入口](  https://64jdzbuctj.execute-api.ap-southeast-1.amazonaws.com/grer/?id=3)
 
 
-### [法轮大法网入口]( https://4tmf9agwec.execute-api.ap-northeast-2.amazonaws.com/fd/?id=15)
+### [法轮大法网入口](  https://f18jxm2eq3.execute-api.ap-southeast-1.amazonaws.com/9841/?id=15)
 
-### [禁闻网高速入口]( https://4tmf9agwec.execute-api.ap-northeast-2.amazonaws.com/fd/?id=16)
+### [禁闻网高速入口](  https://f18jxm2eq3.execute-api.ap-southeast-1.amazonaws.com/9841/?id=16)
 
-### [youtube视频网]( https://4tmf9agwec.execute-api.ap-northeast-2.amazonaws.com/fd/?id=19)
+### [youtube视频网]( https://f18jxm2eq3.execute-api.ap-southeast-1.amazonaws.com/9841/?id=19)
 
 
 
