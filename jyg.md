@@ -13,9 +13,6 @@ _全程SSL加密传送_
 
 ### [动态网高速入口](https://6100ct4qc5.execute-api.us-east-2.amazonaws.com/kju/?id=2)
 
-### [动态网入口二](https://x.co/ddg)
-
-### [动态网入口三](https://x.co/ddf)
 
 ###  [新唐人在线播放](http://sa12.fert.gq)![](https://raw.githubusercontent.com/hao369/a/master/benzoutuijian.gif)
 
@@ -34,9 +31,13 @@ _全程SSL加密传送_
 
 ### [youtube视频网](https://6100ct4qc5.execute-api.us-east-2.amazonaws.com/kju/?id=19)
 
+## 临时网址入口 
 
+网址有效期为24小时
 
+### [动态网入口二](https://x.co/ddg)
 
+### [动态网入口三](https://x.co/ddf)
 
 
 
@@ -47,7 +48,7 @@ _全程SSL加密传送_
 
 
 
-## 聚缘阁亚马逊镜像入口 
+## 亚马逊镜像入口 
 
 请逐一点击
 
