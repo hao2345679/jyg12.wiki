@@ -13,13 +13,14 @@ _全程SSL加密传送_
 
 ###  [新唐人在线播放](http://sa12.fert.gq)![](https://raw.githubusercontent.com/hao369/a/master/benzoutuijian.gif)
 
+### [新唐人高速入口]( https://4tmf9agwec.execute-api.ap-northeast-2.amazonaws.com/fd/?id=5)
+
+### [大纪元高速入口]( https://4tmf9agwec.execute-api.ap-northeast-2.amazonaws.com/fd/?id=7)
+
 ### [退党网高速入口]( https://4tmf9agwec.execute-api.ap-northeast-2.amazonaws.com/fd/?id=8)
 
 ### [明慧网高速入口]( https://4tmf9agwec.execute-api.ap-northeast-2.amazonaws.com/fd/?id=3)
 
-### [新唐人高速入口]( https://4tmf9agwec.execute-api.ap-northeast-2.amazonaws.com/fd/?id=5)
-
-### [大纪元高速入口]( https://4tmf9agwec.execute-api.ap-northeast-2.amazonaws.com/fd/?id=7)
 
 ### [法轮大法网入口]( https://4tmf9agwec.execute-api.ap-northeast-2.amazonaws.com/fd/?id=15)
 
