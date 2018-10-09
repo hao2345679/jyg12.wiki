@@ -14,7 +14,7 @@ _全程SSL加密传送_
 
 ###  [聚缘阁视频网](http://tve3.fs32.tk/)
 
-###  [新唐人在线播放](http://sa12.fert.gq)![](https://raw.githubusercontent.com/hao369/a/master/benzoutuijian.gif)
+###  [新唐人在线播放]( https://cp25a96llk.execute-api.ap-southeast-1.amazonaws.com/x)![](https://raw.githubusercontent.com/hao369/a/master/benzoutuijian.gif)
 
 ### [新唐人高速入口](  https://m7r8zr4omb.execute-api.ap-southeast-1.amazonaws.com/h/?id=5)
 
