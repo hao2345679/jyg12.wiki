@@ -9,26 +9,25 @@
 
 _全程SSL加密传送_
 
-### [动态网高速入口]( http://d3a2v417o9ta1n.cloudfront.net/2)
+### [动态网高速入口]( https://f0vcb9l9j7.execute-api.ap-southeast-1.amazonaws.com/f/?id=2)
 
 ###  [聚缘阁视频网](http://tve3.fs32.tk/)
 
 ###  [新唐人在线播放](http://sa12.fert.gq)![](https://raw.githubusercontent.com/hao369/a/master/benzoutuijian.gif)
 
-### [新唐人高速入口]( http://d3a2v417o9ta1n.cloudfront.net/5)
+### [新唐人高速入口]( https://f0vcb9l9j7.execute-api.ap-southeast-1.amazonaws.com/f/?id=5)
 
-### [大纪元高速入口]( http://d3a2v417o9ta1n.cloudfront.net/7)
+### [大纪元高速入口]( https://f0vcb9l9j7.execute-api.ap-southeast-1.amazonaws.com/f/?id=7)
 
-### [退党网高速入口]( http://d3a2v417o9ta1n.cloudfront.net/8)
+### [退党网高速入口]( https://f0vcb9l9j7.execute-api.ap-southeast-1.amazonaws.com/f/?id=8)
 
-### [明慧网高速入口]( http://d3a2v417o9ta1n.cloudfront.net/3)
+### [明慧网高速入口]( https://f0vcb9l9j7.execute-api.ap-southeast-1.amazonaws.com/f/?id=3)
 
-### [法轮大法网入口]( http://d3a2v417o9ta1n.cloudfront.net/15)
+### [法轮大法网入口]( https://f0vcb9l9j7.execute-api.ap-southeast-1.amazonaws.com/f/?id=15)
 
-### [禁闻网高速入口]( http://d3a2v417o9ta1n.cloudfront.net/16)
+### [禁闻网高速入口]( https://f0vcb9l9j7.execute-api.ap-southeast-1.amazonaws.com/f/?id=16)
 
-### [youtube视频网]( http://d3a2v417o9ta1n.cloudfront.net/19)
-
+### [youtube视频网]( https://f0vcb9l9j7.execute-api.ap-southeast-1.amazonaws.com/f/?id=19)
 
 
 
