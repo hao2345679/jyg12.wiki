@@ -11,6 +11,8 @@ _全程SSL加密传送_
 
 ### [动态网高速入口]( http://hao369.hirf.ga/?id=2)
 
+###  [聚缘阁视频网](http://tve3.fs32.tk/)
+
 ###  [新唐人在线播放](http://sa12.fert.gq)![](https://raw.githubusercontent.com/hao369/a/master/benzoutuijian.gif)
 
 ### [退党网高速入口]( http://hao369.hirf.ga/?id=8)
