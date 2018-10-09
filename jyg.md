@@ -9,25 +9,26 @@
 
 _全程SSL加密传送_
 
-### [动态网高速入口]( http://5847a.id36.izki.me/2)
+### [动态网高速入口]( http://d3a2v417o9ta1n.cloudfront.net/2)
 
 ###  [聚缘阁视频网](http://tve3.fs32.tk/)
 
 ###  [新唐人在线播放](http://sa12.fert.gq)![](https://raw.githubusercontent.com/hao369/a/master/benzoutuijian.gif)
 
-### [新唐人高速入口]( http://5847a.id36.izki.me/5)
+### [新唐人高速入口]( http://d3a2v417o9ta1n.cloudfront.net/5)
 
-### [大纪元高速入口]( http://5847a.id36.izki.me/7)
+### [大纪元高速入口]( http://d3a2v417o9ta1n.cloudfront.net/7)
 
-### [退党网高速入口]( http://5847a.id36.izki.me/8)
+### [退党网高速入口]( http://d3a2v417o9ta1n.cloudfront.net/8)
 
-### [明慧网高速入口]( http://5847a.id36.izki.me/3)
+### [明慧网高速入口]( http://d3a2v417o9ta1n.cloudfront.net/3)
 
-### [法轮大法网入口]( http://5847a.id36.izki.me/15)
+### [法轮大法网入口]( http://d3a2v417o9ta1n.cloudfront.net/15)
 
-### [禁闻网高速入口]( http://5847a.id36.izki.me/16)
+### [禁闻网高速入口]( http://d3a2v417o9ta1n.cloudfront.net/16)
 
-### [youtube视频网]( http://5847a.id36.izki.me/19)
+### [youtube视频网]( http://d3a2v417o9ta1n.cloudfront.net/19)
+
 
 
 
