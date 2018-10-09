@@ -9,25 +9,25 @@
 
 _全程SSL加密传送_
 
-### [动态网高速入口]( http://http://5847a.id36.izki.me/?id=2)
+### [动态网高速入口]( http://5847a.id36.izki.me/?id=2)
 
 ###  [聚缘阁视频网](http://tve3.fs32.tk/)
 
 ###  [新唐人在线播放](http://sa12.fert.gq)![](https://raw.githubusercontent.com/hao369/a/master/benzoutuijian.gif)
 
-### [新唐人高速入口]( http://http://5847a.id36.izki.me/?id=5)
+### [新唐人高速入口]( http://5847a.id36.izki.me/?id=5)
 
-### [大纪元高速入口]( http://http://5847a.id36.izki.me/?id=7)
+### [大纪元高速入口]( http://5847a.id36.izki.me/?id=7)
 
-### [退党网高速入口]( http://http://5847a.id36.izki.me/?id=8)
+### [退党网高速入口]( http://5847a.id36.izki.me/?id=8)
 
-### [明慧网高速入口]( http://http://5847a.id36.izki.me/?id=3)
+### [明慧网高速入口]( http://5847a.id36.izki.me/?id=3)
 
-### [法轮大法网入口]( http://http://5847a.id36.izki.me/?id=15)
+### [法轮大法网入口]( http://5847a.id36.izki.me/?id=15)
 
-### [禁闻网高速入口]( http://http://5847a.id36.izki.me/?id=16)
+### [禁闻网高速入口]( http://5847a.id36.izki.me/?id=16)
 
-### [youtube视频网]( http://http://5847a.id36.izki.me/?id=19)
+### [youtube视频网]( http://5847a.id36.izki.me/?id=19)
 
 
 
