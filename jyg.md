@@ -9,24 +9,23 @@
 
 _全程SSL加密传送_
 
-### [动态网高速入口]( https://8wfb5d57uk.execute-api.ap-southeast-1.amazonaws.com/k/?id=2)
+### [动态网高速入口]( http://hao369.hirf.ga/?id=2)
 
 ###  [新唐人在线播放](http://sa12.fert.gq)![](https://raw.githubusercontent.com/hao369/a/master/benzoutuijian.gif)
 
-### [新唐人高速入口](https://1m6x3sy8b1.execute-api.ap-northeast-2.amazonaws.com/858/?id=5)
+### [退党网高速入口]( http://hao369.hirf.ga/?id=8)
 
-### [大纪元高速入口]( https://1m6x3sy8b1.execute-api.ap-northeast-2.amazonaws.com/858/?id=7)
+### [明慧网高速入口]( http://hao369.hirf.ga/?id=3)
 
-### [退党网高速入口](  https://64jdzbuctj.execute-api.ap-southeast-1.amazonaws.com/grer/?id=8)
+### [新唐人高速入口]( http://hao369.hirf.ga/?id=5)
 
-### [明慧网高速入口](  https://64jdzbuctj.execute-api.ap-southeast-1.amazonaws.com/grer/?id=3)
+### [大纪元高速入口]( http://hao369.hirf.ga/?id=7)
 
+### [法轮大法网入口]( http://hao369.hirf.ga/?id=15)
 
-### [法轮大法网入口](  https://f18jxm2eq3.execute-api.ap-southeast-1.amazonaws.com/9841/?id=15)
+### [禁闻网高速入口]( http://hao369.hirf.ga/?id=16)
 
-### [禁闻网高速入口](  https://f18jxm2eq3.execute-api.ap-southeast-1.amazonaws.com/9841/?id=16)
-
-### [youtube视频网]( https://f18jxm2eq3.execute-api.ap-southeast-1.amazonaws.com/9841/?id=19)
+### [youtube视频网]( http://hao369.hirf.ga/?id=19)
 
 
 
