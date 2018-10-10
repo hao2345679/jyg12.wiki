@@ -9,11 +9,12 @@
 
 _全程SSL加密传送_
 
+
 ### [动态网高速入口]( https://e0fkpwcst4.execute-api.ap-southeast-1.amazonaws.com/4/?id=2)
 
-###  [聚缘阁视频网](https://adhyapj6kl.execute-api.ap-southeast-1.amazonaws.com/e)
+###  [聚缘阁视频网]( https://bd5ghmzi9c.execute-api.ap-southeast-1.amazonaws.com/v433)
 
-###  [新唐人在线播放]( https://cp25a96llk.execute-api.ap-southeast-1.amazonaws.com/x)![](https://raw.githubusercontent.com/hao369/a/master/benzoutuijian.gif)
+###  [新唐人在线播放](https://3s9eas8qli.execute-api.ap-southeast-1.amazonaws.com/r)![](https://raw.githubusercontent.com/hao369/a/master/benzoutuijian.gif)
 
 ### [新唐人高速入口]( https://e0fkpwcst4.execute-api.ap-southeast-1.amazonaws.com/4/?id=5)
 
@@ -28,8 +29,6 @@ _全程SSL加密传送_
 ### [禁闻网高速入口]( https://e0fkpwcst4.execute-api.ap-southeast-1.amazonaws.com/4/?id=16)
 
 ### [youtube视频网]( https://e0fkpwcst4.execute-api.ap-southeast-1.amazonaws.com/4/?id=19)
-
-
 
 
 ## 临时网址入口 
