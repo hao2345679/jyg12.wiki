@@ -14,7 +14,7 @@ _全程SSL加密传送_
 
 ###  [聚缘阁视频网](  https://jw902ti8yd.execute-api.ap-southeast-1.amazonaws.com/v44)
 
-###  [新唐人在线播放](https://3s9eas8qli.execute-api.ap-southeast-1.amazonaws.com/r)![](https://raw.githubusercontent.com/hao369/a/master/benzoutuijian.gif)
+###  [新唐人在线播放](https://hij4wlf60e.execute-api.ap-southeast-1.amazonaws.com/00)![](https://raw.githubusercontent.com/hao369/a/master/benzoutuijian.gif)
 
 ### [新唐人高速入口]( https://fngwm4lp7k.execute-api.ap-southeast-1.amazonaws.com/vg/?id=5)
 
