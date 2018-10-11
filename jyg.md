@@ -13,7 +13,7 @@ _全程SSL加密传送_
 
 ###  [聚缘阁视频网]( https://uut57vh3yk.execute-api.us-east-2.amazonaws.com/ng)
 
-###  [新唐人在线播放]( https://5lfyu09gr4.execute-api.us-east-2.amazonaws.com/nnnf)![](https://raw.githubusercontent.com/hao369/a/master/benzoutuijian.gif)
+###  [新唐人在线播放]( https://hepb0t48yj.execute-api.us-east-2.amazonaws.com/965)![](https://raw.githubusercontent.com/hao369/a/master/benzoutuijian.gif)
 
 ### [新唐人高速入口]( https://nt2l00rqc2.execute-api.us-east-2.amazonaws.com/2/?id=5)
 
