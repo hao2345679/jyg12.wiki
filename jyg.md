@@ -9,25 +9,25 @@
 
 _全程SSL加密传送_
 
-### [动态网高速入口]( https://r1stq21kh6.execute-api.ap-northeast-2.amazonaws.com/332/?id=2)
+### [动态网高速入口]( https://aitv3kn4gh.execute-api.ap-northeast-2.amazonaws.com/369/?id=2)
 
 ###  [聚缘阁视频网]( https://g71ggftfbg.execute-api.ap-northeast-2.amazonaws.com/hgr)
 
-###  [新唐人在线播放]( https://hnpvz8wr8j.execute-api.ap-northeast-2.amazonaws.com/tr)![](https://raw.githubusercontent.com/hao369/a/master/benzoutuijian.gif)
+###  [新唐人在线播放]( https://60uivpdr9a.execute-api.ap-northeast-2.amazonaws.com/nt)![](https://raw.githubusercontent.com/hao369/a/master/benzoutuijian.gif)
 
-### [退党网高速入口]( https://r1stq21kh6.execute-api.ap-northeast-2.amazonaws.com/332/?id=8)
+### [退党网高速入口]( https://aitv3kn4gh.execute-api.ap-northeast-2.amazonaws.com/369/?id=8)
 
-### [明慧网高速入口]( https://r1stq21kh6.execute-api.ap-northeast-2.amazonaws.com/332/?id=3)
+### [明慧网高速入口]( https://aitv3kn4gh.execute-api.ap-northeast-2.amazonaws.com/369/?id=3)
 
-### [新唐人高速入口]( https://r1stq21kh6.execute-api.ap-northeast-2.amazonaws.com/332/?id=5)
+### [新唐人高速入口]( https://aitv3kn4gh.execute-api.ap-northeast-2.amazonaws.com/369/?id=5)
 
-### [大纪元高速入口]( https://r1stq21kh6.execute-api.ap-northeast-2.amazonaws.com/332/?id=7)
+### [大纪元高速入口]( https://aitv3kn4gh.execute-api.ap-northeast-2.amazonaws.com/369/?id=7)
 
-### [法轮大法网入口]( https://r1stq21kh6.execute-api.ap-northeast-2.amazonaws.com/332/?id=15)
+### [法轮大法网入口]( https://aitv3kn4gh.execute-api.ap-northeast-2.amazonaws.com/369/?id=15)
 
-### [禁闻网高速入口]( https://r1stq21kh6.execute-api.ap-northeast-2.amazonaws.com/332/?id=16)
+### [禁闻网高速入口]( https://aitv3kn4gh.execute-api.ap-northeast-2.amazonaws.com/369/?id=16)
 
-### [youtube视频网]( https://r1stq21kh6.execute-api.ap-northeast-2.amazonaws.com/332/?id=19)
+### [youtube视频网]( https://aitv3kn4gh.execute-api.ap-northeast-2.amazonaws.com/369/?id=19)
 
 
 
