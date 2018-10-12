@@ -13,7 +13,7 @@ _全程SSL加密传送_
 
 ###  [聚缘阁视频网]( https://5t31uj7qi9.execute-api.ap-southeast-1.amazonaws.com/e2/)
 
-###  [新唐人在线播放](https://ilhgiq240a.execute-api.ap-northeast-1.amazonaws.com/v)![](https://raw.githubusercontent.com/hao369/a/master/benzoutuijian.gif)
+###  [新唐人在线播放]( https://qj3s0guc55.execute-api.ap-northeast-1.amazonaws.com/74747r)![](https://raw.githubusercontent.com/hao369/a/master/benzoutuijian.gif)
 
 ### [退党网高速入口](https://a6vzv8nmv0.execute-api.ap-northeast-1.amazonaws.com/584/?id=8)
 
