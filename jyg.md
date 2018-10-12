@@ -12,7 +12,7 @@ _全程SSL加密传送_
 
 ### [动态网高速入口](https://c7jgu6g5k0.execute-api.ap-northeast-1.amazonaws.com/646/?id=2)
 
-###  [聚缘阁视频网]( https://5t31uj7qi9.execute-api.ap-southeast-1.amazonaws.com/e2/)
+###  [聚缘阁视频网]( https://6gemq5ihti.execute-api.ap-northeast-2.amazonaws.com/487)
 
 ###  [新唐人在线播放]( https://qj3s0guc55.execute-api.ap-northeast-1.amazonaws.com/74747r)![](https://raw.githubusercontent.com/hao369/a/master/benzoutuijian.gif)
 
