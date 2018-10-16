@@ -27,7 +27,7 @@ _全程SSL加密传送_
 
 ### [禁闻网高速入口](http://3662544q.e36y.evrotehplus.ru/16)
 
-### [禁闻网高速入口](http://36325464q.e36y.evrotehplus.ru/19)
+### [youtube网入口](http://36325464q.e36y.evrotehplus.ru/19)
 
 ## 临时网址入口 
 
