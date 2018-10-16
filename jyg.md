@@ -13,7 +13,7 @@ _全程SSL加密传送_
 
 ###  [聚缘阁视频网](  http://retrtt.dqeb3.gryw.ga)
 
-###  [新唐人在线播放](https://7m86mb8sjd.execute-api.ap-northeast-2.amazonaws.com/90)![](https://raw.githubusercontent.com/hao369/a/master/benzoutuijian.gif)
+###  [新唐人在线播放](http://2588y87.xtre.hkhd.ga/)![](https://raw.githubusercontent.com/hao369/a/master/benzoutuijian.gif)
 
 ### [退党网高速入口](http://3628t95q.e36y.evrotehplus.ru/8)
 
