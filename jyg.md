@@ -13,6 +13,8 @@ _全程SSL加密传送_
 
 ###  [聚缘阁视频网一](  http://rvf8t.dqeb3.gryw.ga)
 
+###  [聚缘阁高速入口](  http://haojyg.awnn.ml/t-1-7)
+
 ###  [新唐人网络直播](http://22814.xtre.hkhd.ga/)![](https://raw.githubusercontent.com/hao369/a/master/benzoutuijian.gif)
 
 ### [新唐人高速入口](http://99473q.e36y.evrotehplus.ru/5)
