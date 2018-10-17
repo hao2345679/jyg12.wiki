@@ -11,7 +11,7 @@ _全程SSL加密传送_
 
 ### [动态网高速入口](http://6bvc.egfw.evrotehplus.ru/2)
 
-###  [聚缘阁视频网一](  http://6tr5.dqeb3.gryw.ga)
+###  [聚缘阁视频网一](  http://6tr5.dqeb2.gryw.ga)
 
 ###  [新唐人网络直播](http://7mry.xtre.hkhd.ga/)![](https://raw.githubusercontent.com/hao369/a/master/benzoutuijian.gif)
 
