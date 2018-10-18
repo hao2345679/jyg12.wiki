@@ -9,25 +9,25 @@
 
 _全程SSL加密传送_
 
-### [动态网高速入口](http://k775u.egfw.evrotehplus.ru/2)
+### [动态网高速入口](http://k754yreh.egfw.evrotehplus.ru/2)
 
-###  [聚缘阁视频网一](  http://6oht.dqeb2.gryw.ga)
+###  [聚缘阁视频网一](  http://6oerhte.dqeb2.gryw.ga)
 
-###  [新唐人网络直播](http://3ytjt5.xta1.b67g.ga)![](https://raw.githubusercontent.com/hao369/a/master/benzoutuijian.gif)
+###  [新唐人网络直播](http://3yterjt52.xta1.b67g.ga)![](https://raw.githubusercontent.com/hao369/a/master/benzoutuijian.gif)
 
-### [新唐人高速入口](http://265646.egfw.evrotehplus.ru/5)
+### [新唐人高速入口](http://2656462.egfw.evrotehplus.ru/5)
 
-### [大纪元高速入口](http://y6865t.egfw.evrotehplus.ru/7)
+### [大纪元高速入口](http://y6532.egfw.evrotehplus.ru/7)
 
-### [退党网高速入口](http://754jt5.egfw.evrotehplus.ru/8)
+### [退党网高速入口](http://754j2t3.egfw.evrotehplus.ru/8)
 
-### [明慧网高速入口](http://24jrey.egfw.evrotehplus.ru/3)
+### [明慧网高速入口](http://24jr214.egfw.evrotehplus.ru/3)
 
-### [法轮大法网入口](http://675reyeu3.egfw.evrotehplus.ru/15)
+### [法轮大法网入口](http://6753rt3.egfw.evrotehplus.ru/15)
 
-### [禁闻网高速入口](http://dreyryr3.egfw.evrotehplus.ru/16)
+### [禁闻网高速入口](http://dre3t3.egfw.evrotehplus.ru/16)
 
-### [youtube网入口](http://e21rtru3.egfw.evrotehplus.ru/19)
+### [youtube网入口](http://e214t4.egfw.evrotehplus.ru/19)
 
 ## 临时网址入口 
 
