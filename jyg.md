@@ -11,9 +11,9 @@ _全程SSL加密传送_
 
 ### [动态网高速入口](http://hhree4.asdwq.evrotehplus.ru/2)
 
-###  [聚缘阁视频网一](  http://j4e4.dqeb2.gryw.ga)
+###  [聚缘阁视频网一](  http://j48u4.dqeb1.gryw.ga)
 
-###  [新唐人网络直播](http://reer4.xta1.b67g.ga)![](https://raw.githubusercontent.com/hao369/a/master/benzoutuijian.gif)
+###  [新唐人网络直播](http://rlok4.xta2.b67g.ga)![](https://raw.githubusercontent.com/hao369/a/master/benzoutuijian.gif)
 
 ### [新唐人高速入口](http://3rre5e.asdwq.evrotehplus.ru/5)
 
