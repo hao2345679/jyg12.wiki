@@ -11,9 +11,9 @@ _全程SSL加密传送_
 
 ### [动态网高速入口]( https://jnh2vgyjcl.execute-api.ap-northeast-2.amazonaws.com/uiy/?id=2)
 
-###  [聚缘阁视频网一](  http://rre.dqeb1.gryw.ga)
+###  [聚缘阁视频网一](  https://e79pwkoxf0.execute-api.ap-northeast-2.amazonaws.com/ki8)
 
-###  [新唐人网络直播](http://rr35eet.xta2.b67g.ga)![](https://raw.githubusercontent.com/hao369/a/master/benzoutuijian.gif)
+###  [新唐人网络直播](https://kv18xrdr6d.execute-api.ap-northeast-2.amazonaws.com/b66)![](https://raw.githubusercontent.com/hao369/a/master/benzoutuijian.gif)
 
 ### [新唐人高速入口]( https://jnh2vgyjcl.execute-api.ap-northeast-2.amazonaws.com/uiy/?id=5)
 
