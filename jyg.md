@@ -9,15 +9,15 @@
 
 _全程SSL加密传送_
 
-### [动态网高速入口](http://365r54rd.asdwq.evrotehplus.ru/2)
+### [动态网高速入口]( https://jnh2vgyjcl.execute-api.ap-northeast-2.amazonaws.com/uiy/?id=2)
 
-###  [聚缘阁视频网一](  http://b3free.dqeb1.gryw.ga)
+###  [聚缘阁视频网一](  http://rre.dqeb1.gryw.ga)
 
-###  [新唐人网络直播](http://rr35t.xta2.b67g.ga)![](https://raw.githubusercontent.com/hao369/a/master/benzoutuijian.gif)
+###  [新唐人网络直播](http://rr35eet.xta2.b67g.ga)![](https://raw.githubusercontent.com/hao369/a/master/benzoutuijian.gif)
 
-### [新唐人高速入口](http://32-ds54f.kjy1.btjj.cf/5)
+### [新唐人高速入口]( https://jnh2vgyjcl.execute-api.ap-northeast-2.amazonaws.com/uiy/?id=5)
 
-### [大纪元高速入口](http://3-d76uttre.kjy1.btjj.cf/7)
+### [大纪元高速入口]( https://jnh2vgyjcl.execute-api.ap-northeast-2.amazonaws.com/uiy/?id=7)
 
 ### [退党网高速入口](http://a-u5gdb4.kjy1.btjj.cf/8)
 
