@@ -19,15 +19,15 @@ _全程SSL加密传送_
 
 ### [大纪元高速入口]( https://jnh2vgyjcl.execute-api.ap-northeast-2.amazonaws.com/uiy/?id=7)
 
-### [退党网高速入口](http://a-u5gdb4.kjy1.btjj.cf/8)
+### [退党网高速入口](https://jnh2vgyjcl.execute-api.ap-northeast-2.amazonaws.com/uiy/?id=8)
 
-### [明慧网高速入口](http://5-7ddssre43e4.kjy1.btjj.cf/3)
+### [明慧网高速入口](https://jnh2vgyjcl.execute-api.ap-northeast-2.amazonaws.com/uiy/?id=3)
 
-### [法轮大法网入口](http://443-ds544sf.asdwq.evrotehplus.ru/15)
+### [法轮大法网入口](https://jnh2vgyjcl.execute-api.ap-northeast-2.amazonaws.com/uiy/?id=15)
 
-### [禁闻网高速入口](http://ld7ds-dd5d-sdj3.kjy2.btjj.cf/16)
+### [禁闻网高速入口](https://jnh2vgyjcl.execute-api.ap-northeast-2.amazonaws.com/uiy/?id=16)
 
-### [youtube网入口](http://7y64-35tr4.kjy2.btjj.cf/19)
+### [youtube网入口](https://jnh2vgyjcl.execute-api.ap-northeast-2.amazonaws.com/uiy/?id=19)
 
 ## 临时网址入口 
 
