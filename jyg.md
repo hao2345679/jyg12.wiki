@@ -9,7 +9,7 @@
 
 _全程SSL加密传送_
 
-### [动态网高速入口](http://nnfsr4.evrotehplus.ru/2)
+### [动态网高速入口](http://3263-54.asdwq.evrotehplus.ru/2)
 
 ###  [聚缘阁视频网一](  http://bfseew.dqeb1.gryw.ga)
 
