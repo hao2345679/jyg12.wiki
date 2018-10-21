@@ -11,7 +11,7 @@ _全程SSL加密传送_
 
 ### [动态网高速入口]( https://2wa45nu58k.execute-api.ap-northeast-2.amazonaws.com/514m/?id=2)
 
-###  [聚缘阁高速入口](  http://haojyg.awnn.ml/t-1-7)
+###  [聚缘阁高速入口]( http://zzde.dj4.dmobd.com/t-1-7)
 
 
 ###  [聚缘阁视频网一](  https://qwgdwo62ra.execute-api.ap-northeast-2.amazonaws.com/147)
