@@ -13,9 +13,11 @@ _全程SSL加密传送_
 
 ### [聚缘阁代理镜像](https://mzcqygt6al.execute-api.us-east-2.amazonaws.com/5477)
 
-### [新唐人网络直播](https://uacdijor2m.execute-api.us-east-2.amazonaws.com/cd3t)
+### [聚缘阁高速入口]( https://km6tj5m5sb.execute-api.eu-west-2.amazonaws.com/ewt)
 
 ### [聚缘阁视频网站](https://j02y991gc5.execute-api.ap-northeast-2.amazonaws.com/uyu7i)
+
+### [新唐人网络直播](https://uacdijor2m.execute-api.us-east-2.amazonaws.com/cd3t)
 
 
 ## 临时网址入口 
