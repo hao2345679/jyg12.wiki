@@ -10,6 +10,20 @@
 _全程SSL加密传送_
 
 
+### [动态网高速入口](https://n9per8u4sl.execute-api.ap-northeast-2.amazonaws.com/547/?id=2)
+
+### [新唐人高速入口](https://n9per8u4sl.execute-api.ap-northeast-2.amazonaws.com/547/?id=5)
+
+### [大纪元高速入口](https://n9per8u4sl.execute-api.ap-northeast-2.amazonaws.com/547/?id=7)
+
+
+### [新唐人网络直播](https://sjbdxmqr6h.execute-api.ap-northeast-2.amazonaws.com/6435)
+
+
+### [聚缘阁高速入口]( https://km6tj5m5sb.execute-api.eu-west-2.amazonaws.com/ewt)
+
+
+### [聚缘阁视频网](https://oq07jpkwp7.execute-api.ap-northeast-2.amazonaws.com/jygtv3)
 
 
 
