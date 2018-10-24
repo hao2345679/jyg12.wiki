@@ -10,11 +10,11 @@
 _全程SSL加密传送_
 
 
-### [动态网高速入口](https://9ikes4pbr6.execute-api.ap-northeast-2.amazonaws.com/qw/?id=2)
+### [动态网高速入口](https://x.co/123s)
 
-### [新唐人高速入口](https://9ikes4pbr6.execute-api.ap-northeast-2.amazonaws.com/qw/?id=5)
+### [新唐人高速入口](https://x.co/123s)
 
-### [大纪元高速入口](https://9ikes4pbr6.execute-api.ap-northeast-2.amazonaws.com/qw/?id=7)
+### [大纪元高速入口](https://x.co/123s)
 
 
 
