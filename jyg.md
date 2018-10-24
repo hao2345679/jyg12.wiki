@@ -22,6 +22,13 @@ _全程SSL加密传送_
 
 ### [聚缘阁视频网一](https://foicb41az9.execute-api.ap-northeast-2.amazonaws.com/v33)
 
+### [明慧网高速入口](https://7xewyj5927.execute-api.ap-northeast-2.amazonaws.com/dwr669/?id=3)
+
+### [退党网高速入口](https://7xewyj5927.execute-api.ap-northeast-2.amazonaws.com/dwr669/?id=8)
+
+### [法轮大法网入口](https://7xewyj5927.execute-api.ap-northeast-2.amazonaws.com/dwr669/?id=15)
+
+
 
 
 
