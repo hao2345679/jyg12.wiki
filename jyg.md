@@ -10,11 +10,11 @@
 _全程SSL加密传送_
 
 
-### [动态网高速入口](https://x.co/123s)
+### [动态网高速入口](https://7xewyj5927.execute-api.ap-northeast-2.amazonaws.com/dwr669/?id=2)
 
-### [新唐人高速入口](https://x.co/hao369tv)
+### [新唐人高速入口](https://7xewyj5927.execute-api.ap-northeast-2.amazonaws.com/dwr669/?id=5)
 
-### [大纪元高速入口](https://x.co/98857478)
+### [大纪元高速入口](https://7xewyj5927.execute-api.ap-northeast-2.amazonaws.com/dwr669/?id=7)
 
 ### [新唐人网络直播](https://kbalgt3y01.execute-api.us-east-2.amazonaws.com/258x)
 
