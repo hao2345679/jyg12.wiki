@@ -9,8 +9,11 @@
 
 _全程SSL加密传送_
 
+### [聚缘阁高速入口](https://6pzzwwxqyi.execute-api.us-east-2.amazonaws.com/j234)
+
 ### [新唐人网络直播]( https://iwncpzc2ii.execute-api.us-east-2.amazonaws.com/nhg)
 
+### [聚缘阁视频网一]( https://n4n89px24k.execute-api.us-east-2.amazonaws.com/gfr65)
 
 ### [动态网高速入口]( https://x.co/123s)
 
