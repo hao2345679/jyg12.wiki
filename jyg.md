@@ -10,11 +10,13 @@
 _全程SSL加密传送_
 
 
-### [动态网高速入口](http://x.co/123s)
+### [动态网高速入口](https://ehic9l48zi.execute-api.ap-northeast-2.amazonaws.com/uy7u/?id=2)
 
-### [新唐人高速入口](http://x.co/hao369tv)
+### [新唐人高速入口](https://ehic9l48zi.execute-api.ap-northeast-2.amazonaws.com/uy7u/?id=5)
 
-### [大纪元高速入口](http://x.co/98857478)
+
+### [大纪元高速入口](https://ehic9l48zi.execute-api.ap-northeast-2.amazonaws.com/uy7u/?id=7)
+
 
 
 
