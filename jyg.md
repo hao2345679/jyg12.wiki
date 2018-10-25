@@ -19,10 +19,13 @@ _全程SSL加密传送_
 
 ### [新唐人高速入口]( https://ar1pdv5e94.execute-api.us-east-2.amazonaws.com/5147/?id=5)
 
-
 ### [大纪元高速入口]( https://ar1pdv5e94.execute-api.us-east-2.amazonaws.com/5147/?id=7)
 
-### [美国之音网入口]( https://ar1pdv5e94.execute-api.us-east-2.amazonaws.com/5147/?id=18)
+### [英国bbc网入口]( https://ar1pdv5e94.execute-api.us-east-2.amazonaws.com/5147/?id=18)
+
+### [美国之音网入口]( https://ar1pdv5e94.execute-api.us-east-2.amazonaws.com/5147/?id=21)
+
+### [youtube网入口]( https://ar1pdv5e94.execute-api.us-east-2.amazonaws.com/5147/?id=19)
 
 
 
