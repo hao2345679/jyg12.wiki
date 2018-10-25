@@ -15,12 +15,14 @@ _全程SSL加密传送_
 
 ### [聚缘阁视频网一]( https://n4n89px24k.execute-api.us-east-2.amazonaws.com/gfr65)
 
-### [动态网高速入口]( https://x.co/123s)
+### [动态网高速入口]( https://ar1pdv5e94.execute-api.us-east-2.amazonaws.com/5147/?id=2)
 
-### [新唐人高速入口]( https://x.co/hao369tv)
+### [新唐人高速入口]( https://ar1pdv5e94.execute-api.us-east-2.amazonaws.com/5147/?id=5)
 
 
-### [大纪元高速入口]( https://x.co/98857478)
+### [大纪元高速入口]( https://ar1pdv5e94.execute-api.us-east-2.amazonaws.com/5147/?id=7)
+
+### [美国之音网入口]( https://ar1pdv5e94.execute-api.us-east-2.amazonaws.com/5147/?id=18)
 
 
 
