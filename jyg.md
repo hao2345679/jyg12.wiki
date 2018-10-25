@@ -10,12 +10,12 @@
 _全程SSL加密传送_
 
 
-### [动态网高速入口](https://ehic9l48zi.execute-api.ap-northeast-2.amazonaws.com/uy7u/?id=2)
+### [动态网高速入口]( https://6mhkikya60.execute-api.us-east-2.amazonaws.com/r34w/?id=2)
 
-### [新唐人高速入口](https://ehic9l48zi.execute-api.ap-northeast-2.amazonaws.com/uy7u/?id=5)
+### [新唐人高速入口]( https://6mhkikya60.execute-api.us-east-2.amazonaws.com/r34w/?id=5)
 
 
-### [大纪元高速入口](https://ehic9l48zi.execute-api.ap-northeast-2.amazonaws.com/uy7u/?id=7)
+### [大纪元高速入口]( https://6mhkikya60.execute-api.us-east-2.amazonaws.com/r34w/?id=7)
 
 
 
