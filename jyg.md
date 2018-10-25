@@ -23,7 +23,7 @@ _全程SSL加密传送_
 
 ### [英国bbc网入口]( https://ar1pdv5e94.execute-api.us-east-2.amazonaws.com/5147/?id=18)
 
-### [美国之音网入口]( https://ar1pdv5e94.execute-api.us-east-2.amazonaws.com/5147/?id=21)
+### [美国之音网入口]( https://ar1pdv5e94.execute-api.us-east-2.amazonaws.com/5147/?id=17)
 
 ### [youtube网入口]( https://ar1pdv5e94.execute-api.us-east-2.amazonaws.com/5147/?id=19)
 
