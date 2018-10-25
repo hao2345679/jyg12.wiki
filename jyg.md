@@ -9,6 +9,8 @@
 
 _全程SSL加密传送_
 
+### [新唐人网络直播]( https://iwncpzc2ii.execute-api.us-east-2.amazonaws.com/nhg)
+
 
 ### [动态网高速入口]( https://x.co/123s)
 
