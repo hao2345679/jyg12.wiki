@@ -10,11 +10,11 @@
 _全程SSL加密传送_
 
 
-### [动态网高速入口]( https://35xnnfpt5c.execute-api.us-east-2.amazonaws.com/12e1/?id=2)
+### [动态网高速入口](https://lfo2pgsyci.execute-api.us-east-2.amazonaws.com/4rtw21/?id=2)
 
-### [新唐人高速入口]( https://35xnnfpt5c.execute-api.us-east-2.amazonaws.com/12e1/?id=5)
+### [新唐人高速入口](https://lfo2pgsyci.execute-api.us-east-2.amazonaws.com/4rtw21/?id=5)
 
-### [大纪元高速入口]( https://35xnnfpt5c.execute-api.us-east-2.amazonaws.com/12e1/?id=7)
+### [大纪元高速入口](https://lfo2pgsyci.execute-api.us-east-2.amazonaws.com/4rtw21/?id=7)
 
 
 
