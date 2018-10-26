@@ -10,11 +10,11 @@
 _全程SSL加密传送_
 
 
-### [动态网高速入口]( https://ae6c14o37b.execute-api.us-east-2.amazonaws.com/6y7/?id=2)
+### [动态网高速入口](  https://mk9g8k1asj.execute-api.us-east-2.amazonaws.com/789u/?id=2)
 
-### [新唐人高速入口]( https://ae6c14o37b.execute-api.us-east-2.amazonaws.com/6y7/?id=5)
+### [新唐人高速入口](  https://mk9g8k1asj.execute-api.us-east-2.amazonaws.com/789u/?id=5)
 
-### [大纪元高速入口]( https://ae6c14o37b.execute-api.us-east-2.amazonaws.com/6y7/?id=7)
+### [大纪元高速入口](  https://mk9g8k1asj.execute-api.us-east-2.amazonaws.com/789u/?id=7)
 
 
 
