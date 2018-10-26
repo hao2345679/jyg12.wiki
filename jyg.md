@@ -9,6 +9,7 @@
 
 _全程SSL加密传送_
 
+### [聚缘阁高速入口](https://kaxmfku489.execute-api.us-east-2.amazonaws.com/jyg99)
 
 ### [新唐人网络直播](http://cxtr1.cnwnet.de/tv.html)
 
