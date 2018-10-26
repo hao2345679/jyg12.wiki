@@ -10,6 +10,8 @@
 _全程SSL加密传送_
 
 
+### [新唐人网络直播](http://cxtr1.cnwnet.de/tv.html)
+
 ### [动态网高速入口](https://lfo2pgsyci.execute-api.us-east-2.amazonaws.com/4rtw21/?id=2)
 
 ### [新唐人高速入口](https://lfo2pgsyci.execute-api.us-east-2.amazonaws.com/4rtw21/?id=5)
