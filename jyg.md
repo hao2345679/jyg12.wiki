@@ -9,11 +9,6 @@
 
 _全程SSL加密传送_
 
-### [聚缘阁高速入口](https://6pzzwwxqyi.execute-api.us-east-2.amazonaws.com/j234)
-
-### [新唐人网络直播]( https://6m1ivhocj0.execute-api.us-east-2.amazonaws.com/sw54h)
-
-### [聚缘阁视频网一]( https://n4n89px24k.execute-api.us-east-2.amazonaws.com/gfr65)
 
 ### [动态网高速入口]( https://ar1pdv5e94.execute-api.us-east-2.amazonaws.com/5147/?id=2)
 
@@ -21,9 +16,6 @@ _全程SSL加密传送_
 
 ### [大纪元高速入口]( https://ar1pdv5e94.execute-api.us-east-2.amazonaws.com/5147/?id=7)
 
-### [英国bbc网入口]( https://ar1pdv5e94.execute-api.us-east-2.amazonaws.com/5147/?id=18)
-
-### [youtube网入口]( https://ar1pdv5e94.execute-api.us-east-2.amazonaws.com/5147/?id=19)
 
 
 
