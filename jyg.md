@@ -19,6 +19,9 @@ _全程SSL加密传送_
 
 ### [大纪元高速入口](https://lfo2pgsyci.execute-api.us-east-2.amazonaws.com/4rtw21/?id=7)
 
+### [退党网高速入口](https://lfo2pgsyci.execute-api.us-east-2.amazonaws.com/4rtw21/?id=8)
+
+### [法轮大法网入口](https://lfo2pgsyci.execute-api.us-east-2.amazonaws.com/4rtw21/?id=15)
 
 
 
