@@ -12,7 +12,7 @@ _全程SSL加密传送_
 ### [聚缘阁高速入口](https://kaxmfku489.execute-api.us-east-2.amazonaws.com/jyg99)
 
 
-### [动态网高速入口](https://lfo2pgsyci.execute-api.us-east-2.amazonaws.com/4rtw21/?id=2)
+### [动态网高速入口](https://lfo2pgsyci.execute-api.us-east-2.amazonaws.com/4rtw21/?id=2)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
 
 ### [聚缘阁代理镜像](https://o1b7yodwi3.execute-api.us-east-2.amazonaws.com/jx43a)![](https://raw.githubusercontent.com/hao369/a/master/benzoutuijian.gif)
 
