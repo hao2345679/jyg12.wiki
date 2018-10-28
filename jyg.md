@@ -14,6 +14,8 @@ _全程SSL加密传送_
 
 ### [动态网高速入口](https://lfo2pgsyci.execute-api.us-east-2.amazonaws.com/4rtw21/?id=2)
 
+### [聚缘阁代理镜像](https://o1b7yodwi3.execute-api.us-east-2.amazonaws.com/jx43a)
+
 ### [聚缘阁视频网一](https://ool5ntyvid.execute-api.us-east-2.amazonaws.com/e34)
 
 ### [新唐人网络直播](https://sjbdxmqr6h.execute-api.ap-northeast-2.amazonaws.com/6435)
