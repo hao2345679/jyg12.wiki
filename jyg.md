@@ -13,7 +13,7 @@ _全程SSL加密传送_
 
 ### [新唐人高速入口](https://x.co/5488e3)![](https://raw.githubusercontent.com/hao369/a/master/jygtj.gif)
 
-### [大纪元高速入口](https://x.co/5488e3)
+### [大纪元高速入口](https://x.co/2018704)
 
 
 ### [聚缘阁高速入口](https://0s0r23qhjf.execute-api.ap-southeast-1.amazonaws.com/j7u)![](https://raw.githubusercontent.com/hao369/a/master/jyg.gif)
