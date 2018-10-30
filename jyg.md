@@ -9,11 +9,11 @@
 
 _全程SSL加密传送_
 
-### [动态网高速入口](  https://qegehv100l.execute-api.ap-northeast-2.amazonaws.com/ngft557/?id=2)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
+### [动态网高速入口](   https://0lfs9mrnrh.execute-api.ap-northeast-2.amazonaws.com/vcs2/?id=2)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
 
-### [新唐人高速入口](  https://qegehv100l.execute-api.ap-northeast-2.amazonaws.com/ngft557/?id=5)![](https://raw.githubusercontent.com/hao369/a/master/jygtj.gif)
+### [新唐人高速入口](   https://0lfs9mrnrh.execute-api.ap-northeast-2.amazonaws.com/vcs2/?id=5)![](https://raw.githubusercontent.com/hao369/a/master/jygtj.gif)
 
-### [大纪元高速入口]( https://qegehv100l.execute-api.ap-northeast-2.amazonaws.com/ngft557/?id=7)
+### [大纪元高速入口](  https://0lfs9mrnrh.execute-api.ap-northeast-2.amazonaws.com/vcs2/?id=7)
 
 
 ### [聚缘阁高速入口](https://6oh16202l1.execute-api.ap-northeast-2.amazonaws.com/j44a)![](https://raw.githubusercontent.com/hao369/a/master/jyg.gif)
