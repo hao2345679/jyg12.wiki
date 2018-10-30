@@ -16,9 +16,9 @@ _全程SSL加密传送_
 ### [大纪元高速入口](  https://m5i6sr3isj.execute-api.us-east-2.amazonaws.com/3284/?id=7)
 
 
-### [聚缘阁高速入口](https://demfycup0l.execute-api.us-east-2.amazonaws.com/1354c)![](https://raw.githubusercontent.com/hao369/a/master/jyg.gif)
+### [聚缘阁高速入口](https://3hvxwyvgpe.execute-api.us-east-2.amazonaws.com/uyyf9)![](https://raw.githubusercontent.com/hao369/a/master/jyg.gif)
 
-### [新唐人网络直播]( https://i9w9n78t8k.execute-api.us-east-2.amazonaws.com/147bv)
+### [新唐人网络直播]( https://pyzo1thr9a.execute-api.us-east-2.amazonaws.com/bg66e)
 
 
 
