@@ -13,7 +13,7 @@ _全程SSL加密传送_
 
 ### [新唐人高速入口]( https://onpp2t9hr2.execute-api.ap-southeast-1.amazonaws.com/f33e/?id=5)![](https://raw.githubusercontent.com/hao369/a/master/jygtj.gif)
 
-### [大纪元高速入口](https://onpp2t9hr2.execute-api.ap-southeast-1.amazonaws.com/f33e/?id=7)
+### [大纪元高速入口](http://x.co/2018704)
 
 
 ### [聚缘阁高速入口](https://tom99bwiml.execute-api.ap-southeast-1.amazonaws.com/c221r)![](https://raw.githubusercontent.com/hao369/a/master/jyg.gif)
