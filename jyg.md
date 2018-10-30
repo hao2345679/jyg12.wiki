@@ -9,7 +9,7 @@
 
 _全程SSL加密传送_
 
-### [动态网高速入口](https://x.co/123s)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
+### [动态网高速入口](https://x.co/ret43)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
 
 ### [新唐人高速入口](https://x.co/hao369tv)![](https://raw.githubusercontent.com/hao369/a/master/jygtj.gif)
 
