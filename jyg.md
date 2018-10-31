@@ -9,9 +9,8 @@
 
 _全程SSL加密传送_
 
-### [动态网高速入口]( https://ojgp4137x7.execute-api.us-east-2.amazonaws.com/dwt2/?id=2)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
+### [动态网高速入口]( https://7csu9hz3l1.execute-api.us-east-2.amazonaws.com/etwwe/?id=2)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
 
-### [动态网高速入口]( https://x68odyri3d.execute-api.us-east-2.amazonaws.com/3eed/?id=2)
 
 ### [动态网高速入口]( http://2grry.f65ew22.3g31r.ga/2)
 
@@ -19,9 +18,9 @@ _全程SSL加密传送_
 
 
 
-### [新唐人高速入口]( https://ojgp4137x7.execute-api.us-east-2.amazonaws.com/dwt2/?id=5)![](https://raw.githubusercontent.com/hao369/a/master/jygtj.gif)
+### [新唐人高速入口]( https://7csu9hz3l1.execute-api.us-east-2.amazonaws.com/etwwe/?id=5)![](https://raw.githubusercontent.com/hao369/a/master/jygtj.gif)
 
-### [大纪元高速入口]( https://ojgp4137x7.execute-api.us-east-2.amazonaws.com/dwt2/?id=7)
+### [大纪元高速入口]( https://7csu9hz3l1.execute-api.us-east-2.amazonaws.com/etwwe/?id=7)
 
 
 ### [聚缘阁高速入口]( https://j3lidjb8e3.execute-api.us-east-2.amazonaws.com/4366a)![](https://raw.githubusercontent.com/hao369/a/master/jyg.gif)
