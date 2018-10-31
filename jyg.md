@@ -13,9 +13,9 @@ _全程SSL加密传送_
 
 ### [动态网高速入口]( https://x68odyri3d.execute-api.us-east-2.amazonaws.com/3eed/?id=2)
 
-### [动态网高速入口]( http://251472.f65ew22.3g31r.ga/2)
+### [动态网高速入口]( http://2grry.f65ew22.3g31r.ga/2)
 
-### [动态网高速入口]( http://257652.f65ew21.3g31r.ga/2)
+### [动态网高速入口]( http://yy77i.f65ew21.3g31r.ga/2)
 
 
 
