@@ -12,9 +12,9 @@ _全程SSL加密传送_
 ### [动态网高速入口]( https://7csu9hz3l1.execute-api.us-east-2.amazonaws.com/etwwe/?id=2)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
 
 
-### [动态网高速入口]( http://241m99o.f65ew22.3g31r.ga/2)
+### [动态网高速入口]( http://436745t.f65ew22.3g31r.ga/2)
 
-### [动态网高速入口]( http://y90o7.f65ew21.3g31r.ga/2)
+### [动态网高速入口]( http://7789d2.f65ew21.3g31r.ga/2)
 
 
 
