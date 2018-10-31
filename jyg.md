@@ -19,7 +19,7 @@ _全程SSL加密传送_
 
 ### [聚缘阁高速入口](https://23o1nkjvuk.execute-api.ca-central-1.amazonaws.com/cs4r)![](https://raw.githubusercontent.com/hao369/a/master/jyg.gif)
 
-### [新唐人网络直播](  https://xeq2fabmwh.execute-api.us-east-2.amazonaws.com/6547n)
+### [新唐人网络直播](   https://19g0wjoscj.execute-api.ca-central-1.amazonaws.com/gr35w)
 
 
 
