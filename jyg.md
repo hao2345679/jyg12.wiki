@@ -9,12 +9,12 @@
 
 _全程SSL加密传送_
 
-### [动态网高速入口](https://2zjfkfv554.execute-api.ap-northeast-2.amazonaws.com/4ttwe)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
+### [动态网高速入口](https://hu3n5utxre.execute-api.ap-northeast-2.amazonaws.com/443t3/?id=2)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
 
 
-### [新唐人高速入口]( https://0crwqxux03.execute-api.ap-northeast-2.amazonaws.com/dwt3)![](https://raw.githubusercontent.com/hao369/a/master/jygtj.gif)
+### [新唐人高速入口](https://hu3n5utxre.execute-api.ap-northeast-2.amazonaws.com/443t3/?id=5)![](https://raw.githubusercontent.com/hao369/a/master/jygtj.gif)
 
-### [大纪元高速入口](https://awr83gu3ub.execute-api.ap-northeast-2.amazonaws.com/43rwwt)
+### [大纪元高速入口](https://hu3n5utxre.execute-api.ap-northeast-2.amazonaws.com/443t3/?id=7)
 
 
 ### [聚缘阁高速入口](https://23o1nkjvuk.execute-api.ca-central-1.amazonaws.com/cs4r)![](https://raw.githubusercontent.com/hao369/a/master/jyg.gif)
