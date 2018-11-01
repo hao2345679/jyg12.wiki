@@ -9,7 +9,7 @@
 
 _全程SSL加密传送_
 
-### [动态网高速入口]( https://6zfzuwi8t8.execute-api.ca-central-1.amazonaws.com/6547jh/?id=2)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
+### [动态网高速入口](https://2zjfkfv554.execute-api.ap-northeast-2.amazonaws.com/4ttwe)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
 
 
 ### [新唐人高速入口]( https://6zfzuwi8t8.execute-api.ca-central-1.amazonaws.com/6547jh/?id=5)![](https://raw.githubusercontent.com/hao369/a/master/jygtj.gif)
