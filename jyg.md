@@ -12,10 +12,17 @@ _全程SSL加密传送_
 
 
 
+### [动态网高速入口]( https://faebgqfvba.execute-api.us-east-2.amazonaws.com/2547)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
 
 
+### [新唐人高速入口](  https://faebgqfvba.execute-api.us-east-2.amazonaws.com/2547)![](https://raw.githubusercontent.com/hao369/a/master/jygtj.gif)
+
+### [大纪元高速入口](  https://faebgqfvba.execute-api.us-east-2.amazonaws.com/2547)
 
 
+### [聚缘阁高速入口]( https://4c4igj70zc.execute-api.us-east-2.amazonaws.com/n87tt64)![](https://raw.githubusercontent.com/hao369/a/master/jyg.gif)
+
+### [新唐人网络直播]( https://xxo8z8os2a.execute-api.us-east-2.amazonaws.com/kj8ybvfds)
 
 
 
