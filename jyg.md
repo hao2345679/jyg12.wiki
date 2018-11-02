@@ -19,7 +19,11 @@ _全程SSL加密传送_
 
 ### [大纪元高速入口]( https://fgyoqrmktf.execute-api.ap-northeast-2.amazonaws.com/sj34r/?id=7)
 
+### [新唐人网络直播]( https://a4v57m7ibj.execute-api.us-east-2.amazonaws.com/k8hv)![](https://raw.githubusercontent.com/hao369/a/master/jygtj.gif)
 
+
+
+### [聚缘阁高速入口]( https://4gn4n88npd.execute-api.us-east-2.amazonaws.com/mnu65)![](https://raw.githubusercontent.com/hao369/a/master/jyg.gif)
 
 
 
