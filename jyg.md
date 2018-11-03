@@ -9,7 +9,7 @@
 
 _全程SSL加密传送_
 
-
+### [聚缘阁高速入口]( https://9c89avlaud.execute-api.ap-northeast-2.amazonaws.com/u7979s)![](https://raw.githubusercontent.com/hao369/a/master/jyg.gif)
 
 
 ### [动态网高速入口](https://a4rpic51b0.execute-api.ap-northeast-2.amazonaws.com/47178/?id=2)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
@@ -19,14 +19,13 @@ _全程SSL加密传送_
 
 ### [大纪元高速入口]( https://a4rpic51b0.execute-api.ap-northeast-2.amazonaws.com/47178/?id=7)
 
+### [退党网高速入口]( https://a4rpic51b0.execute-api.ap-northeast-2.amazonaws.com/47178/?id=8)
+
 ### [新唐人网络直播](  https://48vz4ghikh.execute-api.ap-northeast-2.amazonaws.com/wextr2)![](https://raw.githubusercontent.com/hao369/a/master/jygtj.gif)
 
 
 
-### [聚缘阁高速入口]( https://9c89avlaud.execute-api.ap-northeast-2.amazonaws.com/u7979s)![](https://raw.githubusercontent.com/hao369/a/master/jyg.gif)
-
-
-
+### [聚缘阁视频网一]( https://36p7hqcqre.execute-api.ap-northeast-2.amazonaws.com/12eaz)
 
 
 ## 临时网址入口 
