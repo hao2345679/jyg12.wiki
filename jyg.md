@@ -23,7 +23,7 @@ _全程SSL加密传送_
 
 
 
-### [聚缘阁高速入口]( https://4gn4n88npd.execute-api.us-east-2.amazonaws.com/mnu65)![](https://raw.githubusercontent.com/hao369/a/master/jyg.gif)
+### [聚缘阁高速入口]( https://9c89avlaud.execute-api.ap-northeast-2.amazonaws.com/u7979s)![](https://raw.githubusercontent.com/hao369/a/master/jyg.gif)
 
 
 
