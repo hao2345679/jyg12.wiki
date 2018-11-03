@@ -24,6 +24,8 @@ _全程SSL加密传送_
 ### [新唐人网络直播](  https://48vz4ghikh.execute-api.ap-northeast-2.amazonaws.com/wextr2)![](https://raw.githubusercontent.com/hao369/a/master/jygtj.gif)
 
 
+### [聚缘阁代理论坛]( https://6a1q28hcca.execute-api.ap-northeast-2.amazonaws.com/r355z)
+
 
 ### [聚缘阁视频网一]( https://36p7hqcqre.execute-api.ap-northeast-2.amazonaws.com/12eaz)
 
