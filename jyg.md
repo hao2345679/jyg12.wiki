@@ -15,6 +15,8 @@ _全程SSL加密传送_
 
 ### [大纪元高速入口]( http://ewt95847s.asdwq.evrotehplus.ru/7)
 
+### [新唐人网络直播]( https://8tgxl7jved.execute-api.us-east-2.amazonaws.com/dwet)
+
 
 
 ## 临时网址入口 
