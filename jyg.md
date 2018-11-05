@@ -9,12 +9,9 @@
 
 _全程SSL加密传送_
 
-### [动态网高速入口]( https://7iqc2jgo90.execute-api.us-east-2.amazonaws.com/8uujhg/?id=2)![]
-(https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
-
+### [动态网高速入口]( https://7iqc2jgo90.execute-api.us-east-2.amazonaws.com/8uujhg/?id=2)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
 
 ### [新唐人高速入口]( https://7iqc2jgo90.execute-api.us-east-2.amazonaws.com/8uujhg/?id=5)
-
 
 ### [大纪元高速入口]( https://7iqc2jgo90.execute-api.us-east-2.amazonaws.com/8uujhg/?id=7)
 
