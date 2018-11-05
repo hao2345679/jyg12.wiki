@@ -9,15 +9,15 @@
 
 _全程SSL加密传送_
 
-### [动态网高速入口]( https://2ra2p5d2k6.execute-api.us-east-2.amazonaws.com/14mn)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
-
-### [聚缘阁高速入口]( https://1of955hhx6.execute-api.us-east-2.amazonaws.com/xsgstg34)![](https://raw.githubusercontent.com/hao369/a/master/jyg.gif)
-
-### [新唐人网络直播]( https://deknshri2g.execute-api.us-east-2.amazonaws.com/ddsggh)![](https://raw.githubusercontent.com/hao369/a/master/jygtj.gif)
+### [动态网高速入口]( https://7iqc2jgo90.execute-api.us-east-2.amazonaws.com/8uujhg/?id=2)![]
+(https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
 
 
+### [新唐人高速入口]( https://7iqc2jgo90.execute-api.us-east-2.amazonaws.com/8uujhg/?id=5)
 
-### [聚缘阁视频网一]( https://h9ruewqhu5.execute-api.us-east-2.amazonaws.com/stw533)
+
+### [大纪元高速入口]( https://7iqc2jgo90.execute-api.us-east-2.amazonaws.com/8uujhg/?id=7)
+
 
 
 ## 临时网址入口 
