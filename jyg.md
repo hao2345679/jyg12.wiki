@@ -9,11 +9,11 @@
 
 _全程SSL加密传送_
 
-### [动态网高速入口]( http://ew3694l.asdwq.evrotehplus.ru/2)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
+### [动态网高速入口](  https://i5isk883je.execute-api.us-east-2.amazonaws.com/rr446/?id=2)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
 
-### [新唐人高速入口]( http://ew8521k.asdwq.evrotehplus.ru/5)
+### [新唐人高速入口](  https://i5isk883je.execute-api.us-east-2.amazonaws.com/rr446/?id=5)
 
-### [大纪元高速入口]( http://ewt9852.asdwq.evrotehplus.ru/7)
+### [大纪元高速入口](  https://i5isk883je.execute-api.us-east-2.amazonaws.com/rr446/?id=7)
 
 ### [聚缘阁高速入口]( https://lfn1ur8sol.execute-api.us-east-2.amazonaws.com/jy443)
  
