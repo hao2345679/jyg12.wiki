@@ -18,7 +18,7 @@ _全程SSL加密传送_
 ### [聚缘阁高速入口]( https://lfn1ur8sol.execute-api.us-east-2.amazonaws.com/jy443)
  
 
-### [新唐人网络直播]( https://8tgxl7jved.execute-api.us-east-2.amazonaws.com/dwet)
+### [新唐人网络直播]( https://mfrk28vo85.execute-api.us-east-2.amazonaws.com/xxee4)
 
 
 
