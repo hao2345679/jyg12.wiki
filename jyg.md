@@ -9,6 +9,9 @@
 
 _全程SSL加密传送_
 
+### [新唐人网络直播]( https://mfrk28vo85.execute-api.us-east-2.amazonaws.com/xxee4)![](https://raw.githubusercontent.com/hao369/a/master/jygtj.gif)
+
+
 ### [动态网高速入口](https://t1jo11ktb3.execute-api.us-east-2.amazonaws.com/2547c)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
 
 ### [新唐人高速入口](https://t1jo11ktb3.execute-api.us-east-2.amazonaws.com/2547c)
@@ -17,7 +20,6 @@ _全程SSL加密传送_
 
 ### [聚缘阁高速入口](https://p5pwtrtc77.execute-api.ap-southeast-1.amazonaws.com/r446yye)![](https://raw.githubusercontent.com/hao369/a/master/jyg.gif)
 
-### [新唐人网络直播]( https://mfrk28vo85.execute-api.us-east-2.amazonaws.com/xxee4)![](https://raw.githubusercontent.com/hao369/a/master/jygtj.gif)
 
 
 
