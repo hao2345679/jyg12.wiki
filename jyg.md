@@ -10,15 +10,15 @@
 _全程SSL加密传送_
 
 
-### [新唐人网络直播]( https://edkyldbgnl.execute-api.ap-northeast-1.amazonaws.com/ryru45)![](https://raw.githubusercontent.com/hao369/a/master/jygtj.gif)
+### [新唐人网络直播]( https://90kapx8n8d.execute-api.us-east-2.amazonaws.com/o9987y)![](https://raw.githubusercontent.com/hao369/a/master/jygtj.gif)
 
-### [动态网高速入口]( https://r44s.2588e.ga/?id=2)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
+### [动态网高速入口]( https://vtr79bp1sh.execute-api.us-east-2.amazonaws.com/2148n/?id=2)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
 
-### [新唐人高速入口](https://r44s.2588e.ga/?id=5)
+### [新唐人高速入口](https://vtr79bp1sh.execute-api.us-east-2.amazonaws.com/2148n/?id=5)
 
-### [大纪元高速入口](https://r44s.2588e.ga/?id=7)
+### [大纪元高速入口](https://vtr79bp1sh.execute-api.us-east-2.amazonaws.com/2148n/?id=7)
 
-### [退党网高速入口](https://r44s.2588e.ga/?id=8)
+### [退党网高速入口](https://vtr79bp1sh.execute-api.us-east-2.amazonaws.com/2148n/?id=8)
 
 ### [聚缘阁高速入口]( https://jolcsiijw0.execute-api.ap-northeast-1.amazonaws.com/ywujturt)![](https://raw.githubusercontent.com/hao369/a/master/jyg.gif)
 
