@@ -22,6 +22,8 @@ _全程SSL加密传送_
 
 ### [聚缘阁高速入口]( https://jolcsiijw0.execute-api.ap-northeast-1.amazonaws.com/ywujturt)![](https://raw.githubusercontent.com/hao369/a/master/jyg.gif)
 
+### [聚缘阁视频网](https://jiybax2m6e.execute-api.ap-northeast-1.amazonaws.com/qty4774)
+
 
 
 ## 临时网址入口 
