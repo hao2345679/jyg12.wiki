@@ -20,7 +20,7 @@ _全程SSL加密传送_
 
 ### [退党网高速入口](https://cwokf74kyb.execute-api.ap-northeast-1.amazonaws.com/6995742y/?id=8)
 
-### [聚缘阁高速入口](https://hbdpz9crrb.execute-api.ap-northeast-1.amazonaws.com/46272457438)![](https://raw.githubusercontent.com/hao369/a/master/jyg.gif)
+### [聚缘阁高速入口]( https://jolcsiijw0.execute-api.ap-northeast-1.amazonaws.com/ywujturt)![](https://raw.githubusercontent.com/hao369/a/master/jyg.gif)
 
 
 
