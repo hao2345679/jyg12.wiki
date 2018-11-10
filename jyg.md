@@ -20,7 +20,7 @@ _全程SSL加密传送_
 
 ### [退党网高速入口](https://ate2zoibu5.execute-api.us-east-2.amazonaws.com/6yy43/?id=8)
 
-### [聚缘阁高速入口]( https://avmrcoraog.execute-api.us-east-2.amazonaws.com/745484544a)![](https://raw.githubusercontent.com/hao369/a/master/jyg.gif)
+### [聚缘阁高速入口]( https://diettrjcdg.execute-api.us-east-2.amazonaws.com/jyt85585)![](https://raw.githubusercontent.com/hao369/a/master/jyg.gif)
 
 
 
