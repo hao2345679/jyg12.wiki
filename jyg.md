@@ -10,17 +10,17 @@
 _全程SSL加密传送_
 
 
-### [新唐人网络直播]( https://fdgkizir9g.execute-api.us-east-2.amazonaws.com/54774)![](https://raw.githubusercontent.com/hao369/a/master/jygtj.gif)
+### [新唐人网络直播]( https://ihplj0klvj.execute-api.ap-northeast-1.amazonaws.com/3637894)![](https://raw.githubusercontent.com/hao369/a/master/jygtj.gif)
 
-### [动态网高速入口]( https://ate2zoibu5.execute-api.us-east-2.amazonaws.com/6yy43/?id=2)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
+### [动态网高速入口]( https://cwokf74kyb.execute-api.ap-northeast-1.amazonaws.com/6995742y/?id=2)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
 
-### [新唐人高速入口](https://ate2zoibu5.execute-api.us-east-2.amazonaws.com/6yy43/?id=5)
+### [新唐人高速入口](https://cwokf74kyb.execute-api.ap-northeast-1.amazonaws.com/6995742y/?id=5)
 
-### [大纪元高速入口](https://ate2zoibu5.execute-api.us-east-2.amazonaws.com/6yy43/?id=7)
+### [大纪元高速入口](https://cwokf74kyb.execute-api.ap-northeast-1.amazonaws.com/6995742y/?id=7)
 
-### [退党网高速入口](https://ate2zoibu5.execute-api.us-east-2.amazonaws.com/6yy43/?id=8)
+### [退党网高速入口](https://cwokf74kyb.execute-api.ap-northeast-1.amazonaws.com/6995742y/?id=8)
 
-### [聚缘阁高速入口]( https://diettrjcdg.execute-api.us-east-2.amazonaws.com/jyt85585)![](https://raw.githubusercontent.com/hao369/a/master/jyg.gif)
+### [聚缘阁高速入口](https://bpe9qkq3xg.execute-api.ap-northeast-1.amazonaws.com/69975554h)![](https://raw.githubusercontent.com/hao369/a/master/jyg.gif)
 
 
 
