@@ -22,7 +22,7 @@ _全程SSL加密传送_
 
 ### [聚缘阁高速入口](  https://epi8wg9yq2.execute-api.ap-northeast-1.amazonaws.com/r3352)![](https://raw.githubusercontent.com/hao369/a/master/jyg.gif)
 
-### [聚缘阁视频网](https://5x8ce862p4.execute-api.ap-northeast-1.amazonaws.com/5847989787)
+### [聚缘阁视频网](https://yth5h8fzxc.execute-api.us-east-2.amazonaws.com/58476655)
 
 
 
