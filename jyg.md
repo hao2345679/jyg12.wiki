@@ -10,13 +10,13 @@
 _全程SSL加密传送_
 
 
-### [动态网高速入口](  https://k8iq6mneai.execute-api.ap-northeast-2.amazonaws.com/1245xz12e/?id=2)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
+### [动态网高速入口](  https://tqxx8hb7sk.execute-api.ap-northeast-2.amazonaws.com/111425373y/?id=2)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
 
-### [新唐人高速入口]( https://k8iq6mneai.execute-api.ap-northeast-2.amazonaws.com/1245xz12e/?id=5)
+### [新唐人高速入口]( https://tqxx8hb7sk.execute-api.ap-northeast-2.amazonaws.com/111425373y/?id=5)
 
-### [大纪元高速入口]( https://k8iq6mneai.execute-api.ap-northeast-2.amazonaws.com/1245xz12e/?id=7)
+### [大纪元高速入口]( https://tqxx8hb7sk.execute-api.ap-northeast-2.amazonaws.com/111425373y/?id=7)
 
-### [退党网高速入口]( https://k8iq6mneai.execute-api.ap-northeast-2.amazonaws.com/1245xz12e/?id=8)
+### [退党网高速入口]( https://tqxx8hb7sk.execute-api.ap-northeast-2.amazonaws.com/111425373y/?id=8)
 
 ## 临时网址入口 
 
