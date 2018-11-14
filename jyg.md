@@ -9,7 +9,7 @@
 
 _全程SSL加密传送_
 
-### [新唐人网络直播]( https://e3ljqy1ic3.execute-api.us-east-2.amazonaws.com/32547mnj)![](https://raw.githubusercontent.com/hao369/a/master/jygtj.gif)
+### [新唐人网络直播]( https://6g9pmkvzd5.execute-api.ap-northeast-2.amazonaws.com/xr578900--y)![](https://raw.githubusercontent.com/hao369/a/master/jygtj.gif)
 
 ### [动态网高速入口](https://6hkvsb2mqb.execute-api.ap-northeast-2.amazonaws.com/15847m776)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
 
