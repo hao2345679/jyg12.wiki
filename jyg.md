@@ -11,7 +11,7 @@ _全程SSL加密传送_
 
 ### [新唐人网络直播](https://x.co/98857478)![](https://raw.githubusercontent.com/hao369/a/master/jygtj.gif)
 
-### [动态网高速入口](https://7m3tg28yp2.execute-api.ap-northeast-1.amazonaws.com/89965547)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
+### [动态网高速入口](https://x.co/ret43)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
 
 
 
