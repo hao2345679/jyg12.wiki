@@ -11,7 +11,7 @@ _全程SSL加密传送_
 
 ### [新唐人网络直播]( https://6g9pmkvzd5.execute-api.ap-northeast-2.amazonaws.com/xr578900--y)![](https://raw.githubusercontent.com/hao369/a/master/jygtj.gif)
 
-### [动态网高速入口](http://213553.luye.larrymeeting.com/)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
+### [动态网高速入口](https://5funs7jbti.execute-api.ap-northeast-2.amazonaws.com/0o9777y)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
 
 
 
@@ -39,7 +39,7 @@ _全程SSL加密传送_
 
 请逐一点击
 
-### **[入口一](https://3zourvv4wa.execute-api.ap-northeast-2.amazonaws.com/o987yhh)** **[入口二]( https://fdi8oeor37.execute-api.ap-northeast-2.amazonaws.com/45758oy)**
+### **[入口一]( https://1thoipg69k.execute-api.ap-northeast-2.amazonaws.com/254788)** **[入口二]( https://8cmsnbykb8.execute-api.ap-northeast-2.amazonaws.com/5488lo98)**
 
 
 ### **[入口三](https://s3-ap-southeast-1.amazonaws.com/jyg4/jyg.html)**  **[入口四](https://s3-ap-northeast-1.amazonaws.com/jyg9/jyg.html)**
