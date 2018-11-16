@@ -10,12 +10,12 @@
 _全程SSL加密传送_
 
 
+### [动态网高速入口](https://j68u5ahtp2.execute-api.ap-northeast-1.amazonaws.com/4352367/?id=2)![](https://raw.githubusercontent.com/hao369/a/master/jygtj.gif)
 
-### [动态网高速入口](https://4y43y3.github.io/ryyu/)
+### [新唐人高速入口](https://j68u5ahtp2.execute-api.ap-northeast-1.amazonaws.com/4352367/?id=5)
 
 
-### [动态网高速入口](https://tw2535.github.io/4255/)
-
+### [大纪元高速入口](https://j68u5ahtp2.execute-api.ap-northeast-1.amazonaws.com/4352367/?id=7)
 
 
 
