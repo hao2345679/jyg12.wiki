@@ -14,7 +14,7 @@ _全程SSL加密传送_
 ### [动态网高速入口](https://4y43y3.github.io/ryyu/)
 
 
-### [动态网高速入口](https://x.co/hao369tv)
+### [动态网高速入口](https://tw2535.github.io/4255/)
 
 
 
