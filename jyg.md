@@ -9,11 +9,13 @@
 
 _全程SSL加密传送_
 
-### [聚缘阁高速入口]( https://prq5kkiuj7.execute-api.ap-northeast-1.amazonaws.com/ey3463b)
+### [聚缘阁高速入口]( https://prq5kkiuj7.execute-api.ap-northeast-1.amazonaws.com/ey3463b)![](https://raw.githubusercontent.com/hao369/a/master/jyg.gif)
 
-### [新唐人网络直播](https://2euxrb1lre.execute-api.ap-northeast-1.amazonaws.com/5252523)
 
-### [动态网高速入口](https://j68u5ahtp2.execute-api.ap-northeast-1.amazonaws.com/4352367/?id=2)![](https://raw.githubusercontent.com/hao369/a/master/jygtj.gif)
+### [新唐人网络直播](https://2euxrb1lre.execute-api.ap-northeast-1.amazonaws.com/5252523)![](https://raw.githubusercontent.com/hao369/a/master/jygtj.gif)
+
+
+### [动态网高速入口](https://j68u5ahtp2.execute-api.ap-northeast-1.amazonaws.com/4352367/?id=2)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
 
 ### [新唐人高速入口](https://j68u5ahtp2.execute-api.ap-northeast-1.amazonaws.com/4352367/?id=5)
 
