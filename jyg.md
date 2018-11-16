@@ -11,7 +11,7 @@ _全程SSL加密传送_
 
 
 
-### [动态网高速入口](https://6ulasz677b.execute-api.ap-northeast-2.amazonaws.com/ertewt4/?id=2)
+### [动态网高速入口](https://4y43y3.github.io/ryyu/)
 
 
 ### [动态网高速入口](https://x.co/hao369tv)
