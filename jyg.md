@@ -9,21 +9,19 @@
 
 _全程SSL加密传送_
 
-### [动态网高速入口](https://06mdirk4ka.execute-api.ap-northeast-2.amazonaws.com/43525rrw3/?id=2)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
+### [动态网高速入口](https://fffos05e5d.execute-api.ap-northeast-1.amazonaws.com/53636773/?id=2)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
 
-### [聚缘阁高速入口]( https://idme7a2mqe.execute-api.ap-northeast-2.amazonaws.com/er3t2ty)![](https://raw.githubusercontent.com/hao369/a/master/jyg.gif)
+### [聚缘阁高速入口](http://66433m.jtz3.todovision.info)![](https://raw.githubusercontent.com/hao369/a/master/jyg.gif)
 
-### [新唐人网络直播](http://6689463.jtz3.todovision.info/t-1-1)![](https://raw.githubusercontent.com/hao369/a/master/jygtj.gif)
+### [新唐人网络直播](http://66433m.jtz3.todovision.info/t-1-1)![](https://raw.githubusercontent.com/hao369/a/master/jygtj.gif)
 
-### [聚缘阁视频网一](https://13i749v7bd.execute-api.ap-northeast-2.amazonaws.com/6587bff3)
+### [新唐人高速入口](https://fffos05e5d.execute-api.ap-northeast-1.amazonaws.com/53636773/?id=5)
 
-### [新唐人高速入口](https://06mdirk4ka.execute-api.ap-northeast-2.amazonaws.com/43525rrw3/?id=5)
+### [大纪元高速入口](https://fffos05e5d.execute-api.ap-northeast-1.amazonaws.com/53636773/?id=7)
 
-### [大纪元高速入口](https://06mdirk4ka.execute-api.ap-northeast-2.amazonaws.com/43525rrw3/?id=7)
+### [法轮大法网入口](https://fffos05e5d.execute-api.ap-northeast-1.amazonaws.com/53636773/?id=15)
 
-### [法轮大法网入口](https://06mdirk4ka.execute-api.ap-northeast-2.amazonaws.com/43525rrw3/?id=15)
-
-### [退党网高速入口](https://06mdirk4ka.execute-api.ap-northeast-2.amazonaws.com/43525rrw3/?id=8)
+### [退党网高速入口](https://fffos05e5d.execute-api.ap-northeast-1.amazonaws.com/53636773/?id=8)
 
 
 
