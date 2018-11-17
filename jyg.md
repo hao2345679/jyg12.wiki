@@ -21,6 +21,8 @@ _全程SSL加密传送_
 
 ### [法轮大法网入口](https://06mdirk4ka.execute-api.ap-northeast-2.amazonaws.com/43525rrw3/?id=15)
 
+### [退党网高速入口](https://06mdirk4ka.execute-api.ap-northeast-2.amazonaws.com/43525rrw3/?id=8)
+
 
 
 
