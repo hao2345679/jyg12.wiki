@@ -9,7 +9,7 @@
 
 _全程SSL加密传送_
 
-### [动态网高速入口](https://fffos05e5d.execute-api.ap-northeast-1.amazonaws.com/53636773/?id=2)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
+### [动态网高速入口](https://ds6dzvdlag.execute-api.us-east-2.amazonaws.com/32544mjhh/?id=2)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
 
 ### [聚缘阁高速入口](http://66433m.jtz3.todovision.info)![](https://raw.githubusercontent.com/hao369/a/master/jyg.gif)
 
@@ -17,13 +17,13 @@ _全程SSL加密传送_
 
 ### [聚缘阁视频网一]( https://mpjzfhknc2.execute-api.ap-northeast-1.amazonaws.com/hdhhv65)
 
-### [新唐人高速入口](https://fffos05e5d.execute-api.ap-northeast-1.amazonaws.com/53636773/?id=5)
+### [新唐人高速入口](https://ds6dzvdlag.execute-api.us-east-2.amazonaws.com/32544mjhh/?id=5)
 
-### [大纪元高速入口](https://fffos05e5d.execute-api.ap-northeast-1.amazonaws.com/53636773/?id=7)
+### [大纪元高速入口](https://ds6dzvdlag.execute-api.us-east-2.amazonaws.com/32544mjhh/?id=7)
 
-### [法轮大法网入口](https://fffos05e5d.execute-api.ap-northeast-1.amazonaws.com/53636773/?id=15)
+### [法轮大法网入口](https://ds6dzvdlag.execute-api.us-east-2.amazonaws.com/32544mjhh/?id=15)
 
-### [退党网高速入口](https://fffos05e5d.execute-api.ap-northeast-1.amazonaws.com/53636773/?id=8)
+### [退党网高速入口](https://ds6dzvdlag.execute-api.us-east-2.amazonaws.com/32544mjhh/?id=8)
 
 
 
