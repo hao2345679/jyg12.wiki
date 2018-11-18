@@ -11,11 +11,11 @@ _全程SSL加密传送_
 
 ### [动态网高速入口](https://ds6dzvdlag.execute-api.us-east-2.amazonaws.com/32544mjhh/?id=2)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
 
-### [聚缘阁高速入口](http://66433m.jtz3.todovision.info)![](https://raw.githubusercontent.com/hao369/a/master/jyg.gif)
+### [聚缘阁高速入口](http://66433d.jtz3.todovision.info)![](https://raw.githubusercontent.com/hao369/a/master/jyg.gif)
 
-### [新唐人网络直播](http://66433m.jtz3.todovision.info/t-1-1)![](https://raw.githubusercontent.com/hao369/a/master/jygtj.gif)
+### [新唐人网络直播](http://66433d.jtz3.todovision.info/t-1-1)![](https://raw.githubusercontent.com/hao369/a/master/jygtj.gif)
 
-### [聚缘阁视频网一]( https://mpjzfhknc2.execute-api.ap-northeast-1.amazonaws.com/hdhhv65)
+### [聚缘阁视频网一]( https://x00uji48a4.execute-api.us-east-2.amazonaws.com/5247)
 
 ### [新唐人高速入口](https://ds6dzvdlag.execute-api.us-east-2.amazonaws.com/32544mjhh/?id=5)
 
