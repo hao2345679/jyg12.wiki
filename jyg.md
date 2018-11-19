@@ -7,7 +7,18 @@
 
 **本站固定域名https://git.io/juyuange**
 
-_全程SSL加密传送_
+### 聚缘阁致封网人员
+
+**三尺头上有神灵，不畏人知畏己知。**
+
+**网络封锁罪滔天，助纣为虐悔终身。**
+
+**善恶到头终有报，只争来早与来迟。**
+
+**迷途往返仲未迟，悬崖立马结善缘。**
+
+
+***
 
 
 ### [动态网高速入口](https://m94drvl2y2.execute-api.us-east-2.amazonaws.com/45785214/?id=2)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
