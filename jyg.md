@@ -21,15 +21,15 @@
 ***
 
 
-### [动态网高速入口](https://uaqvg4doz5.execute-api.ap-southeast-1.amazonaws.com/5632147/?id=2)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
+### [动态网高速入口](https://33636s5x7f.execute-api.ap-southeast-1.amazonaws.com/loo9hgf/?id=2)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
 
-### [新唐人高速入口](https://uaqvg4doz5.execute-api.ap-southeast-1.amazonaws.com/5632147/?id=5)
+### [新唐人高速入口](https://33636s5x7f.execute-api.ap-southeast-1.amazonaws.com/loo9hgf/?id=5)
 
-### [大纪元高速入口](https://uaqvg4doz5.execute-api.ap-southeast-1.amazonaws.com/5632147/?id=7)
+### [大纪元高速入口](https://33636s5x7f.execute-api.ap-southeast-1.amazonaws.com/loo9hgf/?id=7)
 
-### [法轮大法网入口](https://uaqvg4doz5.execute-api.ap-southeast-1.amazonaws.com/5632147/?id=15)
+### [法轮大法网入口](https://33636s5x7f.execute-api.ap-southeast-1.amazonaws.com/loo9hgf/?id=15)
 
-### [退党网高速入口]( https://uaqvg4doz5.execute-api.ap-southeast-1.amazonaws.com/5632147/?id=8)
+### [退党网高速入口](https://33636s5x7f.execute-api.ap-southeast-1.amazonaws.com/loo9hgf/?id=8)
 
 
 
