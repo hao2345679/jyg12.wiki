@@ -21,15 +21,15 @@
 ***
 
 
-### [动态网高速入口](https://33636s5x7f.execute-api.ap-southeast-1.amazonaws.com/loo9hgf/?id=2)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
+### [动态网高速入口](http://63254.b75422.bangundesaku.com/?id=2)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
 
-### [新唐人高速入口](https://ocjf3hbe9b.execute-api.ap-southeast-1.amazonaws.com/ryey46yddh/?id=5)
+### [新唐人高速入口](http://63254b.b75422.bangundesaku.com/?id=5)
 
-### [大纪元高速入口](https://33636s5x7f.execute-api.ap-southeast-1.amazonaws.com/loo9hgf/?id=7)
+### [大纪元高速入口](http://63254b.b75422.bangundesaku.com/?id=7)
 
-### [法轮大法网入口](https://33636s5x7f.execute-api.ap-southeast-1.amazonaws.com/loo9hgf/?id=15)
+### [法轮大法网入口](http://63254b.b75422.bangundesaku.com/?id=15)
 
-### [退党网高速入口](https://33636s5x7f.execute-api.ap-southeast-1.amazonaws.com/loo9hgf/?id=8)
+### [退党网高速入口](http://63254b.b75422.bangundesaku.com/?id=8)
 
 
 
