@@ -21,15 +21,15 @@
 ***
 
 
-### [动态网高速入口](http://2334.vcza.valentinedata.com/2)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
+### [动态网高速入口](http://2334z.vcza.valentinedata.com/2)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
 
-### [新唐人高速入口](http://2334.vcza.valentinedata.com/5)
+### [新唐人高速入口](http://2334z.vcza.valentinedata.com/5)
 
-### [大纪元高速入口](http://2334.vcza.valentinedata.com/7)
+### [大纪元高速入口](http://2334z.vcza.valentinedata.com/7)
 
-### [法轮大法网入口](http://2334.vcza.valentinedata.com/15)
+### [法轮大法网入口](http://2334z.vcza.valentinedata.com/15)
 
-### [退党网高速入口](http://2334.vcza.valentinedata.com/8)
+### [退党网高速入口](http://2334z.vcza.valentinedata.com/8)
 
 
 
