@@ -20,14 +20,14 @@
 
 ***
 
-### [动态网高速入口](ttps://zsh1iqqw8a.execute-api.eu-west-1.amazonaws.com/e353525ye4/?id=2)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
+### [动态网高速入口](https://zsh1iqqw8a.execute-api.eu-west-1.amazonaws.com/e353525ye4/?id=2)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
 
-### [新唐人高速入口](ttps://zsh1iqqw8a.execute-api.eu-west-1.amazonaws.com/e353525ye4/?id=5)
+### [新唐人高速入口](https://zsh1iqqw8a.execute-api.eu-west-1.amazonaws.com/e353525ye4/?id=5)
 
 
-### [聚缘阁高速入口](https://x.co/98857478)![](https://raw.githubusercontent.com/hao369/a/master/jyg.gif)
+### [聚缘阁高速入口](https://x.co/98857478)
 
-### [动态网高速入口](https://x.co/123s)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
+### [动态网高速入口](https://x.co/123s)
 
 ### [新唐人高速入口](https://x.co/hao369tv)
 
