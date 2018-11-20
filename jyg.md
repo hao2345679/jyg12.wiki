@@ -19,13 +19,14 @@
 
 
 ***
-### [聚缘阁高速入口](http://4rfd.a22e.khyg.cf)![](https://raw.githubusercontent.com/hao369/a/master/jyg.gif)
+### [聚缘阁高速入口](http://rre4.a22e.khyg.cf)![](https://raw.githubusercontent.com/hao369/a/master/jyg.gif)
 
-### [新唐人网络直播]( http://4rfd.a22e.khyg.cf/t-1-1)![](https://raw.githubusercontent.com/hao369/a/master/jygtj.gif)
+### [新唐人网络直播]( http://rr56.a22e.khyg.cf/t-1-1)![](https://raw.githubusercontent.com/hao369/a/master/jygtj.gif)
 
-### [动态网高速入口](https://lrfshyv4pd.execute-api.ap-northeast-1.amazonaws.com/rrtet45367)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
+### [动态网高速入口](https://dwz.mn/99ope)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
 
-### [新唐人高速入口](https://lrfshyv4pd.execute-api.ap-northeast-1.amazonaws.com/rrtet45367)
+### [新唐人高速入口](https://dwz.mn/123s)
+
 
 
 
