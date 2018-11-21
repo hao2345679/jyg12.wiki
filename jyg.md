@@ -22,7 +22,7 @@
 
 ### [聚缘阁高速入口](http://x.co/98857478)
 
-### [动态网高速入口](http://x.co/123s)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
+### [动态网高速入口](http://x.co/2244)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
 
 
 
