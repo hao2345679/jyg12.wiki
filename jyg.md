@@ -24,7 +24,7 @@
 
 ### [动态网高速入口](https://x.co/2244)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
 
-
+### [新唐人网络直播](https://x.co/hao369tv)![](https://raw.githubusercontent.com/hao369/a/master/jygtj.gif)
 
 
 
