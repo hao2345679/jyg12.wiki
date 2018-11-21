@@ -20,15 +20,9 @@
 
 ***
 
-### [聚缘阁高速入口](http://695fe4.fyte.flyingbluetooth.com/)
+### [聚缘阁高速入口](http://x.co/98857478)
 
-### [新唐人网络直播](http://3op092234.fyte.flyingbluetooth.com/t-1-1)
-
-### [动态网高速入口](http://6980e6yhbb.tow.thxeva.com/2)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
-
-### [新唐人高速入口](http://3665tggd.tow.thxeva.com/5)
-
-### [大纪元高速入口](http://36ddr.tow.thxeva.com/7)
+### [动态网高速入口](http://x.co/123s)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
 
 
 
