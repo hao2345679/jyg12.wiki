@@ -20,9 +20,9 @@
 
 ***
 
-### [聚缘阁高速入口](http://x.co/98857478)
+### [聚缘阁高速入口](https://x.co/jygip)
 
-### [动态网高速入口](http://x.co/2244)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
+### [动态网高速入口](https://x.co/2244)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
 
 
 
