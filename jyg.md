@@ -27,6 +27,8 @@
 
 ### [动态网高速入口](https://twljb9uuxh.execute-api.ap-south-1.amazonaws.com/5235bb4356/?id=2)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
 
+### [动态网高速入口]( http://588342526.jytz3.jshowe.com.au/t-22-8)
+
 ### [新唐人高速入口](https://twljb9uuxh.execute-api.ap-south-1.amazonaws.com/5235bb4356/?id=5)
 
 ### [大纪元高速入口](https://twljb9uuxh.execute-api.ap-south-1.amazonaws.com/5235bb4356/?id=7)
