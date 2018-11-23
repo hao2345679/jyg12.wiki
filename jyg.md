@@ -33,7 +33,7 @@
 
 ## 亚马逊镜像入口 
 
-请逐一点击
+请逐一点击，你一定会成功翻墙
 
 ### **[入口一](https://s3-ap-southeast-2.amazonaws.com/jyg1/jyg.html)** **[入口二]( https://s3.eu-west-2.amazonaws.com/jyg2/jyg.html)**
 
