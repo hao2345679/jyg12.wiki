@@ -25,17 +25,7 @@
 
 ### [动态网高速入口](https://x.co/2244)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
 
-### [动态网高速入口](https://wqyw2h2k5i.execute-api.ap-northeast-1.amazonaws.com/36547778/?id=2)
 
-### [新唐人高速入口](https://wqyw2h2k5i.execute-api.ap-northeast-1.amazonaws.com/36547778/?id=5)
-
-### [大纪元高速入口](https://wqyw2h2k5i.execute-api.ap-northeast-1.amazonaws.com/36547778/?id=7)
-
-### [退党网高速入口](https://wqyw2h2k5i.execute-api.ap-northeast-1.amazonaws.com/36547778/?id=8)
-
-### [法轮大法网入口](https://wqyw2h2k5i.execute-api.ap-northeast-1.amazonaws.com/36547778/?id=15)
-
-### [明慧网高速入口](https://wqyw2h2k5i.execute-api.ap-northeast-1.amazonaws.com/36547778/?id=3)
 
 
 
