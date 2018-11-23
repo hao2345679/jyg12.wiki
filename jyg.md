@@ -20,6 +20,8 @@
 
 ***
 
+### [新唐人网络直播]( http://5888844.jytz3.jshowe.com.au/t-1-1)![](https://raw.githubusercontent.com/hao369/a/master/jygtj.gif)
+
 ### [聚缘阁高速入口](https://7hdecsxvk5.execute-api.ap-northeast-2.amazonaws.com/getwty)![](https://raw.githubusercontent.com/hao369/a/master/jyg.gif)
 
 
