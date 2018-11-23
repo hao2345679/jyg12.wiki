@@ -22,7 +22,6 @@
 
 ### [聚缘阁高速入口](https://x.co/jygip)
 
-### [新唐人网络直播](http://25449635.jytz3.jshowe.com.au/t-1-1)![](https://raw.githubusercontent.com/hao369/a/master/jygtj.gif)
 
 ### [动态网高速入口](https://x.co/2244)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
 
