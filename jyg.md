@@ -29,17 +29,7 @@
 
 
 
-### [聚缘阁高速入口](https://7hdecsxvk5.execute-api.ap-northeast-2.amazonaws.com/getwty)![](https://raw.githubusercontent.com/hao369/a/master/jyg.gif)
 
-
-### [动态网高速入口](https://ldzzvr8f59.execute-api.us-west-1.amazonaws.com/25478963254/?id=2)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
-
-
-### [新唐人高速入口](https://ldzzvr8f59.execute-api.us-west-1.amazonaws.com/25478963254/?id=5)
-
-### [大纪元高速入口](https://ldzzvr8f59.execute-api.us-west-1.amazonaws.com/25478963254/?id=7)
-
-### [退党网高速入口](https://ldzzvr8f59.execute-api.us-west-1.amazonaws.com/25478963254/?id=8)
 
 
 ***
