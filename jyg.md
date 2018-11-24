@@ -38,6 +38,8 @@
 
 ### [大纪元高速入口](  https://lm9jpyyki1.execute-api.us-west-1.amazonaws.com/2584414/?id=7)
 
+### [聚缘阁视频网一]( https://eeo75s5cu5.execute-api.us-west-1.amazonaws.com/248856-oi)
+
 ### [退党网高速入口](  https://lm9jpyyki1.execute-api.us-west-1.amazonaws.com/2584414/?id=8)
 
 
