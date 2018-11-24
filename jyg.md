@@ -25,6 +25,7 @@
 ### https://git.io/jygapk
 
 ***
+【公告】本站网址推出频繁，请抓紧收藏聚缘阁网址及代理网址，以便日后翻墙使用
 
 ### [新唐人网络直播]( http://5888844.jytz3.jshowe.com.au/t-1-1)![](https://raw.githubusercontent.com/hao369/a/master/jygtj.gif)
 
