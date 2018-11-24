@@ -25,7 +25,7 @@
 ### https://git.io/jygapk
 
 ***
-
+【重要公告】请登录聚缘阁点击里面的“加密代理"获取推广动态网网址,这里的网址都是不长久的。
 
 ### [聚缘阁高速入口]( https://3ksvw75aof.execute-api.us-west-1.amazonaws.com/5147852263)
 
