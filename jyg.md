@@ -27,7 +27,14 @@
 ***
 
 
+### [动态网高速入口](  https://lm9jpyyki1.execute-api.us-west-1.amazonaws.com/2584414/?id=2)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
 
+
+### [新唐人高速入口](  https://lm9jpyyki1.execute-api.us-west-1.amazonaws.com/2584414/?id=5)
+
+### [大纪元高速入口](  https://lm9jpyyki1.execute-api.us-west-1.amazonaws.com/2584414/?id=7)
+
+### [退党网高速入口](  https://lm9jpyyki1.execute-api.us-west-1.amazonaws.com/2584414/?id=8)
 
 
 
