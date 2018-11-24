@@ -29,6 +29,8 @@
 
 ### [聚缘阁高速入口]( https://3ksvw75aof.execute-api.us-west-1.amazonaws.com/5147852263)
 
+### [新唐人网络直播](https://7xcvem6zjh.execute-api.us-west-1.amazonaws.com/rwrwr35)![](https://raw.githubusercontent.com/hao369/a/master/jygtj.gif)
+
 ### [动态网高速入口](  https://lm9jpyyki1.execute-api.us-west-1.amazonaws.com/2584414/?id=2)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
 
 
