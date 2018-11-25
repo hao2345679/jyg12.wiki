@@ -30,17 +30,17 @@
 【重要公告】请登录聚缘阁点击里面的“加密代理"获取推广动态网网址,这里的网址都是不长久的。
 
 
-### [动态网高速入口](https://49uc4u3wm3.execute-api.us-west-1.amazonaws.com/25478-7u/?id=2)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
+### [动态网高速入口](https://kxyrwqjzn8.execute-api.us-east-2.amazonaws.com/3258479/?id=2)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
 
-### [新唐人高速入口](https://49uc4u3wm3.execute-api.us-west-1.amazonaws.com/25478-7u/?id=5)
+### [新唐人高速入口](https://kxyrwqjzn8.execute-api.us-east-2.amazonaws.com/3258479/?id=5)
 
-### [大纪元高速入口](https://49uc4u3wm3.execute-api.us-west-1.amazonaws.com/25478-7u/?id=7)
+### [大纪元高速入口](https://kxyrwqjzn8.execute-api.us-east-2.amazonaws.com/3258479/?id=7)
 
-### [退党网高速入口](https://49uc4u3wm3.execute-api.us-west-1.amazonaws.com/25478-7u/?id=8)
+### [退党网高速入口](https://kxyrwqjzn8.execute-api.us-east-2.amazonaws.com/3258479/?id=8)
 
-### [法轮大法网入口](https://49uc4u3wm3.execute-api.us-west-1.amazonaws.com/25478-7u/?id=15)
+### [法轮大法网入口](https://kxyrwqjzn8.execute-api.us-east-2.amazonaws.com/3258479/?id=15)
 
-### [明慧网高速入口](https://49uc4u3wm3.execute-api.us-west-1.amazonaws.com/25478-7u/?id=3)
+### [明慧网高速入口](https://kxyrwqjzn8.execute-api.us-east-2.amazonaws.com/3258479/?id=3)
 
 
 
