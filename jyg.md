@@ -29,6 +29,8 @@
 ***
 【重要公告】请登录聚缘阁点击里面的“加密代理"获取推广动态网网址,这里的网址都是不长久的。
 
+### [视频-五千人排出英文版转法轮](https://he10rzct42.execute-api.us-east-2.amazonaws.com/pz5-u)
+ 
 ### [新唐人网络直播]( https://1yhyitsbxb.execute-api.us-east-2.amazonaws.com/xtr-2)![](https://raw.githubusercontent.com/hao369/a/master/jygtj.gif)
 
 
