@@ -33,16 +33,18 @@
 
 ### [聚缘阁高速入口]( https://2v87pty0fj.execute-api.us-east-2.amazonaws.com/25147796)
 
-### [动态网高速入口](  https://ryqp3924x3.execute-api.us-east-2.amazonaws.com/32514777/?id=2)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
+### [动态网高速入口](  https://cup8n8ic9c.execute-api.us-west-1.amazonaws.com/2147746-u/?id=2)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
 
+### [新唐人高速入口](  https://cup8n8ic9c.execute-api.us-west-1.amazonaws.com/2147746-u/?id=5)
 
-### [新唐人高速入口](  https://ryqp3924x3.execute-api.us-east-2.amazonaws.com/32514777/?id=5)
+### [大纪元高速入口](  https://cup8n8ic9c.execute-api.us-west-1.amazonaws.com/2147746-u/?id=7)
 
-### [大纪元高速入口](  https://ryqp3924x3.execute-api.us-east-2.amazonaws.com/32514777/?id=7)
+### [退党网高速入口](  https://cup8n8ic9c.execute-api.us-west-1.amazonaws.com/2147746-u/?id=8)
 
-### [聚缘阁视频网一]( https://rtly9mkx4d.execute-api.us-east-2.amazonaws.com/21475699-o)
+### [法轮大法网入口](  https://cup8n8ic9c.execute-api.us-west-1.amazonaws.com/2147746-u/?id=15)
 
-### [退党网高速入口](  https://ryqp3924x3.execute-api.us-east-2.amazonaws.com/32514777/?id=8)
+### [明慧网高速入口](  https://cup8n8ic9c.execute-api.us-west-1.amazonaws.com/2147746-u/?id=3)
+
 
 
 
