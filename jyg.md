@@ -29,6 +29,12 @@
 ***
 【重要公告】请登录聚缘阁点击里面的“加密代理"获取推广动态网网址,这里的网址都是不长久的。
 
+### [新唐人网络直播]( https://1yhyitsbxb.execute-api.us-east-2.amazonaws.com/xtr-2)![](https://raw.githubusercontent.com/hao369/a/master/jygtj.gif)
+
+
+### [聚缘阁高速入口](https://5j7wju9zj1.execute-api.us-east-2.amazonaws.com/21-ppo)
+
+
 
 ### [动态网高速入口](https://kxyrwqjzn8.execute-api.us-east-2.amazonaws.com/3258479/?id=2)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
 
