@@ -28,6 +28,8 @@
 
 ***
 
+### [新唐人高速入口](https://9l70xvrxl8.execute-api.us-west-2.amazonaws.com/2547-p)
+
 ### [动态网高速入口](https://04uyp852ld.execute-api.us-west-2.amazonaws.com/52547-f/?id=2)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
 
 ### [新唐人高速入口](https://04uyp852ld.execute-api.us-west-2.amazonaws.com/52547-f/?id=5)
