@@ -28,17 +28,17 @@
 
 ***
 
-### [动态网高速入口](https://yevbei7n46.execute-api.us-east-2.amazonaws.com/2547-u/?id=2)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
+### [动态网高速入口](https://04uyp852ld.execute-api.us-west-2.amazonaws.com/52547-f/?id=2)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
 
-### [新唐人高速入口](https://yevbei7n46.execute-api.us-east-2.amazonaws.com/2547-u/?id=5)
+### [新唐人高速入口](https://04uyp852ld.execute-api.us-west-2.amazonaws.com/52547-f/?id=5)
 
-### [大纪元高速入口](https://yevbei7n46.execute-api.us-east-2.amazonaws.com/2547-u/?id=7)
+### [大纪元高速入口](https://04uyp852ld.execute-api.us-west-2.amazonaws.com/52547-f/?id=7)
 
-### [退党网高速入口](https://yevbei7n46.execute-api.us-east-2.amazonaws.com/2547-u/?id=8)
+### [退党网高速入口](https://04uyp852ld.execute-api.us-west-2.amazonaws.com/52547-f/?id=8)
 
-### [法轮大法网入口](https://yevbei7n46.execute-api.us-east-2.amazonaws.com/2547-u/?id=15)
+### [法轮大法网入口](https://04uyp852ld.execute-api.us-west-2.amazonaws.com/52547-f/?id=15)
 
-### [明慧网高速入口](https://yevbei7n46.execute-api.us-east-2.amazonaws.com/2547-u/?id=3)
+### [明慧网高速入口](https://04uyp852ld.execute-api.us-west-2.amazonaws.com/52547-f/?id=3)
 
 
 ***
