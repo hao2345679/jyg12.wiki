@@ -28,17 +28,17 @@
 
 ***
 
-### [动态网高速入口](https://ll9dkt7ykf.execute-api.us-east-2.amazonaws.com/15478-v/?id=2)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
+### [动态网高速入口](https://wgmjpm36vc.execute-api.us-east-2.amazonaws.com/2584ko9-o/?id=2)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
 
-### [新唐人高速入口](https://ll9dkt7ykf.execute-api.us-east-2.amazonaws.com/15478-v/?id=5)
+### [新唐人高速入口](https://wgmjpm36vc.execute-api.us-east-2.amazonaws.com/2584ko9-o/?id=5)
 
-### [大纪元高速入口](https://ll9dkt7ykf.execute-api.us-east-2.amazonaws.com/15478-v/?id=7)
+### [大纪元高速入口](https://wgmjpm36vc.execute-api.us-east-2.amazonaws.com/2584ko9-o/?id=7)
 
-### [退党网高速入口](https://ll9dkt7ykf.execute-api.us-east-2.amazonaws.com/15478-v/?id=8)
+### [退党网高速入口](https://wgmjpm36vc.execute-api.us-east-2.amazonaws.com/2584ko9-o/?id=8)
 
-### [法轮大法网入口](https://ll9dkt7ykf.execute-api.us-east-2.amazonaws.com/15478-v/?id=15)
+### [法轮大法网入口](https://wgmjpm36vc.execute-api.us-east-2.amazonaws.com/2584ko9-o/?id=15)
 
-### [明慧网高速入口](https://ll9dkt7ykf.execute-api.us-east-2.amazonaws.com/15478-v/?id=3)
+### [明慧网高速入口](https://wgmjpm36vc.execute-api.us-east-2.amazonaws.com/2584ko9-o/?id=3)
 
 
 
