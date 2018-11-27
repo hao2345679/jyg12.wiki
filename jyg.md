@@ -28,13 +28,7 @@
 
 ***
 
-### [聚缘阁高速入口](https://9l70xvrxl8.execute-api.us-west-2.amazonaws.com/2547-p)
 
-### [动态网高速入口](https://2tjcnq82e7.execute-api.ap-northeast-1.amazonaws.com/6588-q)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
-
-### [新唐人高速入口](https://2tjcnq82e7.execute-api.ap-northeast-1.amazonaws.com/6588-q)
-
-### [大纪元高速入口](https://2tjcnq82e7.execute-api.ap-northeast-1.amazonaws.com/6588-q)
 
 
 
