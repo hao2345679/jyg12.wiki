@@ -40,7 +40,7 @@
 
 请逐一点击，你一定会成功翻墙
 
-### **[入口一](https://x.co/2244)** **[入口二]( https://s3.eu-west-2.amazonaws.com/jyg2/jyg.html)**
+### **[入口一](https://x.co/2244)** **[入口二]( https://x.co/jygip)**
 
 
 ### **[入口三](https://s3.eu-central-1.amazonaws.com/jyg3/jyg.html)**  **[入口四](https://s3-ap-southeast-1.amazonaws.com/jyg4/jyg.html)**
