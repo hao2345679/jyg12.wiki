@@ -27,6 +27,17 @@
 ### https://git.io/jygapk
 
 ***
+### [动态网高速入口](https://50omwbctre.execute-api.ca-central-1.amazonaws.com/258-ku9/?id=2)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
+
+### [新唐人高速入口](https://50omwbctre.execute-api.ca-central-1.amazonaws.com/258-ku9/?id=5)
+
+### [大纪元高速入口](https://50omwbctre.execute-api.ca-central-1.amazonaws.com/258-ku9/?id=7)
+
+### [退党网高速入口](https://50omwbctre.execute-api.ca-central-1.amazonaws.com/258-ku9/?id=8)
+
+### [法轮大法网入口](https://50omwbctre.execute-api.ca-central-1.amazonaws.com/258-ku9/?id=15)
+
+### [明慧网高速入口](https://50omwbctre.execute-api.ca-central-1.amazonaws.com/258-ku9/?id=3)
 
 
 
