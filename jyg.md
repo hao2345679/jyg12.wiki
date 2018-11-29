@@ -27,17 +27,6 @@
 ### https://git.io/jygapk
 
 ***
-### [动态网高速入口](https://o1b7yodwi3.execute-api.us-east-2.amazonaws.com/25487798)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
-
-### [新唐人高速入口](https://o1b7yodwi3.execute-api.us-east-2.amazonaws.com/25487798)
-
-### [大纪元高速入口](https://o1b7yodwi3.execute-api.us-east-2.amazonaws.com/25487798)
-
-### [退党网高速入口](https://o1b7yodwi3.execute-api.us-east-2.amazonaws.com/25487798)
-
-### [法轮大法网入口](https://o1b7yodwi3.execute-api.us-east-2.amazonaws.com/25487798)
-
-### [明慧网高速入口](https://o1b7yodwi3.execute-api.us-east-2.amazonaws.com/25487798)
 
 
 
@@ -51,7 +40,7 @@
 
 请逐一点击，你一定会成功翻墙
 
-### **[入口一](https://x.co/2244)** **[入口二]( https://x.co/jygip)**
+### **[入口一](https://x.co/2244)** **[入口二]( http://x.co/3824)**
 
 
 ### **[入口三](https://s3.eu-central-1.amazonaws.com/jyg3/jyg.html)**  **[入口四](https://s3-ap-southeast-1.amazonaws.com/jyg4/jyg.html)**
