@@ -27,22 +27,18 @@
 ### https://git.io/jygapk
 
 ***
-### [新唐人网络直播](https://6dvrncvazf.execute-api.ap-northeast-2.amazonaws.com/266588-09)![](https://raw.githubusercontent.com/hao369/a/master/jygtj.gif)
 
+### [动态网高速入口](https://dgpyfon1a5.execute-api.ap-northeast-2.amazonaws.com/58847-k/?id=2)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
 
-### [动态网高速入口](https://a1iiy3e0cl.execute-api.ap-northeast-2.amazonaws.com/2547-ooi-h/?id=2)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
+### [新唐人高速入口](https://dgpyfon1a5.execute-api.ap-northeast-2.amazonaws.com/58847-k/?id=5)
 
-### [新唐人高速入口](https://a1iiy3e0cl.execute-api.ap-northeast-2.amazonaws.com/2547-ooi-h/?id=5)
+### [大纪元高速入口](https://dgpyfon1a5.execute-api.ap-northeast-2.amazonaws.com/58847-k/?id=7)
 
-### [大纪元高速入口](https://a1iiy3e0cl.execute-api.ap-northeast-2.amazonaws.com/2547-ooi-h/?id=7)
+### [退党网高速入口](https://dgpyfon1a5.execute-api.ap-northeast-2.amazonaws.com/58847-k/?id=8)
 
-### [聚缘阁视频网一](https://ucskd8yppj.execute-api.ap-northeast-2.amazonaws.com/2665888-oo9)
+### [法轮大法网入口](https://dgpyfon1a5.execute-api.ap-northeast-2.amazonaws.com/58847-k/?id=15)
 
-### [退党网高速入口](https://a1iiy3e0cl.execute-api.ap-northeast-2.amazonaws.com/2547-ooi-h/?id=8)
-
-### [法轮大法网入口](https://a1iiy3e0cl.execute-api.ap-northeast-2.amazonaws.com/2547-ooi-h/?id=15)
-
-### [明慧网高速入口](https://a1iiy3e0cl.execute-api.ap-northeast-2.amazonaws.com/2547-ooi-h/?id=3)
+### [明慧网高速入口](https://dgpyfon1a5.execute-api.ap-northeast-2.amazonaws.com/58847-k/?id=3)
 
 
 
