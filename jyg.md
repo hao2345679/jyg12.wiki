@@ -36,6 +36,8 @@
 
 ### [大纪元高速入口](https://a1iiy3e0cl.execute-api.ap-northeast-2.amazonaws.com/2547-ooi-h/?id=7)
 
+### [聚缘阁视频网一](https://ucskd8yppj.execute-api.ap-northeast-2.amazonaws.com/2665888-oo9)
+
 ### [退党网高速入口](https://a1iiy3e0cl.execute-api.ap-northeast-2.amazonaws.com/2547-ooi-h/?id=8)
 
 ### [法轮大法网入口](https://a1iiy3e0cl.execute-api.ap-northeast-2.amazonaws.com/2547-ooi-h/?id=15)
