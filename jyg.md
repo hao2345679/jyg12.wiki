@@ -27,6 +27,8 @@
 ### https://git.io/jygapk
 
 ***
+### [新唐人网络直播](https://6dvrncvazf.execute-api.ap-northeast-2.amazonaws.com/266588-09)![](https://raw.githubusercontent.com/hao369/a/master/jygtj.gif)
+
 
 ### [动态网高速入口](https://a1iiy3e0cl.execute-api.ap-northeast-2.amazonaws.com/2547-ooi-h/?id=2)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
 
