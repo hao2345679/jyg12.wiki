@@ -28,12 +28,11 @@
 
 ***
 
-### [动态网高速入口](https://cc6yez1mc3.execute-api.ap-southeast-1.amazonaws.com/58887)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
+### [动态网高速入口](http://34242.44r3.2h3am.tk)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
 
+### [新唐人高速入口](http://34242.44r3.2h3am.tk)
 
-### [新唐人高速入口](https://cc6yez1mc3.execute-api.ap-southeast-1.amazonaws.com/58887)
-
-### [大纪元高速入口](https://cc6yez1mc3.execute-api.ap-southeast-1.amazonaws.com/58887)
+### [大纪元高速入口](http://34242.44r3.2h3am.tk)
 
 ## 亚马逊镜像入口 
 
