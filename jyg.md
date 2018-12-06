@@ -40,11 +40,7 @@
 
 ### [明慧网高速入口](https://om8q9t2f19.execute-api.us-east-2.amazonaws.com/214587kiu/?id=3)
 
-### [动态网高速入口](http://34242.44r3.2h3am.tk)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
 
-### [新唐人高速入口](http://34242.44r3.2h3am.tk)
-
-### [大纪元高速入口](http://34242.44r3.2h3am.tk)
 
 ## 亚马逊镜像入口 
 
