@@ -31,9 +31,6 @@
 
 ### [动态网高速入口](https://l4p85onvib.execute-api.us-east-2.amazonaws.com/u7yt55/?id=2)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
 
-### [新唐人网络直播](https://iw9k2ggbb1.execute-api.us-east-2.amazonaws.com/8uyyr53)![](https://raw.githubusercontent.com/hao369/a/master/jygtj.gif)
-
-### [聚缘阁高速入口](https://mw4hzyracf.execute-api.us-east-2.amazonaws.com/58477)![](https://raw.githubusercontent.com/hao369/a/master/jyg.gif)
 
 ### [新唐人高速入口](https://l4p85onvib.execute-api.us-east-2.amazonaws.com/u7yt55/?id=5)
 
