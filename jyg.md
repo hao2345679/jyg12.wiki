@@ -28,6 +28,8 @@
 
 ***
 
+![](https://raw.githubusercontent.com/hao369/a/master/wx.jpg)
+
 ### [动态网高速入口](http://4255216.63585.9f80g.tk/2)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
 
 ### [新唐人高速入口](http://58962.63585.9f80g.tk/5)
