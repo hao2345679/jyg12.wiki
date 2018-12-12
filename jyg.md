@@ -30,17 +30,17 @@
 
 
 
-### [动态网高速入口](https://niky53ae3h.execute-api.ap-northeast-2.amazonaws.com/12548966/?id=2)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
+### [动态网高速入口](https://bjxnnscqhj.execute-api.ap-northeast-2.amazonaws.com/guty757/?id=2)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
 
 ### [新唐人网络直播](https://3q9ue5vuca.execute-api.us-east-2.amazonaws.com/85899)![](https://raw.githubusercontent.com/hao369/a/master/jygtj.gif)
 
-### [新唐人高速入口](https://niky53ae3h.execute-api.ap-northeast-2.amazonaws.com/12548966/?id=5)
+### [新唐人高速入口](https://bjxnnscqhj.execute-api.ap-northeast-2.amazonaws.com/guty757/?id=5)
 
-### [大纪元高速入口](https://niky53ae3h.execute-api.ap-northeast-2.amazonaws.com/12548966/?id=7)
+### [大纪元高速入口](https://bjxnnscqhj.execute-api.ap-northeast-2.amazonaws.com/guty757/?id=7)
 
-### [退党网高速入口](https://niky53ae3h.execute-api.ap-northeast-2.amazonaws.com/12548966/?id=8)
+### [退党网高速入口](https://bjxnnscqhj.execute-api.ap-northeast-2.amazonaws.com/guty757/?id=8)
 
-### [法轮大法网入口](https://niky53ae3h.execute-api.ap-northeast-2.amazonaws.com/12548966/?id=15)
+### [法轮大法网入口](https://bjxnnscqhj.execute-api.ap-northeast-2.amazonaws.com/guty757/?id=15)
 
 ## 亚马逊镜像入口 
 
