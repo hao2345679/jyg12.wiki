@@ -30,15 +30,15 @@
 
 ![](https://raw.githubusercontent.com/hao369/a/master/wx2.jpg)
 
-### [动态网高速入口](http://25op.6987.s3r65.tk/2)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
+### [动态网高速入口](http://6346.6987.s3r65.tk/2)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
 
-### [新唐人高速入口](http://52424po.6987.s3r65.tk/5)
+### [新唐人高速入口](http://524ouy.6987.s3r65.tk/5)
 
-### [大纪元高速入口](http://66452o.6987.s3r65.tk/7)
+### [大纪元高速入口](http://6r44.6987.s3r65.tk/7)
 
-### [退党网高速入口](http://9646o.6987.s3r65.tk/8)
+### [退党网高速入口](http://96544.6987.s3r65.tk/8)
 
-### [法轮大法网入口](http://39787i.6987.s3r65.tk/15)
+### [法轮大法网入口](http://3990.6987.s3r65.tk/15)
 
 
 
