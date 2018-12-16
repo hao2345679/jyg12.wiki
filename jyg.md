@@ -30,15 +30,15 @@
 
 ![](https://raw.githubusercontent.com/hao369/a/master/wx2.jpg)
 
-### [动态网高速入口](http://46546.7412w.w4rnf.com/2)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
+### [动态网高速入口](https://123z.mf9o6.ga/2)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
 
-### [新唐人高速入口](http://57556.7412w.w4rnf.com/5)
+### [新唐人高速入口](https://123z.mf9o6.ga/5)
 
-### [大纪元高速入口](http://47h3243.7412w.w4rnf.com/7)
+### [大纪元高速入口](https://123z.mf9o6.ga/7)
 
-### [退党网高速入口](http://te5sde.7412w.w4rnf.com/8)
+### [退党网高速入口](https://123z.mf9o6.ga/8)
 
-### [法轮大法网入口](http://4254.7412w.w4rnf.com/15)
+### [法轮大法网入口](https://123z.mf9o6.ga/15)
 
 ## 亚马逊镜像入口 
 
