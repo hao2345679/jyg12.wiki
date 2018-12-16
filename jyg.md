@@ -30,23 +30,16 @@
 
 ![](https://raw.githubusercontent.com/hao369/a/master/wx2.jpg)
 
-### [动态网高速入口](https://8whyawjo04.execute-api.ap-northeast-1.amazonaws.com/254/?id=2)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
+### [动态网高速入口](http://46546.7412.w4rnf.com/2)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
 
+### [新唐人高速入口](http://57556.7412.w4rnf.com/5)
 
-### [新唐人网络直播](https://b0osscr5dd.execute-api.ap-northeast-2.amazonaws.com/rry)![](https://raw.githubusercontent.com/hao369/a/master/jygtj.gif)
+### [大纪元高速入口](http://47h3243.7412.w4rnf.com/7)
 
-### [聚缘阁视频网一](https://0prkqb7r80.execute-api.ap-northeast-2.amazonaws.com/59898)
+### [退党网高速入口](http://te5sde.7412.w4rnf.com/8)
 
+### [法轮大法网入口](http://4254.7412.w4rnf.com/15)
 
-### [新唐人高速入口](https://8whyawjo04.execute-api.ap-northeast-1.amazonaws.com/254/?id=5)
-
-### [大纪元高速入口](https://8whyawjo04.execute-api.ap-northeast-1.amazonaws.com/254/?id=7)
-
-### [退党网高速入口](https://8whyawjo04.execute-api.ap-northeast-1.amazonaws.com/254/?id=8)
-
-### [法轮大法网入口](https://8whyawjo04.execute-api.ap-northeast-1.amazonaws.com/254/?id=15)
-
-### [明慧网高速入口](https://8whyawjo04.execute-api.ap-northeast-1.amazonaws.com/254/?id=3)
 ## 亚马逊镜像入口 
 
 请逐一点击，你一定会成功翻墙
