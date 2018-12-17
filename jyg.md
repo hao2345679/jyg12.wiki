@@ -30,17 +30,17 @@
 
 ![](https://raw.githubusercontent.com/hao369/a/master/wx2.jpg)
 
-### [动态网高速入口](https://e0bq8mgen7.execute-api.us-east-2.amazonaws.com/65778/?id=2)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
+### [动态网高速入口](https://5fav5d4p4c.execute-api.us-east-2.amazonaws.com/546/?id=2)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
 
-### [新唐人高速入口](https://e0bq8mgen7.execute-api.us-east-2.amazonaws.com/65778/?id=5)
+### [新唐人高速入口](https://5fav5d4p4c.execute-api.us-east-2.amazonaws.com/546/?id=5)
 
-### [大纪元高速入口](https://e0bq8mgen7.execute-api.us-east-2.amazonaws.com/65778/?id=7)
+### [大纪元高速入口](https://5fav5d4p4c.execute-api.us-east-2.amazonaws.com/546/?id=7)
 
-### [退党网高速入口](https://e0bq8mgen7.execute-api.us-east-2.amazonaws.com/65778/?id=8)
+### [退党网高速入口](https://5fav5d4p4c.execute-api.us-east-2.amazonaws.com/546/?id=8)
 
-### [法轮大法网入口](https://e0bq8mgen7.execute-api.us-east-2.amazonaws.com/65778/?id=15)
+### [法轮大法网入口](https://5fav5d4p4c.execute-api.us-east-2.amazonaws.com/546/?id=15)
 
-### [明慧网高速入口](https://e0bq8mgen7.execute-api.us-east-2.amazonaws.com/65778/?id=3)
+### [明慧网高速入口](https://5fav5d4p4c.execute-api.us-east-2.amazonaws.com/546/?id=3)
 
 ## 亚马逊镜像入口 
 
