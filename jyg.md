@@ -34,6 +34,8 @@
 
 ### [聚缘阁高速入口](https://fb3bzg6740.execute-api.ap-northeast-1.amazonaws.com/477)![](https://raw.githubusercontent.com/hao369/a/master/jyg.gif)
 
+### [新唐人网络直播](https://k8fhtvpi49.execute-api.us-east-2.amazonaws.com/258)![](https://raw.githubusercontent.com/hao369/a/master/jygtj.gif)
+
 ### [新唐人高速入口](http://6998.015x1.tk/5)
 
 ### [大纪元高速入口](http://6998.015x1.tk/7)
