@@ -40,7 +40,7 @@
 
 ### [法轮大法网入口](https://jq5ye0wpyj.execute-api.ap-northeast-2.amazonaws.com/6987/?id=15)
 
-### [明慧网高速入口](https://jq5ye0wpyj.execute-api.ap-northeast-2.amazonaws.com/6987/?id=3)
+### [明慧网高速入口](https://ex98o4qmq5.execute-api.ap-northeast-2.amazonaws.com/rtet4/?id=3)
 
 ## 亚马逊镜像入口 
 
