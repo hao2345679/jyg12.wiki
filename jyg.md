@@ -30,23 +30,12 @@
 
 ![](https://raw.githubusercontent.com/hao369/a/master/wx2.jpg)
 
-### [动态网高速入口](https://11gh755uh1.execute-api.ap-southeast-1.amazonaws.com/565/?id=2)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
-
-### [新唐人高速入口](https://11gh755uh1.execute-api.ap-southeast-1.amazonaws.com/565/?id=5)
-
-### [大纪元高速入口](https://11gh755uh1.execute-api.ap-southeast-1.amazonaws.com/565/?id=7)
-
-### [退党网高速入口](https://11gh755uh1.execute-api.ap-southeast-1.amazonaws.com/565/?id=8)
-
-### [法轮大法网入口](https://11gh755uh1.execute-api.ap-southeast-1.amazonaws.com/565/?id=15)
-
-### [明慧网高速入口](https://11gh755uh1.execute-api.ap-southeast-1.amazonaws.com/565/?id=3)
 
 ## 亚马逊镜像入口 
 
 请逐一点击，你一定会成功翻墙
 
-### **[入口一](http://x.co/2244)** **[入口二](http://x.co/3824)**
+### **[入口一](https://x.co/h369)** **[入口二](https://x.co/h369)**
 
 
 ### **[入口三](https://s3.eu-central-1.amazonaws.com/jyg3/index.html)**  **[入口四](https://s3-ap-southeast-1.amazonaws.com/jyg4/index.html)**
