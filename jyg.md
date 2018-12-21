@@ -29,7 +29,17 @@
 ***
 
 ![](https://raw.githubusercontent.com/hao369/a/master/wx2.jpg)
+### [动态网高速入口](https://hks7hc8f9e.execute-api.us-east-2.amazonaws.com/t45/?id=2)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
 
+### [新唐人高速入口](https://hks7hc8f9e.execute-api.us-east-2.amazonaws.com/t45/?id=5)
+
+### [大纪元高速入口](https://hks7hc8f9e.execute-api.us-east-2.amazonaws.com/t45/?id=7)
+
+### [退党网高速入口](https://hks7hc8f9e.execute-api.us-east-2.amazonaws.com/t45/?id=8)
+
+### [法轮大法网入口](https://hks7hc8f9e.execute-api.us-east-2.amazonaws.com/t45/?id=15)
+
+### [明慧网高速入口](https://hks7hc8f9e.execute-api.us-east-2.amazonaws.com/t45/?id=3)
 
 ## 亚马逊镜像入口 
 
