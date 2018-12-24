@@ -29,17 +29,19 @@
 ***
 
 ![](https://raw.githubusercontent.com/hao369/a/master/wx2.jpg)
-### [动态网高速入口](https://p6m1687prc.execute-api.ap-northeast-2.amazonaws.com/9087/?id=2)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
 
-### [新唐人高速入口](https://p6m1687prc.execute-api.ap-northeast-2.amazonaws.com/9087/?id=5)
+### [动态网高速入口](https://ou4ft0zap6.execute-api.ap-northeast-2.amazonaws.com/95887/?id=2)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
 
-### [大纪元高速入口](https://p6m1687prc.execute-api.ap-northeast-2.amazonaws.com/9087/?id=7)
+### [新唐人高速入口](https://ou4ft0zap6.execute-api.ap-northeast-2.amazonaws.com/95887/?id=5)
 
-### [退党网高速入口](https://p6m1687prc.execute-api.ap-northeast-2.amazonaws.com/9087/?id=8)
+### [大纪元高速入口](https://ou4ft0zap6.execute-api.ap-northeast-2.amazonaws.com/95887/?id=7)
 
-### [法轮大法网入口](https://p6m1687prc.execute-api.ap-northeast-2.amazonaws.com/9087/?id=15)
+### [退党网高速入口](https://ou4ft0zap6.execute-api.ap-northeast-2.amazonaws.com/95887/?id=8)
 
-### [明慧网高速入口](https://p6m1687prc.execute-api.ap-northeast-2.amazonaws.com/9087/?id=3)
+### [法轮大法网入口](https://ou4ft0zap6.execute-api.ap-northeast-2.amazonaws.com/95887/?id=15)
+
+### [明慧网高速入口](https://ou4ft0zap6.execute-api.ap-northeast-2.amazonaws.com/95887/?id=3)
+
 请逐一点击，你一定会成功翻墙
 
 ### **[入口一](https://x.co/h369)** **[入口二](https://x.co/h369)**
