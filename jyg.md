@@ -7,17 +7,11 @@
 
 **本站固定域名https://git.io/juyuange**
 
-### 聚缘阁致封网人员
 
-**三尺头上有神灵，不畏人知畏己知。**
+### 一键点击 轻松翻墙
 
-**网络封锁罪滔天，助纣为虐悔终身。**
+### 加密传输 安全浏览
 
-**善恶到头终有报，只争来早与来迟。**
-
-**迷途往返终未迟，悬崖勒马结善缘。**
-
-***
 
 
 ##  聚缘阁代理手机安卓版
@@ -30,7 +24,6 @@
 
 ![](https://raw.githubusercontent.com/hao369/a/master/wx2.jpg)
 
-**全程SSL加密传送。。。**
 
 ### [动态网高速入口](https://6rpm2ar5ad.execute-api.us-east-1.amazonaws.com/ytu6/?id=2)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
 
