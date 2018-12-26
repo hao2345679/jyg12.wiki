@@ -32,6 +32,8 @@
 
 ### [动态网高速入口](https://6rpm2ar5ad.execute-api.us-east-1.amazonaws.com/ytu6/?id=2)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
 
+### [聚缘阁高速入口](https://17tw2xat7d.execute-api.ap-northeast-2.amazonaws.com/9669)![](https://raw.githubusercontent.com/hao369/a/master/jyg.gif)
+
 ### [新唐人高速入口](https://6rpm2ar5ad.execute-api.us-east-1.amazonaws.com/ytu6/?id=5)
 
 ### [大纪元高速入口](https://6rpm2ar5ad.execute-api.us-east-1.amazonaws.com/ytu6/?id=7)
