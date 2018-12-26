@@ -8,9 +8,9 @@
 **本站固定域名https://git.io/juyuange**
 
 
-### 一键点击 轻松翻墙
 
-### 加密传输 安全浏览
+***
+
 
 
 
@@ -22,7 +22,11 @@
 
 ***
 
-![](https://raw.githubusercontent.com/hao369/a/master/wx2.jpg)
+
+**一键点击 轻松翻墙**
+
+**加密传输 安全浏览**
+
 
 
 ### [动态网高速入口](https://6rpm2ar5ad.execute-api.us-east-1.amazonaws.com/ytu6/?id=2)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
@@ -64,8 +68,6 @@
 
 
 ***
-
-
 
 
 
