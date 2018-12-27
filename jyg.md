@@ -36,15 +36,18 @@
 
 
 
-### [动态网高速入口](https://j7gixq7s97.execute-api.ap-southeast-1.amazonaws.com/ewrwrt/?id=2)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
+### [动态网高速入口](https://gkcanusvhh.execute-api.us-east-1.amazonaws.com/re43/?id=2)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
 
-### [新唐人高速入口](https://j7gixq7s97.execute-api.ap-southeast-1.amazonaws.com/ewrwrt/?id=5)
+### [新唐人高速入口](https://gkcanusvhh.execute-api.us-east-1.amazonaws.com/re43/?id=5)
 
-### [大纪元高速入口](https://j7gixq7s97.execute-api.ap-southeast-1.amazonaws.com/ewrwrt/?id=7)
+### [大纪元高速入口](https://gkcanusvhh.execute-api.us-east-1.amazonaws.com/re43/?id=7)
 
-### [退党网高速入口](https://j7gixq7s97.execute-api.ap-southeast-1.amazonaws.com/ewrwrt/?id=8)
+### [退党网高速入口](https://gkcanusvhh.execute-api.us-east-1.amazonaws.com/re43/?id=8)
 
-### [法轮大法网入口](https://pnlopzk4ag.execute-api.eu-west-2.amazonaws.com/5847or/?id=15)
+### [法轮大法网入口](https://gkcanusvhh.execute-api.us-east-1.amazonaws.com/re43/?id=15)
+
+### [明慧网高速入口](https://gkcanusvhh.execute-api.us-east-1.amazonaws.com/re43/?id=3)
+
 
 
 请逐一点击，你一定会成功翻墙
