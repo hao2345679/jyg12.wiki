@@ -35,17 +35,18 @@
 **迷途往返终未迟，悬崖勒马结善缘。**
 
 
-### [动态网高速入口](https://dfmxu5d2o4.execute-api.us-east-1.amazonaws.com/98711/?id=2)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
+### [动态网高速入口](https://996v69uz4j.execute-api.ca-central-1.amazonaws.com/598769/?id=2)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
 
-### [新唐人高速入口](https://dfmxu5d2o4.execute-api.us-east-1.amazonaws.com/98711/?id=5)
+### [新唐人高速入口](https://996v69uz4j.execute-api.ca-central-1.amazonaws.com/598769/?id=5)
 
-### [大纪元高速入口](https://dfmxu5d2o4.execute-api.us-east-1.amazonaws.com/98711/?id=7)
+### [大纪元高速入口](https://996v69uz4j.execute-api.ca-central-1.amazonaws.com/598769/?id=7)
 
-### [退党网高速入口](https://dfmxu5d2o4.execute-api.us-east-1.amazonaws.com/98711/?id=8)
+### [退党网高速入口](https://996v69uz4j.execute-api.ca-central-1.amazonaws.com/598769/?id=8)
 
-### [法轮大法网入口](https://dfmxu5d2o4.execute-api.us-east-1.amazonaws.com/98711/?id=15)
+### [法轮大法网入口](https://996v69uz4j.execute-api.ca-central-1.amazonaws.com/598769/?id=15)
 
-### [明慧网高速入口](https://dfmxu5d2o4.execute-api.us-east-1.amazonaws.com/98711/?id=3)
+### [明慧网高速入口](https://996v69uz4j.execute-api.ca-central-1.amazonaws.com/598769/?id=3)
+
 请逐一点击，你一定会成功翻墙
 
 ### **[入口一](https://x.co/h369)** **[入口二](https://x.co/h369)**
