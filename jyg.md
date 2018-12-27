@@ -23,25 +23,29 @@
 ***
 
 
-**一键点击 轻松翻墙**
 
-**加密传输 安全浏览**
+### 聚缘阁致封网人员
+
+**三尺头上有神灵，不畏人知畏己知。**
+
+**网络封锁罪滔天，助纣为虐悔终身。**
+
+**善恶到头终有报，只争来早与来迟。**
+
+**迷途往返终未迟，悬崖勒马结善缘。**
 
 
+### [动态网高速入口](https://u50zs68rn3.execute-api.us-east-1.amazonaws.com/5989/?id=2)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
 
-### [动态网高速入口](https://6rpm2ar5ad.execute-api.us-east-1.amazonaws.com/ytu6/?id=2)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
+### [新唐人高速入口](https://u50zs68rn3.execute-api.us-east-1.amazonaws.com/5989/?id=5)
 
-### [聚缘阁高速入口](https://17tw2xat7d.execute-api.ap-northeast-2.amazonaws.com/9669)![](https://raw.githubusercontent.com/hao369/a/master/jyg.gif)
+### [大纪元高速入口](https://u50zs68rn3.execute-api.us-east-1.amazonaws.com/5989/?id=7)
 
-### [新唐人高速入口](https://6rpm2ar5ad.execute-api.us-east-1.amazonaws.com/ytu6/?id=5)
+### [退党网高速入口](https://u50zs68rn3.execute-api.us-east-1.amazonaws.com/5989/?id=8)
 
-### [大纪元高速入口](https://6rpm2ar5ad.execute-api.us-east-1.amazonaws.com/ytu6/?id=7)
+### [法轮大法网入口](https://u50zs68rn3.execute-api.us-east-1.amazonaws.com/5989/?id=15)
 
-### [退党网高速入口](https://6rpm2ar5ad.execute-api.us-east-1.amazonaws.com/ytu6/?id=8)
-
-### [法轮大法网入口](https://6rpm2ar5ad.execute-api.us-east-1.amazonaws.com/ytu6/?id=15)
-
-### [明慧网高速入口](https://6rpm2ar5ad.execute-api.us-east-1.amazonaws.com/ytu6/?id=3)
+### [明慧网高速入口](https://u50zs68rn3.execute-api.us-east-1.amazonaws.com/5989/?id=3)
 
 请逐一点击，你一定会成功翻墙
 
