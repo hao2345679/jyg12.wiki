@@ -35,17 +35,17 @@
 **迷途往返终未迟，悬崖勒马结善缘。**
 
 
-### [动态网高速入口](https://py1tkbl9oc.execute-api.eu-west-2.amazonaws.com/h64774/?id=2)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
+### [动态网高速入口](https://r0pq8517yj.execute-api.eu-west-2.amazonaws.com/zaiae/?id=2)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
 
-### [新唐人高速入口](https://py1tkbl9oc.execute-api.eu-west-2.amazonaws.com/h64774/?id=5)
+### [新唐人高速入口](https://r0pq8517yj.execute-api.eu-west-2.amazonaws.com/zaiae/?id=5)
 
-### [大纪元高速入口](https://py1tkbl9oc.execute-api.eu-west-2.amazonaws.com/h64774/?id=7)
+### [大纪元高速入口](https://r0pq8517yj.execute-api.eu-west-2.amazonaws.com/zaiae/?id=7)
 
-### [退党网高速入口](https://py1tkbl9oc.execute-api.eu-west-2.amazonaws.com/h64774/?id=8)
+### [退党网高速入口](https://r0pq8517yj.execute-api.eu-west-2.amazonaws.com/zaiae/?id=8)
 
-### [法轮大法网入口](https://py1tkbl9oc.execute-api.eu-west-2.amazonaws.com/h64774/?id=15)
+### [法轮大法网入口](https://r0pq8517yj.execute-api.eu-west-2.amazonaws.com/zaiae/?id=15)
 
-### [明慧网高速入口](https://py1tkbl9oc.execute-api.eu-west-2.amazonaws.com/h64774/?id=3)
+### [明慧网高速入口](https://r0pq8517yj.execute-api.eu-west-2.amazonaws.com/zaiae/?id=3)
 
 
 请逐一点击，你一定会成功翻墙
