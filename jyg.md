@@ -38,6 +38,8 @@
 
 ### [动态网高速入口](https://ejecdnlu83.execute-api.us-east-1.amazonaws.com/59887/?id=2)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
 
+### [聚缘阁高速入口](https://o4wf25abd3.execute-api.ap-northeast-1.amazonaws.com/47)![](https://raw.githubusercontent.com/hao369/a/master/jyg.gif)
+
 ### [新唐人高速入口](https://ejecdnlu83.execute-api.us-east-1.amazonaws.com/59887/?id=5)
 
 ### [大纪元高速入口](https://ejecdnlu83.execute-api.us-east-1.amazonaws.com/59887/?id=7)
