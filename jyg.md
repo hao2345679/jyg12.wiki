@@ -36,20 +36,17 @@
 
 
 
-### [动态网高速入口](https://qnxzcnu4lg.execute-api.eu-west-2.amazonaws.com/789/?id=2)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
+### [动态网高速入口](https://0ol0puf365.execute-api.ap-northeast-1.amazonaws.com/tru47u/?id=2)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
 
-### [聚缘阁高速入口](https://wnqmreo3k3.execute-api.ap-northeast-1.amazonaws.com/5487)![](https://raw.githubusercontent.com/hao369/a/master/jyg.gif)
+### [新唐人高速入口](https://0ol0puf365.execute-api.ap-northeast-1.amazonaws.com/tru47u/?id=5)
 
+### [大纪元高速入口](https://0ol0puf365.execute-api.ap-northeast-1.amazonaws.com/tru47u/?id=7)
 
-### [新唐人高速入口](https://qnxzcnu4lg.execute-api.eu-west-2.amazonaws.com/789/?id=5)
+### [退党网高速入口](https://0ol0puf365.execute-api.ap-northeast-1.amazonaws.com/tru47u/?id=8)
 
-### [大纪元高速入口](https://qnxzcnu4lg.execute-api.eu-west-2.amazonaws.com/789/?id=7)
+### [法轮大法网入口](https://0ol0puf365.execute-api.ap-northeast-1.amazonaws.com/tru47u/?id=15)
 
-### [退党网高速入口](https://qnxzcnu4lg.execute-api.eu-west-2.amazonaws.com/789/?id=8)
-
-### [法轮大法网入口](https://qnxzcnu4lg.execute-api.eu-west-2.amazonaws.com/789/?id=15)
-
-### [明慧网高速入口](https://qnxzcnu4lg.execute-api.eu-west-2.amazonaws.com/789/?id=3)
+### [明慧网高速入口](https://0ol0puf365.execute-api.ap-northeast-1.amazonaws.com/tru47u/?id=3)
 
 
 
