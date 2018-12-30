@@ -38,6 +38,9 @@
 
 ### [动态网高速入口](https://55n1crucse.execute-api.us-east-1.amazonaws.com/369k/?id=2)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
 
+### [聚缘阁高速入口](https://lreqnycn56.execute-api.ap-northeast-1.amazonaws.com/5478)![](https://raw.githubusercontent.com/hao369/a/master/jyg.gif)
+
+
 ### [新唐人高速入口](https://55n1crucse.execute-api.us-east-1.amazonaws.com/369k/?id=5)
 
 ### [大纪元高速入口](https://55n1crucse.execute-api.us-east-1.amazonaws.com/369k/?id=7)
