@@ -36,7 +36,7 @@
 
 
 
-### [动态网高速入口](https://52q2v9vmw7.execute-api.us-east-2.amazonaws.com/0998/?id=2)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
+### [动态网高速入口](https://9625.awam.gq/2)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
 
 ### [新唐人高速入口](https://52q2v9vmw7.execute-api.us-east-2.amazonaws.com/0998/?id=5)
 
