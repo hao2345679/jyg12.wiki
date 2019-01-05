@@ -38,9 +38,9 @@
 
 ### [动态网高速入口](https://0qvgrl6nc4.execute-api.us-east-1.amazonaws.com/g/?id=2)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
 
-### [新唐人高速入口](https://0qvgrl6nc4.execute-api.us-east-1.amazonaws.com/g/?id=5)
+### [新唐人高速入口](https://agy8jt5czh.execute-api.us-east-1.amazonaws.com/88)
 
-### [大纪元高速入口](https://0qvgrl6nc4.execute-api.us-east-1.amazonaws.com/g/?id=7)
+### [大纪元高速入口](https://agy8jt5czh.execute-api.us-east-1.amazonaws.com/88)
 
 ### [退党网高速入口](https://0qvgrl6nc4.execute-api.us-east-1.amazonaws.com/g/?id=8)
 
