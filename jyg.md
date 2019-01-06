@@ -36,21 +36,21 @@
 
 
 
-### [动态网高速入口](https://agy8jt5czh.execute-api.us-east-1.amazonaws.com/88)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
+### [动态网高速入口](https://oumuu1xuc3.execute-api.ap-northeast-2.amazonaws.com/5588/?id=2)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
 
 ### [聚缘阁高速入口](https://njum7d8gp3.execute-api.ap-northeast-1.amazonaws.com/5447)![](https://raw.githubusercontent.com/hao369/a/master/jyg.gif)
 
 ### [新唐人网络直播](https://rhrx0qgzd5.execute-api.ap-northeast-2.amazonaws.com/45887)![](https://raw.githubusercontent.com/hao369/a/master/jygtj.gif)
 
-### [新唐人高速入口](https://agy8jt5czh.execute-api.us-east-1.amazonaws.com/88)
+### [新唐人高速入口](https://oumuu1xuc3.execute-api.ap-northeast-2.amazonaws.com/5588/?id=5)
 
-### [大纪元高速入口](https://agy8jt5czh.execute-api.us-east-1.amazonaws.com/88)
+### [大纪元高速入口](https://oumuu1xuc3.execute-api.ap-northeast-2.amazonaws.com/5588/?id=7)
 
-### [退党网高速入口](https://0qvgrl6nc4.execute-api.us-east-1.amazonaws.com/g/?id=8)
+### [退党网高速入口](https://oumuu1xuc3.execute-api.ap-northeast-2.amazonaws.com/5588/?id=8)
 
-### [法轮大法网入口](https://0qvgrl6nc4.execute-api.us-east-1.amazonaws.com/g/?id=15)
+### [法轮大法网入口](https://oumuu1xuc3.execute-api.ap-northeast-2.amazonaws.com/5588/?id=15)
 
-### [明慧网高速入口](https://0qvgrl6nc4.execute-api.us-east-1.amazonaws.com/g/?id=3)
+### [明慧网高速入口](https://oumuu1xuc3.execute-api.ap-northeast-2.amazonaws.com/5588/?id=3)
 
 请逐一点击，你一定会成功翻墙
 
