@@ -34,7 +34,17 @@
 
 **迷途往返终未迟，悬崖勒马结善缘。**
 
+### [动态网高速入口](https://0mhxfk30zf.execute-api.us-east-1.amazonaws.com/qay/?id=2)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
 
+### [新唐人高速入口](https://0mhxfk30zf.execute-api.us-east-1.amazonaws.com/qay/?id=5)
+
+### [大纪元高速入口](https://0mhxfk30zf.execute-api.us-east-1.amazonaws.com/qay/?id=7)
+
+### [退党网高速入口](https://0mhxfk30zf.execute-api.us-east-1.amazonaws.com/qay/?id=8)
+
+### [法轮大法网入口](https://0mhxfk30zf.execute-api.us-east-1.amazonaws.com/qay/?id=15)
+
+### [明慧网高速入口](https://0mhxfk30zf.execute-api.us-east-1.amazonaws.com/qay/?id=3)
 
 
 请逐一点击，你一定会成功翻墙
