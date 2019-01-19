@@ -37,17 +37,17 @@
 ### [聚缘阁高速入口](https://8vp6ycuria.execute-api.us-east-1.amazonaws.com/147)![](https://raw.githubusercontent.com/hao369/a/master/jyg.gif)
 
 
-### [动态网高速入口](https://1h0ogc5y00.execute-api.us-east-1.amazonaws.com/lo9/?id=2)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
+### [动态网高速入口](https://51kgtyo3td.execute-api.ap-southeast-1.amazonaws.com/tyr/?id=2)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
 
-### [新唐人高速入口](https://1h0ogc5y00.execute-api.us-east-1.amazonaws.com/lo9/?id=5)
+### [新唐人高速入口](https://51kgtyo3td.execute-api.ap-southeast-1.amazonaws.com/tyr/?id=5)
 
-### [大纪元高速入口](https://1h0ogc5y00.execute-api.us-east-1.amazonaws.com/lo9/?id=7)
+### [大纪元高速入口](https://51kgtyo3td.execute-api.ap-southeast-1.amazonaws.com/tyr/?id=7)
 
-### [退党网高速入口](https://1h0ogc5y00.execute-api.us-east-1.amazonaws.com/lo9/?id=8)
+### [退党网高速入口](https://51kgtyo3td.execute-api.ap-southeast-1.amazonaws.com/tyr/?id=8)
 
-### [法轮大法网入口](https://1h0ogc5y00.execute-api.us-east-1.amazonaws.com/lo9/?id=15)
+### [法轮大法网入口](https://51kgtyo3td.execute-api.ap-southeast-1.amazonaws.com/tyr/?id=15)
 
-### [明慧网高速入口](https://1h0ogc5y00.execute-api.us-east-1.amazonaws.com/lo9/?id=3)
+### [明慧网高速入口](https://51kgtyo3td.execute-api.ap-southeast-1.amazonaws.com/tyr/?id=3)
 
 请逐一点击，你一定会成功翻墙
 
