@@ -34,7 +34,7 @@
 
 **迷途往返终未迟，悬崖勒马结善缘。**
 
-### [聚缘阁高速入口](https://gp8er4ojyi.execute-api.ap-northeast-2.amazonaws.com/214)![](https://raw.githubusercontent.com/hao369/a/master/jyg.gif)
+### [聚缘阁高速入口](https://160sqnkewa.execute-api.us-east-1.amazonaws.com/214)![](https://raw.githubusercontent.com/hao369/a/master/jyg.gif)
 
 ### [动态网高速入口]( http://3699v.ghelguyt.gq/?id=2)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
 
