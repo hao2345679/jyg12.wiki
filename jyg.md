@@ -19,7 +19,7 @@
 
 ### [动态网高速入口](https://haha1.cloudflont.net/2)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
 
-### [新唐人高速入口](https://abcd3.cloudflont.net/5)
+### [新唐人高速入口](https://zz556.cloudflont.net/5)
 
 
 ### [明慧网高速入口](https://jzvagsk4rl.execute-api.ap-northeast-2.amazonaws.com/dtt)
