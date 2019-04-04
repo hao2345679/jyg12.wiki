@@ -26,7 +26,7 @@
 
 ### [聚缘阁高速入口](https://160sqnkewa.execute-api.us-east-1.amazonaws.com/214)![](https://raw.githubusercontent.com/hao369/a/master/jyg.gif)
 
-### [聚缘阁高速入口](https://36bomj7w19.execute-api.ap-northeast-2.amazonaws.com/2541)
+### [自媒体视频](https://buudtuvzhl.execute-api.ap-northeast-1.amazonaws.com/bcx)
 
 ### [聚缘阁高速入口](https://4mixjyclr7.execute-api.ap-northeast-2.amazonaws.com/j)
 
