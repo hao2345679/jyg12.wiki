@@ -23,6 +23,8 @@
 
 ### [大纪元实事新闻](https://git.io/fjmgE)
 
+### [24小时实事禁闻](https://github.com/szzd1/djy/blob/master/gb/n24hr.md?dfh#1)
+
 ### [禁书在线阅读](https://github.com/szzd1/g/blob/master/README.md?dfh#1)
 
 
@@ -33,6 +35,7 @@
 ### [自媒体视频](https://buudtuvzhl.execute-api.ap-northeast-1.amazonaws.com/bcx)
 
 ### [聚缘阁高速入口](https://4mixjyclr7.execute-api.ap-northeast-2.amazonaws.com/j)
+
 
 
 
