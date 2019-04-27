@@ -17,7 +17,7 @@
 
 ***
 
-### [动态网高速入口](https://5bwd9aufag.execute-api.ap-northeast-2.amazonaws.com/126)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
+### [动态网高速入口](https://mmtrb.ghsda.space/2)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
 
 ### [动态网高速入口](https://2y0i5dnxl2.execute-api.us-east-1.amazonaws.com/d3)
 
