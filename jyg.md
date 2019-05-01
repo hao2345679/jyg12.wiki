@@ -17,6 +17,8 @@
 
 ***
 
+**网址正常，欢迎访问及推荐给需要的朋友使用**
+
 ### [聚缘阁高速入口](https://8foztkyrw7.execute-api.ap-northeast-2.amazonaws.com/j)![](https://raw.githubusercontent.com/hao369/a/master/jyg.gif)
 
 
