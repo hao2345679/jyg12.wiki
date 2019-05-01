@@ -17,7 +17,7 @@
 
 ***
 
-### [动态网高速入口](https://gaw.fa99.eu.org/2)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
+### [动态网高速入口](https://zx45.erw3.ooo/2)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
 
 
 ### [动态网高速入口](https://2y0i5dnxl2.execute-api.us-east-1.amazonaws.com/d3)
