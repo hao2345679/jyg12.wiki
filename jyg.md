@@ -19,15 +19,15 @@
 
 **网址正常，欢迎访问及推荐给需要的朋友使用**
 
-### [聚缘阁高速入口](https://fcxwq637uk.execute-api.ap-northeast-2.amazonaws.com/51/?id=73254777)![](https://raw.githubusercontent.com/hao369/a/master/jyg.gif)
+### [聚缘阁高速入口](https://u9yrj0ynzf.execute-api.ap-southeast-1.amazonaws.com/55/?hao=747)![](https://raw.githubusercontent.com/hao369/a/master/jyg.gif)
 
 
-### [动态网高速入口](https://a4qduicoha.execute-api.ap-northeast-2.amazonaws.com/215/?id=2)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
+### [动态网高速入口](https://u9yrj0ynzf.execute-api.ap-southeast-1.amazonaws.com/55/?jyg=2019)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
 
 
-### [新唐人高速入口](https://fcxwq637uk.execute-api.ap-northeast-2.amazonaws.com/51/?id=5)
+### [新唐人高速入口](https://u9yrj0ynzf.execute-api.ap-southeast-1.amazonaws.com/55/?jyg=5)
 
-### [大纪元高速入口](https://fcxwq637uk.execute-api.ap-northeast-2.amazonaws.com/51/?id=7)
+### [大纪元高速入口](https://u9yrj0ynzf.execute-api.ap-southeast-1.amazonaws.com/55/?go=754)
 
 ### [自媒体视频](https://buudtuvzhl.execute-api.ap-northeast-1.amazonaws.com/bcx)
 
