@@ -19,10 +19,10 @@
 
 **网址正常，欢迎访问及推荐给需要的朋友使用**
 
-### [聚缘阁高速入口](https://u9yrj0ynzf.execute-api.ap-southeast-1.amazonaws.com/55/)![](https://raw.githubusercontent.com/hao369/a/master/jyg.gif)
+### [聚缘阁高速入口](https://ee32.6z1jh.xyz/)![](https://raw.githubusercontent.com/hao369/a/master/jyg.gif)
 
 
-### [动态网高速入口](https://u9yrj0ynzf.execute-api.ap-southeast-1.amazonaws.com/55/)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
+### [动态网高速入口](https://ee31.6z1jh.xyz/)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
 
 
 ### [新唐人高速入口](https://u9yrj0ynzf.execute-api.ap-southeast-1.amazonaws.com/55)
