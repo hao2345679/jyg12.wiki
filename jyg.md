@@ -26,7 +26,7 @@
 
 ### [新唐人高速入口](https://r9bmhs417c.execute-api.us-east-1.amazonaws.com/5)
 
-### [大纪元高速入口](https://u9yrj0ynzf.execute-api.ap-southeast-1.amazonaws.com/55/?id=7)
+### [大纪元高速入口](https://r9bmhs417c.execute-api.us-east-1.amazonaws.com/5)
 
 ### [自媒体视频](https://buudtuvzhl.execute-api.ap-northeast-1.amazonaws.com/bcx)
 
