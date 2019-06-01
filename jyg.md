@@ -19,14 +19,15 @@
 
 **网址正常，欢迎访问及推荐给需要的朋友使用**
 
-### [聚缘阁高速入口](https://p4t4lqu0t2.execute-api.us-east-1.amazonaws.com/r)![](https://raw.githubusercontent.com/hao369/a/master/jyg.gif)
+### [聚缘阁高速入口](https://iqojt09547.execute-api.us-east-1.amazonaws.com/87)![](https://raw.githubusercontent.com/hao369/a/master/jyg.gif)
 
-### [动态网高速入口](https://p4t4lqu0t2.execute-api.us-east-1.amazonaws.com/r)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
+### [动态网高速入口](https://iqojt09547.execute-api.us-east-1.amazonaws.com/87)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
 
 
-### [新唐人高速入口](https://p4t4lqu0t2.execute-api.us-east-1.amazonaws.com/r)
+### [新唐人高速入口](https://iqojt09547.execute-api.us-east-1.amazonaws.com/87)
 
-### [大纪元高速入口](https://p4t4lqu0t2.execute-api.us-east-1.amazonaws.com/r)
+### [大纪元高速入口](https://iqojt09547.execute-api.us-east-1.amazonaws.com/87)
+
 
 ### [自媒体视频](https://buudtuvzhl.execute-api.ap-northeast-1.amazonaws.com/bcx)
 
