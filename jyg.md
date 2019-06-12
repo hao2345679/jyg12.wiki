@@ -19,14 +19,16 @@
 
 **网址正常，欢迎访问及推荐给需要的朋友使用**
 
-### [聚缘阁高速入口](https://149v.59uap.club/tz)![](https://raw.githubusercontent.com/hao369/a/master/jyg.gif)
+### [聚缘阁高速入口](https://149v.59uap.club/jyg/644744)![](https://raw.githubusercontent.com/hao369/a/master/jyg.gif)
 
-### [动态网高速入口](https://149v.59uap.club/tz)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
+### [动态网高速入口](https://149v.59uap.club/tz/254634)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
 
 
-### [新唐人高速入口](https://149v.59uap.club/jyg)
+### [新唐人高速入口](https://149v.59uap.club/tz/6965258)
 
-### [大纪元高速入口](https://iqojt09547.execute-api.us-east-1.amazonaws.com/87)
+### [大纪元高速入口](https://149v.59uap.club/tz/653248)
+
+
 
 
 ### [自媒体视频](https://buudtuvzhl.execute-api.ap-northeast-1.amazonaws.com/bcx)
