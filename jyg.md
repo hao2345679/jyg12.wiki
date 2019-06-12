@@ -19,14 +19,14 @@
 
 **网址正常，欢迎访问及推荐给需要的朋友使用**
 
-### [聚缘阁高速入口](http://369a.wyjp.ga/jyg/?644744)![](https://raw.githubusercontent.com/hao369/a/master/jyg.gif)
+### [聚缘阁高速入口](https://b7jvjg652d.execute-api.us-east-1.amazonaws.com/p)![](https://raw.githubusercontent.com/hao369/a/master/jyg.gif)
 
-### [动态网高速入口](http://369a.wyjp.ga/tz/?254634)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
+### [动态网高速入口](https://b7jvjg652d.execute-api.us-east-1.amazonaws.com/p)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
 
 
-### [新唐人高速入口](http://369a.wyjp.ga/tz/?6965258)
+### [新唐人高速入口](https://b7jvjg652d.execute-api.us-east-1.amazonaws.com/p)
 
-### [大纪元高速入口](http://369a.wyjp.ga/tz/?653248)
+### [大纪元高速入口](https://b7jvjg652d.execute-api.us-east-1.amazonaws.com/p)
 
 
 
