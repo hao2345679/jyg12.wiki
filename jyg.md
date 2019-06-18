@@ -29,7 +29,7 @@
 ### [大纪元高速入口](https://b7jvjg652d.execute-api.us-east-1.amazonaws.com/p/?id=7)
 
 
-### [明慧高速入口](https://b7jvjg652d.execute-api.us-east-1.amazonaws.com/p/?id=3)
+### [明慧网高速入口](https://b7jvjg652d.execute-api.us-east-1.amazonaws.com/p/?id=3)
 
 ### [退党网高速入口](https://b7jvjg652d.execute-api.us-east-1.amazonaws.com/p/?id=8)
 
