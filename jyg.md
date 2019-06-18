@@ -21,10 +21,10 @@
 
 ### [聚缘阁高速入口](https://g7gfzxuspg.execute-api.ap-northeast-2.amazonaws.com/j)![](https://raw.githubusercontent.com/hao369/a/master/jyg.gif)
 
-### [动态网高速入口](https://b7jvjg652d.execute-api.us-east-1.amazonaws.com/p)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
+### [动态网高速入口](https://b7jvjg652d.execute-api.us-east-1.amazonaws.com/p/?id=2)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
 
 
-### [新唐人高速入口](https://b7jvjg652d.execute-api.us-east-1.amazonaws.com/p)
+### [新唐人高速入口](https://b7jvjg652d.execute-api.us-east-1.amazonaws.com/p/?id=5)
 
 ### [大纪元高速入口](https://b7jvjg652d.execute-api.us-east-1.amazonaws.com/p)
 
