@@ -21,17 +21,17 @@
 
 ### [聚缘阁高速入口](https://g7gfzxuspg.execute-api.ap-northeast-2.amazonaws.com/j)![](https://raw.githubusercontent.com/hao369/a/master/jyg.gif)
 
-### [动态网高速入口](https://b7jvjg652d.execute-api.us-east-1.amazonaws.com/p/?id=2)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
+### [动态网高速入口](https://82igdxgah1.execute-api.us-east-1.amazonaws.com/t/?id=2)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
 
 
-### [新唐人高速入口](https://b7jvjg652d.execute-api.us-east-1.amazonaws.com/p/?id=5)
+### [新唐人高速入口](https://82igdxgah1.execute-api.us-east-1.amazonaws.com/t/?id=5)
 
-### [大纪元高速入口](https://b7jvjg652d.execute-api.us-east-1.amazonaws.com/p/?id=7)
+### [大纪元高速入口](https://82igdxgah1.execute-api.us-east-1.amazonaws.com/t/?id=7)
 
 
-### [明慧网高速入口](https://b7jvjg652d.execute-api.us-east-1.amazonaws.com/p/?id=3)
+### [明慧网高速入口](https://82igdxgah1.execute-api.us-east-1.amazonaws.com/t/?id=3)
 
-### [退党网高速入口](https://b7jvjg652d.execute-api.us-east-1.amazonaws.com/p/?id=8)
+### [退党网高速入口](https://82igdxgah1.execute-api.us-east-1.amazonaws.com/t/?id=8)
 
 
 
