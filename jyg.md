@@ -19,7 +19,7 @@
 
 **网址正常，欢迎访问及推荐给需要的朋友使用**
 
-### [聚缘阁高速入口](https://g7gfzxuspg.execute-api.ap-northeast-2.amazonaws.com/j)![](https://raw.githubusercontent.com/hao369/a/master/jyg.gif)
+### [聚缘阁高速入口](https://kdkn7geodg.execute-api.us-east-1.amazonaws.com/ge)![](https://raw.githubusercontent.com/hao369/a/master/jyg.gif)
 
 ### [动态网高速入口](https://82igdxgah1.execute-api.us-east-1.amazonaws.com/t/?id=2)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
 
