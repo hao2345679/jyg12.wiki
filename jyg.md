@@ -19,7 +19,7 @@
 
 **网址正常，欢迎访问及推荐给需要的朋友使用**
 
-### [聚缘阁高速入口](http://6ur.5a.thepcharbor.com)![](https://raw.githubusercontent.com/hao369/a/master/jyg.gif)
+### [聚缘阁高速入口](http://6u88r.5a.thepcharbor.com)![](https://raw.githubusercontent.com/hao369/a/master/jyg.gif)
 
 ### [动态网高速入口](https://82igdxgah1.execute-api.us-east-1.amazonaws.com/t/?id=2)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
 
