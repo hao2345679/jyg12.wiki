@@ -5,7 +5,7 @@
 
 ## 轻松翻墙、从聚缘阁开始
 
-**本站固定域名https://git.io/juyuange**
+
 
 **【公告】聚缘阁代理安卓版已经更新，请升级。2019/5/24**
 
@@ -18,6 +18,8 @@
 ***
 
 **网址正常，欢迎访问及推荐给需要的朋友使用**
+
+**本站固定域名https://git.io/juyuange**
 
 ### [聚缘阁高速入口](https://ei87uml6i0.execute-api.ap-southeast-1.amazonaws.com/3)![](https://raw.githubusercontent.com/hao369/a/master/jyg.gif)
 
