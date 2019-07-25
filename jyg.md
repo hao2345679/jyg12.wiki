@@ -23,17 +23,17 @@
 
 ### [聚缘阁高速入口](https://ei87uml6i0.execute-api.ap-southeast-1.amazonaws.com/3)![](https://raw.githubusercontent.com/hao369/a/master/jyg.gif)
 
-### [动态网高速入口](https://h88.zawqe.ml)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
+### [动态网高速入口](http://h88.zawqe.ml)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
 
 
-### [新唐人高速入口](https://h88.zawqe.ml)
+### [新唐人高速入口](http://h88.zawqe.ml)
 
-### [大纪元高速入口](https://h88.zawqe.ml)
+### [大纪元高速入口](http://h88.zawqe.ml)
 
 
-### [明慧网高速入口](https://h88.zawqe.ml)
+### [明慧网高速入口](http://h88.zawqe.ml)
 
-### [退党网高速入口](https://h88.zawqe.ml)
+### [退党网高速入口](http://h88.zawqe.ml)
 
 
 
