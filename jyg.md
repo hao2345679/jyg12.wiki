@@ -26,14 +26,14 @@
 ### [动态网高速入口](http://5r.zhd09.tk)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
 
 
-### [新唐人高速入口](http://5r.zhd09.tk)
+### [新唐人高速入口](http://fg2.gsrty.cf)
 
-### [大纪元高速入口](http://5r.zhd09.tk)
+### [大纪元高速入口](http://fg2.gsrty.cf)
 
 
-### [明慧网高速入口](http://5r.zhd09.tk)
+### [明慧网高速入口](http://fg2.gsrty.cf)
 
-### [退党网高速入口](http://5r.zhd09.tk)
+### [退党网高速入口](http://fg2.gsrty.cf)
 
 
 
