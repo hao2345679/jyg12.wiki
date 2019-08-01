@@ -23,7 +23,7 @@
 
 ### [聚缘阁高速入口](https://ei87uml6i0.execute-api.ap-southeast-1.amazonaws.com/3)![](https://raw.githubusercontent.com/hao369/a/master/jyg.gif)
 
-### [动态网高速入口](https://5r.zhd09.tk)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
+### [动态网高速入口](https://fg2.gsrty.cf)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
 
 
 ### [新唐人高速入口](https://fg2.gsrty.cf)
