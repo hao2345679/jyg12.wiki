@@ -21,7 +21,7 @@
 
 **本站固定域名https://git.io/juyuange**
 
-### [聚缘阁高速入口](https://ei87uml6i0.execute-api.ap-southeast-1.amazonaws.com/3)![](https://raw.githubusercontent.com/hao369/a/master/jyg.gif)
+### [聚缘阁高速入口](https://dc.geye8.gq)![](https://raw.githubusercontent.com/hao369/a/master/jyg.gif)
 
 ### [动态网高速入口](https://dc.geye8.gq)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
 
