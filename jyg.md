@@ -28,7 +28,7 @@
 
 ### [新唐人高速入口](https://5r.vwertg.ml)
 
-### [大纪元高速入口](http://5r.vwertg.ml)
+### [大纪元高速入口](https://5r.vwertg.ml)
 
 
 ### [明慧网高速入口](https://5r.vwertg.ml)
