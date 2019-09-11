@@ -21,12 +21,12 @@
 
 **本站固定域名https://git.io/juyuange**
 
-### [聚缘阁高速入口](https://qw1.dagw4e.ml/2)![](https://raw.githubusercontent.com/hao369/a/master/jyg.gif)
+### [聚缘阁高速入口](https://5r.vwertg.ml)![](https://raw.githubusercontent.com/hao369/a/master/jyg.gif)
 
-### [动态网高速入口](https://qw2.dagw4e.ml/2)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
+### [动态网高速入口](https://5r.vwertg.ml)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
 
 
-### [新唐人高速入口](https://qw3.dagw4e.ml/2)
+### [新唐人高速入口](https://5r.vwertg.ml)
 
 ### [大纪元高速入口](https://5r.vwertg.ml)
 
