@@ -22,16 +22,16 @@
 **本站固定域名https://git.io/juyuange**
 
 
-### [聚缘阁高速入口](https://hao.2rejty.tk/?id=2)![](https://raw.githubusercontent.com/hao369/a/master/jyg.gif)
+### [聚缘阁高速入口](https://juyuange.gaeww3.ga/?id=2)![](https://raw.githubusercontent.com/hao369/a/master/jyg.gif)
 
-### [动态网高速入口](https://haoa.4kjhy.ga/?id=2)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
+### [动态网高速入口](https://juyuange.gaeww3.ga/?id=2)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
 
 
-### [新唐人高速入口](https://haoa.4kjhy.ga/?id=5)
+### [新唐人高速入口](https://juyuange.gaeww3.ga/?id=5)
 
-### [大纪元高速入口](https://haoa.4kjhy.ga/?id=7)
+### [大纪元高速入口](https://juyuange.gaeww3.ga/?id=7)
 
-### [退党网高速入口](https://hao.2rejty.tk/?id=8)
+### [退党网高速入口](https://juyuange.gaeww3.ga/?id=8)
 
 
 
