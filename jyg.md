@@ -24,7 +24,7 @@
 **本站固定域名https://git.io/juyuange**
 
 
-### [聚缘阁禁闻导航](https://6a6.jyg7.eu.org/)![](https://tup.vraet.cf/jyg.gif)
+### [聚缘阁禁闻导航](https://6a6.jyg7.eu.org/?id=2)![](https://tup.vraet.cf/jyg.gif)
 
 ### [动态网高速入口](https://6a6.jyg7.eu.org/?id=2)![](https://tup.vraet.cf/jygdl.gif)
 
