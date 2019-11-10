@@ -27,7 +27,7 @@
 
 ### [聚缘阁禁闻导航](https://h1.jyg7.eu.org/)![](https://tup.vraet.cf/jyg.gif)
 
-### [动态网高速入口](https://h1.jyg7.eu.org/2)![](https://tup.vraet.cf/jygdl.gif)
+### [动态网高速入口](https://h1.jyg7.eu.org/)![](https://tup.vraet.cf/jygdl.gif)
 
 
 ### [新唐人高速入口](http://h1.jyg7.eu.org)
