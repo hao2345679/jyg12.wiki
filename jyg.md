@@ -30,7 +30,7 @@
 ### [动态网高速入口](https://c3c.vnmpu.ml/?id=2)![](https://tup.vraet.cf/jygdl.gif)
 
 
-### [新唐人高速入口](https://c3c.vnmpu.ml/?id=8)
+### [新唐人高速入口](https://c3c.vnmpu.ml/?id=5)
 
 ### [大纪元高速入口](https://c3c.vnmpu.ml/?id=7)
 
