@@ -25,7 +25,7 @@
 
 
 
-### [聚缘阁禁闻导航](https://c3.jyg8.ga/?id=2)![](https://tup.vraet.cf/jyg.gif)
+### [聚缘阁禁闻导航](https://dh.u2i62.tk)![](https://tup.vraet.cf/jyg.gif)
 
 ### [动态网高速入口](https://c3.jyg8.ga/?id=2)![](https://tup.vraet.cf/jygdl.gif)
 
