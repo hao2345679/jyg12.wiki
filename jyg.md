@@ -25,7 +25,8 @@
 
 
 
-### [聚缘阁禁闻导航](http://2e2koiu.tzdh.trevimedia.net)![](https://tup.vraet.cf/jyg.gif)
+### [聚缘阁禁闻导航](https://fwrtsead-6arkwcnuxxdx.runkit.sh/)![](https://tup.vraet.cf/jyg.gif)
+
 
 ### [动态网高速入口](https://bitter-snowflake-72a1.agae3a.workers.dev/-----https://ccc.nhhc.com.au)![](https://tup.vraet.cf/jygdl.gif)
 
