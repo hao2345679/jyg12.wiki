@@ -28,14 +28,14 @@
 ### [聚缘阁禁闻导航](https://fwrtsead-6arkwcnuxxdx.runkit.sh/)![](https://tup.vraet.cf/jyg.gif)
 
 
-### [动态网高速入口](https://white-moon-3e41.rerthes.workers.dev/-----https://ccc.nhhc.com.au)![](https://tup.vraet.cf/jygdl.gif)
+### [动态网高速入口](https://green-sky-2c50.heeere.workers.dev/-----https://ccc.nhhc.com.au)![](https://tup.vraet.cf/jygdl.gif)
 
 
-### [新唐人高速入口](https://wsrereesed-zrbebklpej4c.runkit.sh/)
+### [新唐人高速入口](https://green-sky-2c50.heeere.workers.dev/-----https://wsrereesed-zrbebklpej4c.runkit.sh/)
 
-### [大纪元高速入口](https://ty685d-a6othmi0vju5.runkit.sh/)
+### [大纪元高速入口](https://green-sky-2c50.heeere.workers.dev/-----https://ty685d-a6othmi0vju5.runkit.sh/)
 
-### [退党网高速入口](https://ty685d-a6othmi0vju5.runkit.sh/)
+### [退党网高速入口](https://green-sky-2c50.heeere.workers.dev/-----https://ty685d-a6othmi0vju5.runkit.sh/)
 
 
 
