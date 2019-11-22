@@ -25,7 +25,7 @@
 
 
 
-### [聚缘阁禁闻导航](https://polished-bread-492c.swa2.workers.dev/-----http://5a.juyuange.eu.org/)![](https://tup.vraet.cf/jyg.gif)
+### [聚缘阁禁闻导航](https://r2ol638d-4abwt8ijgmh3.runkit.sh)![](https://tup.vraet.cf/jyg.gif)
 
 
 ### [动态网高速入口](https://polished-bread-492c.swa2.workers.dev/-----https://ccc.nhhc.com.au)![](https://tup.vraet.cf/jygdl.gif)
