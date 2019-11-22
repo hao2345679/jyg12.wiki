@@ -25,8 +25,9 @@
 
 
 
-### [聚缘阁禁闻导航](https://ccc8847d-royla1ftodx9.runkit.sh/)![](https://tup.vraet.cf/jyg.gif)
+### [聚缘阁禁闻导航](https://c9ki7d-royla1ftodx9.runkit.sh/)![](https://tup.vraet.cf/jyg.gif)
 
+### [聚缘阁禁闻导航](https://green-sky-2c50.heeere.workers.dev/-----https://dh.1fgheh.ga/)![](https://tup.vraet.cf/jyg.gif)
 
 ### [动态网高速入口](https://green-sky-2c50.heeere.workers.dev/-----https://ccc.nhhc.com.au)![](https://tup.vraet.cf/jygdl.gif)
 
