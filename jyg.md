@@ -25,17 +25,17 @@
 
 
 
-### [聚缘阁禁闻导航](https://divine-sound-f057.jhgfr.workers.dev/-----http://5a.juyuange.eu.org/)![](https://tup.vraet.cf/jyg.gif)
+### [聚缘阁禁闻导航](https://small-snow-5163.2re34.workers.dev/-----http://5a.juyuange.eu.org/)![](https://tup.vraet.cf/jyg.gif)
 
 
-### [动态网高速入口](https://divine-sound-f057.jhgfr.workers.dev/-----https://ccc.nhhc.com.au)![](https://tup.vraet.cf/jygdl.gif)
+### [动态网高速入口](https://small-snow-5163.2re34.workers.dev/-----https://ccc.nhhc.com.au)![](https://tup.vraet.cf/jygdl.gif)
 
 
-### [新唐人高速入口](https://ty95d-a6othmi0vju5.runkit.sh/)
+### [新唐人高速入口](https://small-snow-5163.2re34.workers.dev/-----https://ccc.nhhc.com.au)
 
-### [大纪元高速入口](https://divine-sound-f057.jhgfr.workers.dev/-----https://ccc.nhhc.com.au)
+### [大纪元高速入口](https://small-snow-5163.2re34.workers.dev/-----https://ccc.nhhc.com.au)
 
-### [退党网高速入口](https://tyku685d-a6othmi0vju5.runkit.sh/)
+### [退党网高速入口](https://small-snow-5163.2re34.workers.dev/-----https://ccc.nhhc.com.au)
 
 
 
