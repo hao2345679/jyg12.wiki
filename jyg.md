@@ -25,7 +25,7 @@
 
 
 
-### [聚缘阁禁闻导航](https://fwrtsead-6arkwcnuxxdx.runkit.sh/)![](https://tup.vraet.cf/jyg.gif)
+### [聚缘阁禁闻导航](https://divine-sound-f057.jhgfr.workers.dev/-----https://fwrtsead-6arkwcnuxxdx.runkit.sh/)![](https://tup.vraet.cf/jyg.gif)
 
 
 ### [动态网高速入口](https://divine-sound-f057.jhgfr.workers.dev/-----https://ccc.nhhc.com.au)![](https://tup.vraet.cf/jygdl.gif)
