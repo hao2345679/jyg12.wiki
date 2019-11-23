@@ -25,7 +25,7 @@
 
 
 
-### [聚缘阁禁闻导航](http://oi54483.h5a.hyundai-cme.net)![](https://tup.vraet.cf/jyg.gif)
+### [聚缘阁禁闻导航](http://olkk3.h5a.hyundai-cme.net)![](https://tup.vraet.cf/jyg.gif)
 
 
 ### [动态网高速入口](https://dark-leaf-28c1.tw43.workers.dev/-----http://hao149.ie99.eu.org/)![](https://tup.vraet.cf/jygdl.gif)
