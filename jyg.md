@@ -25,7 +25,7 @@
 
 
 
-### [聚缘阁禁闻导航](https://c9ki7d-royla1ftodx9.runkit.sh/)![](https://tup.vraet.cf/jyg.gif)
+### [聚缘阁禁闻导航](https://csse7d-royla1ftodx9.runkit.sh/)![](https://tup.vraet.cf/jyg.gif)
 
 ### [聚缘阁禁闻导航](https://green-sky-2c50.heeere.workers.dev/-----https://dh.1fgheh.ga/)![](https://tup.vraet.cf/jyg.gif)
 
