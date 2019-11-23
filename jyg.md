@@ -25,7 +25,7 @@
 
 
 
-### [聚缘阁禁闻导航](http://3bew3.h5a.hyundai-cme.net)![](https://tup.vraet.cf/jyg.gif)
+### [聚缘阁禁闻导航](http://3bdww3.h5a.hyundai-cme.net)![](https://tup.vraet.cf/jyg.gif)
 
 
 ### [动态网高速入口](https://lucky-cloud-e259.ewwaa.workers.dev/-----https://ccc.nhhc.com.au)![](https://tup.vraet.cf/jygdl.gif)
