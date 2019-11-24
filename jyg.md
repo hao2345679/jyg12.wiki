@@ -28,7 +28,7 @@
 ### [聚缘阁禁闻导航](https://ed.zb76f.club)![](https://tup.vraet.cf/jyg.gif)
 
 
-### [动态网高速入口](https://dark-leaf-28c1.tw43.workers.dev/-----http://hao149.ie99.eu.org/)![](https://tup.vraet.cf/jygdl.gif)
+### [动态网高速入口](https://lingering-heart-6bb9.gwew3.workers.dev/-----http://hao149.ie99.eu.org/)![](https://tup.vraet.cf/jygdl.gif)
 
 
 ### [新唐人高速入口](https://dark-leaf-28c1.tw43.workers.dev/-----http://hao149.ie99.eu.org/)
