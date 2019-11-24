@@ -25,7 +25,7 @@
 
 
 
-### [聚缘阁禁闻导航](https://5are.fve75.club/)![](https://tup.vraet.cf/jyg.gif)
+### [聚缘阁禁闻导航](https://f5r.b82ka.xyz/)![](https://tup.vraet.cf/jyg.gif)
 
 
 ### [动态网高速入口](https://lingering-heart-6bb9.gwew3.workers.dev/-----http://hao149.ie99.eu.org/)![](https://tup.vraet.cf/jygdl.gif)
