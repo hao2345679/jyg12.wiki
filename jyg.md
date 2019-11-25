@@ -25,7 +25,7 @@
 
 
 
-### [聚缘阁禁闻导航](https://tiny-boat-1eb5.cs99.workers.dev/)![](https://tup.vraet.cf/jyg.gif)
+### [聚缘阁禁闻导航](https://tiny-bird-3b1c.2544lo9.workers.dev/-----http://dhtz.juyuange.eu.org/)![](https://tup.vraet.cf/jyg.gif)
 
 
 ### [动态网高速入口](https://floral-flower-e401.rwyw43.workers.dev/-----http://hao149.ie99.eu.org/)![](https://tup.vraet.cf/jygdl.gif)
