@@ -25,10 +25,10 @@
 
 
 
-### [聚缘阁禁闻导航](https://123.fusyb.xyz)![](https://tup.vraet.cf/jyg.gif)
+### [聚缘阁禁闻导航](https://123.fusyb.xyz)![](https://raw.githubusercontent.com/hao369/a/master/jyg.gif)
 
 
-### [动态网高速入口](https://little-lab-0e5c.fbvffr.workers.dev/-----http://hao149.ie99.eu.org/)![](https://tup.vraet.cf/jygdl.gif)
+### [动态网高速入口](https://little-lab-0e5c.fbvffr.workers.dev/-----http://hao149.ie99.eu.org/)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
 
 
 ### [新唐人高速入口](https://little-lab-0e5c.fbvffr.workers.dev/-----http://hao149.ie99.eu.org/)
