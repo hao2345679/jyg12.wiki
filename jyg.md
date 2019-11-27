@@ -31,11 +31,11 @@
 ### [动态网高速入口](https://5h47gyl4aa.execute-api.ap-east-1.amazonaws.com/147)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
 
 
-### [新唐人高速入口](https://sweet-bird-eb26.hse43a.workers.dev/-----http://hao149.ie99.eu.org/)
+### [新唐人高速入口](https://4cfhqmzmy7.execute-api.ap-northeast-2.amazonaws.com/ccc)
 
-### [大纪元高速入口](https://sweet-bird-eb26.hse43a.workers.dev/-----http://hao149.ie99.eu.org/)
+### [大纪元高速入口](https://4cfhqmzmy7.execute-api.ap-northeast-2.amazonaws.com/ccc)
 
-### [退党网高速入口](https://sweet-bird-eb26.hse43a.workers.dev/-----http://hao149.ie99.eu.org/)
+### [退党网高速入口](https://4cfhqmzmy7.execute-api.ap-northeast-2.amazonaws.com/ccc)
 
 
 
