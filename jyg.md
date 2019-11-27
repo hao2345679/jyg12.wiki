@@ -25,7 +25,7 @@
 
 
 
-### [聚缘阁禁闻导航](https://mute-fire-3fc2.cs99.workers.dev/-----http://hao149.ie99.eu.org/)![](https://raw.githubusercontent.com/hao369/a/master/jyg.gif)
+### [聚缘阁禁闻导航](https://f6g32szb5l.execute-api.ap-east-1.amazonaws.com/lin1)![](https://raw.githubusercontent.com/hao369/a/master/jyg.gif)
 
 
 ### [动态网高速入口](https://5h47gyl4aa.execute-api.ap-east-1.amazonaws.com/147)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
