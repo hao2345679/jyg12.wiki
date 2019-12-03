@@ -32,11 +32,13 @@
 ### [动态网高速入口](https://5h47gyl4aa.execute-api.ap-east-1.amazonaws.com/147)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
 
 
-### [新唐人高速入口](https://black-fire-ce3e.dcffgg4y4y5.workers.dev/-----http://wh.jyg7.eu.org/?id=5)
+### [新唐人高速入口](https://wha.zb76f.xyz/haow/5)
 
-### [大纪元高速入口](https://black-fire-ce3e.dcffgg4y4y5.workers.dev/-----http://wh.jyg7.eu.org/?id=7)
+### [大纪元高速入口](https://wha.zb76f.xyz/hswow/7)
 
-### [退党网高速入口](https://black-fire-ce3e.dcffgg4y4y5.workers.dev/-----http://wh.jyg7.eu.org/?id=8)
+### [明慧网高速入口](https://wha.zb76f.xyz/haow/5d43/3)
+
+### [退党网高速入口](https://wha.zb76f.xyz/haow/5d43/8)
 
 ### [退党网高速入口](https://4cfhqmzmy7.execute-api.ap-northeast-2.amazonaws.com/ccc)
 
