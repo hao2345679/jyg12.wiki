@@ -27,6 +27,8 @@
 
 ### [动态网高速入口](https://5h47gyl4aa.execute-api.ap-east-1.amazonaws.com/147)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
 
+### [聚缘阁禁闻导航](https://f6g32szb5l.execute-api.ap-east-1.amazonaws.com/dhao)![](http://tupian.425e.eu.org/jyg.gif)
+
 
 ### [新唐人高速入口](https://wha.zb76f.xyz/haow/5)
 
