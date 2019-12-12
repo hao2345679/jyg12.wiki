@@ -30,13 +30,13 @@
 ### [聚缘阁禁闻导航](https://f6g32szb5l.execute-api.ap-east-1.amazonaws.com/dhao)![](http://tupian.425e.eu.org/jyg.gif)
 
 
-### [新唐人高速入口](https://tfp5p7dvc2.execute-api.ap-northeast-2.amazonaws.com/wh/)
+### [新唐人高速入口](https://wh5.vhfsa.xyz)
 
-### [大纪元高速入口](https://tfp5p7dvc2.execute-api.ap-northeast-2.amazonaws.com/wh/)
+### [大纪元高速入口](https://wh5.vhfsa.xyz)
 
-### [明慧网高速入口](https://tfp5p7dvc2.execute-api.ap-northeast-2.amazonaws.com/wh/)
+### [明慧网高速入口](https://wh5.vhfsa.xyz)
 
-### [退党网高速入口](https://tfp5p7dvc2.execute-api.ap-northeast-2.amazonaws.com/wh/)
+### [退党网高速入口](https://wh5.vhfsa.xyz)
 
 
 ### [退党网高速入口](https://4cfhqmzmy7.execute-api.ap-northeast-2.amazonaws.com/ccc)
