@@ -25,21 +25,21 @@
 
 
 
-### [动态网高速入口](https://ob5vnlwsu5.execute-api.ap-east-1.amazonaws.com/juyuange)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
+### [动态网高速入口](https://juyuange.b82ka.club)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
 
 ### [聚缘阁禁闻导航](https://f6g32szb5l.execute-api.ap-east-1.amazonaws.com/ww3)![](http://tupian.425e.eu.org/jyg.gif)
 
 
-### [新唐人高速入口](https://ob5vnlwsu5.execute-api.ap-east-1.amazonaws.com/juyuange)
+### [新唐人高速入口](https://juyuange.b82ka.club)
 
-### [大纪元高速入口](https://ob5vnlwsu5.execute-api.ap-east-1.amazonaws.com/juyuange)
+### [大纪元高速入口](https://juyuange.b82ka.club)
 
-### [明慧网高速入口](https://ob5vnlwsu5.execute-api.ap-east-1.amazonaws.com/juyuange)
+### [明慧网高速入口](https://juyuange.b82ka.club)
 
-### [退党网高速入口](https://ob5vnlwsu5.execute-api.ap-east-1.amazonaws.com/juyuange)
+### [退党网高速入口](https://juyuange.b82ka.club)
 
 
-### [退党网高速入口](https://ob5vnlwsu5.execute-api.ap-east-1.amazonaws.com/juyuange)
+### [退党网高速入口](https://juyuange.b82ka.club)
 
 
 
