@@ -25,7 +25,7 @@
 
 
 
-### [动态网高速入口](https://n63urf7zdl.execute-api.ap-east-1.amazonaws.com/juyg)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
+### [动态网高速入口](https://w6mgrpi724.execute-api.ap-northeast-1.amazonaws.com/lin1)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
 
 ### [聚缘阁禁闻导航](https://w6mgrpi724.execute-api.ap-northeast-1.amazonaws.com/lin1)![](http://tupian.425e.eu.org/jyg.gif)
 
