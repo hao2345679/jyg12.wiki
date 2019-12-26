@@ -30,9 +30,9 @@
 ### [聚缘阁禁闻导航](https://co6z7kygo0.execute-api.ap-northeast-1.amazonaws.com/d1)![](http://tupian.425e.eu.org/jyg.gif)
 
 
-### [新唐人高速入口](https://co6z7kygo0.execute-api.ap-northeast-1.amazonaws.com/d1)
+### [新唐人高速入口](https://5a.59uap.xyz/hgfff/5)
 
-### [大纪元高速入口](https://co6z7kygo0.execute-api.ap-northeast-1.amazonaws.com/d1)
+### [大纪元高速入口](https://5a.59uap.xyz/hgfff/7)
 
 ### [明慧网高速入口](https://co6z7kygo0.execute-api.ap-northeast-1.amazonaws.com/d1)
 
