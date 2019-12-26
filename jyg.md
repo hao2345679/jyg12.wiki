@@ -25,18 +25,18 @@
 
 
 
-### [动态网高速入口](https://pgd34rcuof.execute-api.ap-east-1.amazonaws.com/j778)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
+### [动态网高速入口](https://i93jmhwa3k.execute-api.ap-east-1.amazonaws.com/ju)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
 
 ### [聚缘阁禁闻导航](https://hyhvhlo9ng.execute-api.ap-east-1.amazonaws.com/dh)![](http://tupian.425e.eu.org/jyg.gif)
 
 
-### [新唐人高速入口](https://pgd34rcuof.execute-api.ap-east-1.amazonaws.com/j778)
+### [新唐人高速入口](https://i93jmhwa3k.execute-api.ap-east-1.amazonaws.com/ju)
 
-### [大纪元高速入口](https://pgd34rcuof.execute-api.ap-east-1.amazonaws.com/j778)
+### [大纪元高速入口](https://i93jmhwa3k.execute-api.ap-east-1.amazonaws.com/ju)
 
-### [明慧网高速入口](https://pgd34rcuof.execute-api.ap-east-1.amazonaws.com/j778)
+### [明慧网高速入口](https://i93jmhwa3k.execute-api.ap-east-1.amazonaws.com/ju)
 
-### [退党网高速入口](https://pgd34rcuof.execute-api.ap-east-1.amazonaws.com/j778)
+### [退党网高速入口](https://i93jmhwa3k.execute-api.ap-east-1.amazonaws.com/ju)
 
 
 ### [退党网高速入口](https://pgd34rcuof.execute-api.ap-east-1.amazonaws.com/j778)
