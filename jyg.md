@@ -38,6 +38,9 @@
 
 ### [退党网高速入口](https://5a.59uap.xyz/hgfff/8)
 
+### [法轮大法网高速入口](https://5a.59uap.xyz/hgfff/15)
+
+### [美国之音网高速入口](https://5a.59uap.xyz/hgfff/18)
 
 
 
