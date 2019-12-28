@@ -27,6 +27,8 @@
 
 ### [动态网高速入口](https://5a.59uap.xyz/hgfff/254)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
 
+### [聚缘阁高速入口](https://g5qmc0k261.execute-api.ap-northeast-2.amazonaws.com/k)
+
 ### [聚缘阁禁闻导航](https://e4p51enxsd.execute-api.ap-northeast-2.amazonaws.com/c)![](http://tupian.425e.eu.org/jyg.gif)
 
 ### [SSL高速入口](https://6ff60uu94m.execute-api.ap-northeast-1.amazonaws.com/1)[弹出的有效网址请收藏备用]
