@@ -25,26 +25,23 @@
 
 
 
-### [动态网高速入口](https://5a.59uap.xyz/hgfff/254)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
+### [动态网高速入口](https://1wzwvh0z37.execute-api.ap-east-1.amazonaws.com/juy665)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
 
-### [聚缘阁高速入口](https://g5qmc0k261.execute-api.ap-northeast-2.amazonaws.com/k)
+
 
 ### [聚缘阁禁闻导航](https://e4p51enxsd.execute-api.ap-northeast-2.amazonaws.com/c)![](http://tupian.425e.eu.org/jyg.gif)
 
-### [SSL高速入口](https://6ff60uu94m.execute-api.ap-northeast-1.amazonaws.com/1)
 
 
-### [新唐人高速入口](https://5a.59uap.xyz/hgfff/5)
 
-### [大纪元高速入口](https://5a.59uap.xyz/hgfff/7)
+### [新唐人高速入口](https://1wzwvh0z37.execute-api.ap-east-1.amazonaws.com/juy665)
 
-### [明慧网高速入口](https://5a.59uap.xyz/hgfff/3)
+### [大纪元高速入口](https://1wzwvh0z37.execute-api.ap-east-1.amazonaws.com/juy665)
 
-### [退党网高速入口](https://5a.59uap.xyz/hgfff/8)
+### [明慧网高速入口](https://1wzwvh0z37.execute-api.ap-east-1.amazonaws.com/juy665)
 
-### [法轮大法网高速入口](https://5a.59uap.xyz/hgfff/15)
+### [退党网高速入口](https://1wzwvh0z37.execute-api.ap-east-1.amazonaws.com/juy665)
 
-### [美国之音网高速入口](https://5a.59uap.xyz/hgfff/18)
 
 
 
