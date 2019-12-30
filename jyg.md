@@ -34,9 +34,9 @@
 
 
 
-### [新唐人高速入口](https://1wzwvh0z37.execute-api.ap-east-1.amazonaws.com/juy665)
+### [新唐人高速入口](http://5a.59uap.xyz/mtdtv/5)
 
-### [大纪元高速入口](https://1wzwvh0z37.execute-api.ap-east-1.amazonaws.com/juy665)
+### [大纪元高速入口](http://5a.59uap.xyz/djy/7)
 
 ### [明慧网高速入口](https://1wzwvh0z37.execute-api.ap-east-1.amazonaws.com/juy665)
 
