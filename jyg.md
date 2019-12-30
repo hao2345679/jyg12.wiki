@@ -25,7 +25,7 @@
 
 
 
-### [动态网高速入口](https://1wzwvh0z37.execute-api.ap-east-1.amazonaws.com/juy665)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
+### [动态网高速入口](http://5a.59uap.xyz/eerw/5058)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
 
 
 
@@ -38,9 +38,9 @@
 
 ### [大纪元高速入口](http://5a.59uap.xyz/djy/7)
 
-### [明慧网高速入口](https://1wzwvh0z37.execute-api.ap-east-1.amazonaws.com/juy665)
+### [明慧网高速入口](http://5a.59uap.xyz/eerw/3)
 
-### [退党网高速入口](https://1wzwvh0z37.execute-api.ap-east-1.amazonaws.com/juy665)
+### [退党网高速入口](http://5a.59uap.xyz/eerw/8)
 
 
 
