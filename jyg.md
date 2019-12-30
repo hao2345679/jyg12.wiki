@@ -44,7 +44,7 @@
 
 ### [法轮大法网高速入口](http://5a.59uap.xyz/eerw/15)
 
-### [美国之音高速入口](http://5a.59uap.xyz/eerw/18)
+### [美国之音网高速入口](http://5a.59uap.xyz/eerw/18)
 
 
 
