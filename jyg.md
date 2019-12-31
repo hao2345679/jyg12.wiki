@@ -27,7 +27,7 @@
 
 ### [动态网高速入口](http://5a.59uap.xyz/eerw/5058)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
 
-### [聚缘阁高速入口](https://gge.ntraad.tk)![](http://tupian.425e.eu.org/jyg.gif)
+### [聚缘阁高速入口](https://19zpponzp1.execute-api.ap-northeast-2.amazonaws.com/jyg)![](http://tupian.425e.eu.org/jyg.gif)
 
 ### [聚缘阁禁闻导航](https://e4p51enxsd.execute-api.ap-northeast-2.amazonaws.com/c)![](http://tupian.425e.eu.org/jyg.gif)
 
