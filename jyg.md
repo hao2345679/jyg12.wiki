@@ -23,11 +23,6 @@
 
 **本站固定域名https://git.io/juyuange**
 
-聚缘阁恭祝大家新年快乐！
-
-在过去的10年时间里，感谢大家宣传本站的代理网址，使大陆网民看到了真实的真相。
-
-在未来，只要邪恶的中共还在，我们的代理就在，墙不倒，聚缘阁的代理就不倒！
 
 ### [动态网高速入口](http://5a.59uap.xyz/eerw/5058)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
 
