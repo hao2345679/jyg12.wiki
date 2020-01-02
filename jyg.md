@@ -24,7 +24,7 @@
 **本站固定域名https://git.io/juyuange**
 
 
-### [动态网高速入口](http://tg5.oy32c.club/5058)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
+### [动态网高速入口](http://tg5.oy32c.club/5058/505)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
 
 ### [聚缘阁高速入口](https://19zpponzp1.execute-api.ap-northeast-2.amazonaws.com/jyg)![](http://tupian.425e.eu.org/jyg.gif)
 
