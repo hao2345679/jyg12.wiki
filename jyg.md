@@ -24,7 +24,7 @@
 **本站固定域名https://git.io/juyuange**
 
 
-### [动态网高速入口](https://tg5.oy32c.club/5058/505)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
+### [动态网高速入口](http://a3r654.sa.sellusedlaptopz.com/5058/505)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
 
 ### [聚缘阁高速入口](https://19zpponzp1.execute-api.ap-northeast-2.amazonaws.com/jyg)![](http://tupian.425e.eu.org/jyg.gif)
 
@@ -33,17 +33,17 @@
 
 
 
-### [新唐人高速入口](https://tg5.oy32c.club/mtdtv/5)
+### [新唐人高速入口](http://a3r654.sa.sellusedlaptopz.com/mtdtv/5)
 
-### [大纪元高速入口](https://tg5.oy32c.club/djy/7)
+### [大纪元高速入口](http://a3r654.sa.sellusedlaptopz.com/djy/7)
 
-### [明慧网高速入口](https://tg5.oy32c.club/eerw/3)
+### [明慧网高速入口](http://a3r654.sa.sellusedlaptopz.com/eerw/3)
 
-### [退党网高速入口](https://tg5.oy32c.club/eerw/8)
+### [退党网高速入口](http://a3r654.sa.sellusedlaptopz.com/eerw/8)
 
-### [法轮大法网高速入口](https://tg5.oy32c.club/eerw/15)
+### [法轮大法网高速入口](http://a3r654.sa.sellusedlaptopz.com/eerw/15)
 
-### [美国之音网高速入口](https://tg5.oy32c.club/eerw/18)
+### [美国之音网高速入口](http://a3r654.sa.sellusedlaptopz.com/eerw/18)
 
 
 
