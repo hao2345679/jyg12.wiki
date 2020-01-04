@@ -26,7 +26,7 @@
 
 ### [动态网高速入口](http://aery.sa.sellusedlaptopz.com/5058/505)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
 
-### [聚缘阁视频网站](http://jtv.jippii.org/)![](http://tupian.425e.eu.org/jyg.gif)
+### [聚缘阁视频网站](https://tu30cpcu9h.execute-api.ap-northeast-1.amazonaws.com/tv)![](http://tupian.425e.eu.org/jyg.gif)
 
 ### [聚缘阁高速入口](https://mnpyfw0j09.execute-api.ap-southeast-1.amazonaws.com/j)![](http://tupian.425e.eu.org/jyg.gif)
 
