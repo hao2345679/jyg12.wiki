@@ -24,7 +24,7 @@
 **本站固定域名https://git.io/juyuange**
 
 
-### [动态网高速入口](http://aery.sa.sellusedlaptopz.com/5058/505)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
+### [动态网高速入口](http://aery3.sa.sellusedlaptopz.com/56987/106)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
 
 ### [聚缘阁视频网站](https://tu30cpcu9h.execute-api.ap-northeast-1.amazonaws.com/tv)![](https://raw.githubusercontent.com/hao369/a/master/jyg.gif)
 
@@ -35,17 +35,17 @@
 
 
 
-### [新唐人高速入口](http://aery.sa.sellusedlaptopz.com/mtdtv/5)
+### [新唐人高速入口](http://aery3.sa.sellusedlaptopz.com/mtdtv/5)
 
-### [大纪元高速入口](http://aery.sa.sellusedlaptopz.com/djy/7)
+### [大纪元高速入口](http://aery3.sa.sellusedlaptopz.com/djy/7)
 
-### [明慧网高速入口](http://aery.sa.sellusedlaptopz.com/eerw/3)
+### [明慧网高速入口](http://aery3.sa.sellusedlaptopz.com/eerw/3)
 
-### [退党网高速入口](http://aery.sa.sellusedlaptopz.com/eerw/8)
+### [退党网高速入口](http://aery3.sa.sellusedlaptopz.com/eerw/8)
 
-### [法轮大法网高速入口](http://aery.sa.sellusedlaptopz.com/eerw/15)
+### [法轮大法网高速入口](http://aery3.sa.sellusedlaptopz.com/eerw/15)
 
-### [美国之音网高速入口](http://aery.sa.sellusedlaptopz.com/eerw/18)
+### [美国之音网高速入口](http://aery3.sa.sellusedlaptopz.com/eerw/18)
 
 
 
