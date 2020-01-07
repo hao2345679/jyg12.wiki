@@ -27,6 +27,7 @@
 ### [动态网高速入口](http://fae9.325871.sellusedlaptopz.com/32587/2547)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
 
 
+### [聚缘阁禁闻导航](http://254.kdh934.kornet.co)![](https://raw.githubusercontent.com/hao369/a/master/tj.gif)
 
 ### [新唐人高速入口](http://fae9.325871.sellusedlaptopz.com/32587/5)
 
