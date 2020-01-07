@@ -50,7 +50,7 @@
 
 ### [24小时实事禁闻](https://git.io/fj3Go)
 
-### [禁书在线阅读](https://git.io/fjCRf)
+### [禁书在线阅读](https://github.com/txyzum203/djy/blob/master/gb/9p.md?flntdtv#1)
 
 
 
