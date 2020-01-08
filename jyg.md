@@ -24,25 +24,20 @@
 **本站固定域名https://git.io/juyuange**
 
 
-### [动态网高速入口](http://fae9.325871.sellusedlaptopz.com/32587/2547)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
+### [动态网高速入口](http://df91.bmvl.ru/32587/2547)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
 
-### [聚缘阁高速入口](http://jtz248.vwertg.ga)![](https://raw.githubusercontent.com/hao369/a/master/jyg.gif)
 
-### [聚缘阁禁闻导航](http://254.kdh934.kornet.co)![](https://raw.githubusercontent.com/hao369/a/master/tj.gif)
+### [新唐人高速入口](http://df91.bmvl.ru/32587/5)
 
-### [聚缘阁视频网站](https://qu99wi35bi.execute-api.ap-northeast-1.amazonaws.com/jygtv)![](https://raw.githubusercontent.com/hao369/a/master/tj.gif)
+### [大纪元高速入口](http://df91.bmvl.ru/32587/7)
 
-### [新唐人高速入口](http://fae9.325871.sellusedlaptopz.com/32587/5)
+### [明慧网高速入口](http://df91.bmvl.ru/32587/3)
 
-### [大纪元高速入口](http://fae9.325871.sellusedlaptopz.com/32587/7)
+### [退党网高速入口](http://df91.bmvl.ru/32587/8)
 
-### [明慧网高速入口](http://fae9.325871.sellusedlaptopz.com/32587/3)
+### [法轮大法网高速入口](http://df91.bmvl.ru/32587/15)
 
-### [退党网高速入口](http://fae9.325871.sellusedlaptopz.com/32587/8)
-
-### [法轮大法网高速入口](http://fae9.325871.sellusedlaptopz.com/32587/15)
-
-### [美国之音网高速入口](http://fae9.325871.sellusedlaptopz.com/32587/18)
+### [美国之音网高速入口](http://df91.bmvl.ru/32587/18)
 
 
 
