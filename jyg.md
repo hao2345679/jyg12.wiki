@@ -24,20 +24,20 @@
 **本站固定域名https://git.io/juyuange**
 
 
-### [动态网高速入口](https://df92.bmvl.ru/32587/2547)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
+### [动态网高速入口](https://df91.bmvl.ru/32587/2547)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
 
 
-### [新唐人高速入口](https://df92.bmvl.ru/32587/5)
+### [新唐人高速入口](https://df91.bmvl.ru/32587/5)
 
-### [大纪元高速入口](https://df92.bmvl.ru/32587/7)
+### [大纪元高速入口](https://df91.bmvl.ru/32587/7)
 
-### [明慧网高速入口](https://df92.bmvl.ru/32587/3)
+### [明慧网高速入口](https://df91.bmvl.ru/32587/3)
 
-### [退党网高速入口](https://df92.bmvl.ru/32587/8)
+### [退党网高速入口](https://df91.bmvl.ru/32587/8)
 
-### [法轮大法网高速入口](https://df92.bmvl.ru/32587/15)
+### [法轮大法网高速入口](https://df91.bmvl.ru/32587/15)
 
-### [美国之音网高速入口](https://df92.bmvl.ru/32587/18)
+### [美国之音网高速入口](https://df91.bmvl.ru/32587/18)
 
 
 
