@@ -26,21 +26,20 @@
 
 
 
-### [动态网高速入口](http://44rtw3.pa.psychoticgerbil.com/eerw/505)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
+### [动态网高速入口](http://er3.bmvl.ru/12587/585)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
 
+### [新唐人高速入口](http://er3.bmvl.ru/12587/5)
 
+### [大纪元高速入口](http://er3.bmvl.ru/12587/7)
 
-### [新唐人高速入口](http://44rtw3.pa.psychoticgerbil.com/eerw/5)
+### [明慧网高速入口](http://er3.bmvl.ru/12587/3)
 
-### [大纪元高速入口](http://44rtw3.pa.psychoticgerbil.com/eerw/7)
+### [退党网高速入口](http://er3.bmvl.ru/12587/8)
 
-### [明慧网高速入口](http://44rtw3.pa.psychoticgerbil.com/eerw/3)
+### [法轮大法网高速入口](http://er3.bmvl.ru/12587/15)
 
-### [退党网高速入口](http://44rtw3.pa.psychoticgerbil.com/eerw/8)
+### [美国之音网高速入口](http://er3.bmvl.ru/12587/18)
 
-### [法轮大法网高速入口](http://44rtw3.pa.psychoticgerbil.com/eerw/15)
-
-### [美国之音网高速入口](http://44rtw3.pa.psychoticgerbil.com/eerw/18)
 
 
 
