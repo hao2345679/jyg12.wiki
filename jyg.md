@@ -24,7 +24,7 @@
 **本站固定域名https://git.io/juyuange**
 
 
-
+### [聚缘阁禁闻导航](https://7nkkcawz39.execute-api.ap-northeast-1.amazonaws.com/2547)![](https://raw.githubusercontent.com/hao369/a/master/tj.gif)
 
 ### [动态网高速入口](https://fg3.caprendi.org/2020/513)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
 
