@@ -26,19 +26,19 @@
 
 
 
-### [动态网高速入口](http://fg1.caprendi.org/2020/513)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
+### [动态网高速入口](https://fg1.caprendi.org/2020/513)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
 
-### [新唐人高速入口](http://fg1.caprendi.org/2020/5)
+### [新唐人高速入口](https://fg1.caprendi.org/2020/5)
 
-### [大纪元高速入口](http://fg1.caprendi.org/2020/7)
+### [大纪元高速入口](https://fg1.caprendi.org/2020/7)
 
-### [明慧网高速入口](http://fg1.caprendi.org/2020/3)
+### [明慧网高速入口](https://fg1.caprendi.org/2020/3)
 
-### [退党网高速入口](http://fg1.caprendi.org/2020/8)
+### [退党网高速入口](https://fg1.caprendi.org/2020/8)
 
 ### [法轮大法网高速入口](http://fg1.caprendi.org/2020/15)
 
-### [美国之音网高速入口](http://fg1.caprendi.org/2020/18)
+### [美国之音网高速入口](https://fg1.caprendi.org/2020/18)
 
 
 
