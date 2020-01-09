@@ -26,19 +26,19 @@
 
 
 
-### [动态网高速入口](http://er5.bmvl.ru/12587/585)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
+### [动态网高速入口](http://er6.bmvl.ru/12587/585)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
 
-### [新唐人高速入口](http://er5.bmvl.ru/12587/5)
+### [新唐人高速入口](http://er6.bmvl.ru/12587/5)
 
-### [大纪元高速入口](http://er5.bmvl.ru/12587/7)
+### [大纪元高速入口](http://er6.bmvl.ru/12587/7)
 
-### [明慧网高速入口](http://er5.bmvl.ru/12587/3)
+### [明慧网高速入口](http://er6.bmvl.ru/12587/3)
 
-### [退党网高速入口](http://er5.bmvl.ru/12587/8)
+### [退党网高速入口](http://er6.bmvl.ru/12587/8)
 
-### [法轮大法网高速入口](http://er5.bmvl.ru/12587/15)
+### [法轮大法网高速入口](http://er6.bmvl.ru/12587/15)
 
-### [美国之音网高速入口](http://er5.bmvl.ru/12587/18)
+### [美国之音网高速入口](http://er6.bmvl.ru/12587/18)
 
 
 
