@@ -26,21 +26,22 @@
 
 ### [聚缘阁禁闻导航](https://que3gpjlc6.execute-api.ap-northeast-1.amazonaws.com/55)![](https://raw.githubusercontent.com/hao369/a/master/tj.gif)
 
-### [动态网高速入口](https://skl6sh36ji.execute-api.ap-northeast-1.amazonaws.com/254)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
+### [动态网高速入口](http://g2.contra-bit.com/254/2574)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
 
-### [禁闻网高速入口](http://t.cn/Ais0H8d2)
 
-### [新唐人高速入口](https://skl6sh36ji.execute-api.ap-northeast-1.amazonaws.com/254)
+### [禁闻网高速入口](https://t.cn/Ais0H8d2)
 
-### [大纪元高速入口](https://skl6sh36ji.execute-api.ap-northeast-1.amazonaws.com/254)
+### [新唐人高速入口](http://g2.contra-bit.com/254/5)
 
-### [明慧网高速入口](https://skl6sh36ji.execute-api.ap-northeast-1.amazonaws.com/254)
+### [大纪元高速入口](http://g2.contra-bit.com/254/7)
 
-### [退党网高速入口](https://skl6sh36ji.execute-api.ap-northeast-1.amazonaws.com/254)
+### [明慧网高速入口](http://g2.contra-bit.com/254/3)
 
-### [法轮大法网高速入口](https://skl6sh36ji.execute-api.ap-northeast-1.amazonaws.com/254)
+### [退党网高速入口](http://g2.contra-bit.com/254/8)
 
-### [美国之音网高速入口](https://skl6sh36ji.execute-api.ap-northeast-1.amazonaws.com/254)
+### [法轮大法网高速入口](http://g2.contra-bit.com/254/15)
+
+### [美国之音网高速入口](http://g2.contra-bit.com/254/18)
 
 
 
