@@ -28,6 +28,8 @@
 
 ### [动态网高速入口](https://fg3.caprendi.org/2020/513)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
 
+### [禁闻网高速入口](http://t.cn/Ais0H8d2)
+
 ### [新唐人高速入口](https://fg3.caprendi.org/2020/5)
 
 ### [大纪元高速入口](https://fg3.caprendi.org/2020/7)
