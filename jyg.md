@@ -24,11 +24,15 @@
 **本站固定域名https://git.io/juyuange**
 
 
-### [聚缘阁禁闻导航](https://binorke8bb.execute-api.ap-northeast-1.amazonaws.com/66)![](https://raw.githubusercontent.com/hao369/a/master/tj.gif)
+### [聚缘阁高速入口](http://uee.me/cQq7M)![](https://raw.githubusercontent.com/hao369/a/master/tj.gif)
+
+### [聚缘阁禁闻导航](https://binorke8bb.execute-api.ap-northeast-1.amazonaws.com/66)![](https://raw.githubusercontent.com/hao369/a/master/jyg.gif)
+
 
 ### [动态网高速入口](http://49658549xc.hapi.hschnet.de/bddaw/25374)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
 
-### [禁闻网高速入口](http://uee.me/cQpdr)
+### [禁闻网高速入口](http://uee.me/cQpdr)![](https://raw.githubusercontent.com/hao369/a/master/jyg.gif)
+
 
 
 ### [新唐人高速入口](http://49658549xc.hapi.hschnet.de/bddaw/5)
