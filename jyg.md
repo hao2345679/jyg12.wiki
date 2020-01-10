@@ -24,7 +24,7 @@
 **本站固定域名https://git.io/juyuange**
 
 
-### [聚缘阁禁闻导航](https://que3gpjlc6.execute-api.ap-northeast-1.amazonaws.com/55)![](https://raw.githubusercontent.com/hao369/a/master/tj.gif)
+### [聚缘阁禁闻导航](https://n91orwoxg8.execute-api.ap-northeast-1.amazonaws.com/tg1)![](https://raw.githubusercontent.com/hao369/a/master/tj.gif)
 
 ### [动态网高速入口](http://g2.contra-bit.com/254aq/2574)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
 
