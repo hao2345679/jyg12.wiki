@@ -28,7 +28,7 @@
 
 ### [动态网高速入口](http://49658549xc.hapi.hschnet.de/bddaw/25374)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
 
-
+### [禁闻网高速入口](http://uee.me/cQpdr)
 
 
 ### [新唐人高速入口](http://49658549xc.hapi.hschnet.de/bddaw/5)
