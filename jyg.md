@@ -26,22 +26,22 @@
 
 ### [聚缘阁禁闻导航](https://n91orwoxg8.execute-api.ap-northeast-1.amazonaws.com/tg1)![](https://raw.githubusercontent.com/hao369/a/master/tj.gif)
 
-### [动态网高速入口](http://g2.contra-bit.com/254aq/2574)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
+### [动态网高速入口](http://hao1.hg.hemidog.com/254aq/2574)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
 
 
 
 
-### [新唐人高速入口](http://g2.contra-bit.com/254sd/5)
+### [新唐人高速入口](http://hao1.hg.hemidog.com/254sd/5)
 
-### [大纪元高速入口](http://g2.contra-bit.com/25de4/7)
+### [大纪元高速入口](http://hao1.hg.hemidog.com/25de4/7)
 
-### [明慧网高速入口](http://g2.contra-bit.com/25e34/3)
+### [明慧网高速入口](http://hao1.hg.hemidog.com/25e34/3)
 
-### [退党网高速入口](http://g2.contra-bit.com/254rty/8)
+### [退党网高速入口](http://hao1.hg.hemidog.com/254rty/8)
 
-### [法轮大法网高速入口](http://g2.contra-bit.com/254yyh/15)
+### [法轮大法网高速入口](http://hao1.hg.hemidog.com/254yyh/15)
 
-### [美国之音网高速入口](http://g2.contra-bit.com/254jm/18)
+### [美国之音网高速入口](http://hao1.hg.hemidog.com/254jm/18)
 
 
 
