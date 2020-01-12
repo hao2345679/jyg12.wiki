@@ -23,6 +23,9 @@
 
 **本站固定域名https://git.io/juyuange**
 
+【公告】666个SSL聚缘阁禁网导航网址隆重推出！请收藏备用！
+
+### [禁闻导航SSL网址](http://uee.me/cQ398)![](https://raw.githubusercontent.com/hao369/a/master/tj.gif)
 
 ### [聚缘阁高速入口](http://uee.me/cQq7M)![](https://raw.githubusercontent.com/hao369/a/master/tj.gif)
 
