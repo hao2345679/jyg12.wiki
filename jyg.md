@@ -31,9 +31,9 @@
 
 
 
-### [新唐人高速入口](http://49658549xc5.hapi.hschnet.de/bddaw/5)
+### [新唐人高速入口](http://t.cn/A6vh57vH)
 
-### [大纪元高速入口](http://49658549xc5.hapi.hschnet.de/bddaw/7)
+### [大纪元高速入口](http://t.cn/A6vh5a5U)
 
 ### [明慧网高速入口](http://49658549x5c.hapi.hschnet.de/bddaw/3)
 
