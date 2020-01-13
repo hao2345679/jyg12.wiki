@@ -31,17 +31,17 @@
 
 
 
-### [新唐人高速入口](http://49658549x5cq.cve.contra-bit.com/bddaw/5)
+### [新唐人高速入口](http://496rf.cve.contra-bit.com/bddaw/5)
 
-### [大纪元高速入口](http://49658549x5cq.cve.contra-bit.com/bddaw/7)
+### [大纪元高速入口](http://496rf.cve.contra-bit.com/bddaw/7)
 
-### [明慧网高速入口](http://49658549x5cq.cve.contra-bit.com/bddaw/3)
+### [明慧网高速入口](http://496rf.cve.contra-bit.com/bddaw/3)
 
-### [退党网高速入口](http://49658549xc5q.cve.contra-bit.com/bddaw/8)
+### [退党网高速入口](http://496rf.cve.contra-bit.com/bddaw/8)
 
-### [法轮大法网高速入口](http://49658549xc5q.cve.contra-bit.com/bddaw/15)
+### [法轮大法网高速入口](http://496rf.cve.contra-bit.com/bddaw/15)
 
-### [美国之音网高速入口](http://49658549xc5q.cve.contra-bit.com/bddaw/18)
+### [美国之音网高速入口](http://496rf.cve.contra-bit.com/bddaw/18)
 
 
 
