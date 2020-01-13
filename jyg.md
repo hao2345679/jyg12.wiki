@@ -26,22 +26,22 @@
 
 
 
-### [动态网高速入口](http://49658549x5c.hapi.hschnet.de/bddaw/3552)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
+### [动态网高速入口](http://49658549x5cq.hapi.hschnet.de/bddaw/3552)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
 
 
 
 
-### [新唐人高速入口](http://49658549x5c.hapi.hschnet.de/bddaw/5)
+### [新唐人高速入口](http://49658549x5cq.hapi.hschnet.de/bddaw/5)
 
-### [大纪元高速入口](http://49658549x5c.hapi.hschnet.de/bddaw/7)
+### [大纪元高速入口](http://49658549x5cq.hapi.hschnet.de/bddaw/7)
 
-### [明慧网高速入口](http://49658549x5c.hapi.hschnet.de/bddaw/3)
+### [明慧网高速入口](http://49658549x5cq.hapi.hschnet.de/bddaw/3)
 
-### [退党网高速入口](http://49658549xc5.hapi.hschnet.de/bddaw/8)
+### [退党网高速入口](http://49658549xc5q.hapi.hschnet.de/bddaw/8)
 
-### [法轮大法网高速入口](http://49658549xc5.hapi.hschnet.de/bddaw/15)
+### [法轮大法网高速入口](http://49658549xc5q.hapi.hschnet.de/bddaw/15)
 
-### [美国之音网高速入口](http://49658549xc5.hapi.hschnet.de/bddaw/18)
+### [美国之音网高速入口](http://49658549xc5q.hapi.hschnet.de/bddaw/18)
 
 
 
