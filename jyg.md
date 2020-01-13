@@ -26,14 +26,14 @@
 
 
 
-### [动态网高速入口](http://c45.fun/gH0NqA)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
+### [动态网高速入口](http://49658549x5c.hapi.hschnet.de/bddaw/3552)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
 
 
 
 
-### [新唐人高速入口](http://t.cn/A6vh57vH)
+### [新唐人高速入口](http://49658549x5c.hapi.hschnet.de/bddaw/5)
 
-### [大纪元高速入口](http://t.cn/A6vh5a5U)
+### [大纪元高速入口](http://49658549x5c.hapi.hschnet.de/bddaw/7)
 
 ### [明慧网高速入口](http://49658549x5c.hapi.hschnet.de/bddaw/3)
 
