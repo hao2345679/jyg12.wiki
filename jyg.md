@@ -25,20 +25,20 @@
 
 
 
-### [动态网高速入口](http://496he.cve.contra-bit.com/bddaw/3552)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
+### [动态网高速入口](http://496he2.cve.contra-bit.com/bddaw/3552)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
 
 
-### [新唐人高速入口](http://496he.cve.contra-bit.com/bddaw/5)
+### [新唐人高速入口](http://496he2.cve.contra-bit.com/bddaw/5)
 
-### [大纪元高速入口](http://496he.cve.contra-bit.com/bddaw/7)
+### [大纪元高速入口](http://496he2.cve.contra-bit.com/bddaw/7)
 
-### [明慧网高速入口](http://496he.cve.contra-bit.com/bddaw/3)
+### [明慧网高速入口](http://496he2.cve.contra-bit.com/bddaw/3)
 
-### [退党网高速入口](http://496he.cve.contra-bit.com/bddaw/8)
+### [退党网高速入口](http://496he2.cve.contra-bit.com/bddaw/8)
 
-### [法轮大法网高速入口](http://496he.cve.contra-bit.com/bddaw/15)
+### [法轮大法网高速入口](http://496he2.cve.contra-bit.com/bddaw/15)
 
-### [美国之音网高速入口](http://496he.cve.contra-bit.com/bddaw/18)
+### [美国之音网高速入口](http://496he2.cve.contra-bit.com/bddaw/18)
 
 
 
