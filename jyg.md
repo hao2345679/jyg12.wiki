@@ -25,7 +25,7 @@
 
 
 
-### [动态网高速入口](http://496he2a.cve.contra-bit.com/bddaw/3552)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
+### [动态网高速入口](http://4cce.cve.contra-bit.com/c/bddaw/3552)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
 
 
 ### [新唐人高速入口](http://4cce.cve.contra-bit.com/c/bddaw/5)
