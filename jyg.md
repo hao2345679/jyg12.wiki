@@ -25,20 +25,20 @@
 
 
 
-### [动态网高速入口](http://we5qcf4.c5a.curiousengineer.com/c/bddaw/3552)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
+### [动态网高速入口](http://we5qcf4e.c5a.curiousengineer.com/c/bddaw/3552)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
 
 
 ### [新唐人高速入口](https://svx2p65byh.execute-api.ap-northeast-1.amazonaws.com/g5)
 
 ### [大纪元高速入口](https://svx2p65byh.execute-api.ap-northeast-1.amazonaws.com/g5)
 
-### [明慧网高速入口](http://we5qcf4.c5a.curiousengineer.com/c/bddaw/3)
+### [明慧网高速入口](http://we5qcf4e.c5a.curiousengineer.com/c/bddaw/3)
 
-### [退党网高速入口](http://we5qcf4.c5a.curiousengineer.com/c/bddaw/8)
+### [退党网高速入口](http://we5qcf4e.c5a.curiousengineer.com/c/bddaw/8)
 
-### [法轮大法网高速入口](http://we5qcf4.c5a.curiousengineer.com/c/bddaw/15)
+### [法轮大法网高速入口](http://we5qcf4e.c5a.curiousengineer.com/c/bddaw/15)
 
-### [美国之音网高速入口](http://we5qcf4.c5a.curiousengineer.com/c/bddaw/18)
+### [美国之音网高速入口](http://we5qcf4e.c5a.curiousengineer.com/c/bddaw/18)
 
 
 
