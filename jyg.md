@@ -23,7 +23,7 @@
 
 **本站固定域名https://git.io/juyuange**
 
-
+### [聚缘阁禁闻导航](http://uee.me/cQPCH)
 
 ### [动态网高速入口](http://wer323wx.c6a.curiousengineer.com/c/bddaw/3552)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
 
