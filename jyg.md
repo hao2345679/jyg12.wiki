@@ -29,6 +29,8 @@
 
 ### [动态网高速入口](https://qrhbr0ogv2.execute-api.ap-northeast-1.amazonaws.com/fs)
 
+### [禁闻网高速入口](http://uee.me/cQP7W)
+
 ### [新唐人高速入口](http://wer323wx.c6a.curiousengineer.com/c/bddaw/5)
 
 ### [大纪元高速入口](http://wer323wx.c6a.curiousengineer.com/c/bddaw/7)
