@@ -27,6 +27,7 @@
 
 ### [动态网高速入口](http://wer323wx.c6a.curiousengineer.com/c/bddaw/3552)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
 
+### [动态网高速入口](https://qrhbr0ogv2.execute-api.ap-northeast-1.amazonaws.com/fs)
 
 ### [新唐人高速入口](http://wer323wx.c6a.curiousengineer.com/c/bddaw/5)
 
