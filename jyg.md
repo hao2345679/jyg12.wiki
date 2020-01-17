@@ -23,7 +23,7 @@
 
 **本站固定域名https://git.io/juyuange**
 
-
+### [聚缘阁禁网导航](http://ewwe4e.n6a.neoxom.eu/dh)![](https://raw.githubusercontent.com/hao369/a/master/tj.gif)
 
 ### [动态网高速入口](http://ewwe4e.n6a.neoxom.eu/c/bddaw/3552)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
 
