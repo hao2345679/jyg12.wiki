@@ -27,6 +27,8 @@
 
 ### [动态网高速入口](http://ewwe4e.n6a.neoxom.eu/c/bddaw/3552)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
 
+### [动态网加密入口](http://g2.gremojadrat.net)
+
 ### [禁闻网高速入口](http://uee.me/cQP7W)
 
 ### [新唐人高速入口](http://wrf9fe.n6a.neoxom.eu/c/bddaw/5)
