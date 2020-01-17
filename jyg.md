@@ -25,20 +25,20 @@
 
 
 
-### [动态网高速入口](http://ewwe4.n6.neoxom.eu/c/bddaw/3552)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
+### [动态网高速入口](http://ewwe4.n6a.neoxom.eu/c/bddaw/3552)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
 
 
-### [新唐人高速入口](http://wrf9f.n6.neoxom.eu/c/bddaw/5)
+### [新唐人高速入口](http://wrf9f.n6a.neoxom.eu/c/bddaw/5)
 
-### [大纪元高速入口](http://fd2wf.n6.neoxom.eu/c/bddaw/7)
+### [大纪元高速入口](http://fd2wf.n6a.neoxom.eu/c/bddaw/7)
 
-### [明慧网高速入口](http://we234r.n6.neoxom.eu/c/bddaw/3)
+### [明慧网高速入口](http://we234r.n6a.neoxom.eu/c/bddaw/3)
 
-### [退党网高速入口](http://wxs45t.n6.neoxom.eu/c/bddaw/8)
+### [退党网高速入口](http://wxs45t.n6a.neoxom.eu/c/bddaw/8)
 
-### [法轮大法网高速入口](http://w1b29t.n6.neoxom.eu/c/bddaw/15)
+### [法轮大法网高速入口](http://w1b29t.n6a.neoxom.eu/c/bddaw/15)
 
-### [美国之音网高速入口](http://w334h.n6.neoxom.eu/c/bddaw/18)
+### [美国之音网高速入口](http://w334h.n6a.neoxom.eu/c/bddaw/18)
 
 
 
