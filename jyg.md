@@ -23,25 +23,25 @@
 
 **本站固定域名https://git.io/juyuange**
 
-### [聚缘阁禁网导航](http://ewwe4e.n6a.neoxom.eu/dh)![](https://raw.githubusercontent.com/hao369/a/master/tj.gif)
+### [聚缘阁禁网导航](http://eww3e4e.n6a.neoxom.eu/dh)![](https://raw.githubusercontent.com/hao369/a/master/tj.gif)
 
-### [动态网高速入口](http://ewwe4e.n6a.neoxom.eu/c/bddaw/3552)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
+### [动态网高速入口](http://ewwe34e.n6a.neoxom.eu/c/bddaw/3552)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
 
-### [动态网加密入口](http://g2.gremojadrat.net)
+
 
 ### [禁闻网高速入口](http://uee.me/cQP7W)
 
-### [新唐人高速入口](http://wrf9fe.n6a.neoxom.eu/c/bddaw/5)
+### [新唐人高速入口](http://wr3f9fe.n6a.neoxom.eu/c/bddaw/5)
 
-### [大纪元高速入口](http://fd2wfee.n6a.neoxom.eu/c/bddaw/7)
+### [大纪元高速入口](http://fd2wfe3e.n6a.neoxom.eu/c/bddaw/7)
 
-### [明慧网高速入口](http://we234re.n6a.neoxom.eu/c/bddaw/3)
+### [明慧网高速入口](http://we2343re.n6a.neoxom.eu/c/bddaw/3)
 
-### [退党网高速入口](http://wxs45te.n6a.neoxom.eu/c/bddaw/8)
+### [退党网高速入口](http://wxs45t3e.n6a.neoxom.eu/c/bddaw/8)
 
-### [法轮大法网高速入口](http://w1b2e9t.n6a.neoxom.eu/c/bddaw/15)
+### [法轮大法网高速入口](http://w1b2e9t3.n6a.neoxom.eu/c/bddaw/15)
 
-### [美国之音网高速入口](http://w33e4h.n6a.neoxom.eu/c/bddaw/18)
+### [美国之音网高速入口](http://w333e43h.n6a.neoxom.eu/c/bddaw/18)
 
 
 
