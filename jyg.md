@@ -23,7 +23,7 @@
 
 **本站固定域名https://git.io/juyuange**
 
-### [聚缘阁禁网导航](http://eww3e4e.rfa.rfc.tw/dh)![](https://raw.githubusercontent.com/hao369/a/master/tj.gif)
+### [聚缘阁禁网导航](http://eww3e4e.yu.yamthapa.com.np/dh)![](https://raw.githubusercontent.com/hao369/a/master/tj.gif)
 
 ### [动态网高速入口](http://ewwe34e.rfa.rfc.tw/c/bddaw/3552)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
 
@@ -31,17 +31,17 @@
 
 ### [禁闻网高速入口](http://uee.me/cQP7W)
 
-### [新唐人高速入口](http://wr3f9fe.rfa.rfc.tw/c/bddaw/5)
+### [新唐人高速入口](http://wr3f9fe.yu.yamthapa.com.np/c/bddaw/5)
 
-### [大纪元高速入口](http://fd2wfe3e.rfa.rfc.tw/c/bddaw/7)
+### [大纪元高速入口](http://fd2wfe3e.yu.yamthapa.com.np/c/bddaw/7)
 
-### [明慧网高速入口](http://we2343re.rfa.rfc.tw/c/bddaw/3)
+### [明慧网高速入口](http://we2343re.yu.yamthapa.com.np/c/bddaw/3)
 
-### [退党网高速入口](http://wxs45t3e.rfa.rfc.tw/c/bddaw/8)
+### [退党网高速入口](http://wxs45t3e.yu.yamthapa.com.np/c/bddaw/8)
 
-### [法轮大法网高速入口](http://w1b2e9t3.rfa.rfc.tw/c/bddaw/15)
+### [法轮大法网高速入口](http://w1b2e9t3.yu.yamthapa.com.np/c/bddaw/15)
 
-### [美国之音网高速入口](http://w333e43h.rfa.rfc.tw/c/bddaw/18)
+### [美国之音网高速入口](http://w333e43h.yu.yamthapa.com.np/c/bddaw/18)
 
 
 
