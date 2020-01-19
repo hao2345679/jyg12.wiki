@@ -29,7 +29,7 @@
 
 
 
-### [禁闻网高速入口](http://uee.me/cQP7W)
+### [禁闻网高速入口](http://iii75.cn/zDGQME)
 
 ### [新唐人高速入口](http://wr3f9fe.yu.yamthapa.com.np/c/bddaw/5)
 
