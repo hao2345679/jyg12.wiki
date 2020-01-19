@@ -23,27 +23,25 @@
 
 **本站固定域名https://git.io/juyuange**
 
-### [聚缘阁禁网导航](http://ew234e.yu.yamthapa.com.np/dh)![](https://raw.githubusercontent.com/hao369/a/master/tj.gif)
+### [聚缘阁禁网导航](http://343yesge.cd.cyberia.com.ar/dh)![](https://raw.githubusercontent.com/hao369/a/master/tj.gif)
 
-### [动态网高速入口](http://ew34r.yu.yamthapa.com.np/c/bddaw/3552)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
+### [动态网高速入口](http://3453ees.btg.barbervilleusa.com/c/2587/520)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
 
 
 
 ### [禁闻网高速入口](http://iii75.cn/zDGQME)
 
-### [新唐人高速入口](http://wr12e.yu.yamthapa.com.np/c/bddaw/5)
+### [新唐人高速入口](http://343e.btg.barbervilleusa.com/c/454232/5)
 
-### [大纪元高速入口](http://fd44r.yu.yamthapa.com.np/c/bddaw/7)
+### [大纪元高速入口](http://fg1wew.btg.barbervilleusa.com/c/454232/7)
 
-### [明慧网高速入口](http://we2eee.yu.yamthapa.com.np/c/bddaw/3)
+### [明慧网高速入口](http://3r7ew.btg.barbervilleusa.com/c/454232/3)
 
-### [退党网高速入口](http://wxveg.yu.yamthapa.com.np/c/bddaw/8)
+### [退党网高速入口](http://332e.cd.cyberia.com.ars/h/454232/8)
 
-### [法轮大法网高速入口](http://w1vg.yu.yamthapa.com.np/c/bddaw/15)
+### [法轮大法网高速入口](http://3467ew.btg.barbervilleusa.com/c/5232/15)
 
-### [美国之音网高速入口](http://w3vg.yu.yamthapa.com.np/c/bddaw/18)
-
-
+### [美国之音网高速入口](http://331ewy.btg.barbervilleusa.com/c/5232/18)
 
 
 
