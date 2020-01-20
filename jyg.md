@@ -23,27 +23,24 @@
 
 **本站固定域名https://git.io/juyuange**
 
-### [聚缘阁禁网导航](http://hao4.lu.lagimodiere.ca/dh)![](https://raw.githubusercontent.com/hao369/a/master/tj.gif)
 
-### [动态网高速入口](http://hao4.lu.lagimodiere.ca/c/2587/520)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
+### [聚缘阁禁网导航](http://hao3.g3.gameonpdx.com/dh)![](https://raw.githubusercontent.com/hao369/a/master/tj.gif)
 
-
-
-### [禁闻网高速入口](http://uee.me/cQVSN)
-
-### [新唐人高速入口](http://hao4.lu.lagimodiere.ca/c/454232/5)
-
-### [大纪元高速入口](http://hao4.lu.lagimodiere.ca/c/454232/7)
-
-### [明慧网高速入口](http://hao4.lu.lagimodiere.ca/c/454232/3)
-
-### [退党网高速入口](http://hao4.lu.lagimodiere.ca/h/454232/8)
-
-### [法轮大法网高速入口](http://hao4.lu.lagimodiere.ca/c/5232/15)
-
-### [美国之音网高速入口](http://hao4.lu.lagimodiere.ca/c/5232/18)
+### [动态网高速入口](http://hao3.g3.gameonpdx.com/h/2587/520)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
 
 
+
+### [新唐人高速入口](http://hao3.g3.gameonpdx.com/h/454232/5)
+
+### [大纪元高速入口](http://hao3.g3.gameonpdx.com/h/454232/7)
+
+### [明慧网高速入口](http://hao3.g3.gameonpdx.com/h/454232/3)
+
+### [退党网高速入口](http://hao3.g3.gameonpdx.com/h/454232/8)
+
+### [法轮大法网高速入口](http://hao3.g3.gameonpdx.com/h/5232/15)
+
+### [美国之音网高速入口](http://hao3.g3.gameonpdx.com/h/5232/18)
 
 
 ***
