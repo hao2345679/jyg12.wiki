@@ -23,25 +23,25 @@
 
 **本站固定域名https://git.io/juyuange**
 
-### [聚缘阁禁网导航](http://344443.cd.cyberia.com.ar/dh)![](https://raw.githubusercontent.com/hao369/a/master/tj.gif)
+### [聚缘阁禁网导航](http://hao4.lu.lagimodiere.ca/dh)![](https://raw.githubusercontent.com/hao369/a/master/tj.gif)
 
-### [动态网高速入口](http://345442.btg.barbervilleusa.com/c/2587/520)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
+### [动态网高速入口](http://hao4.lu.lagimodiere.ca/c/2587/520)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
 
 
 
 ### [禁闻网高速入口](http://uee.me/cQVSN)
 
-### [新唐人高速入口](http://343e44.btg.barbervilleusa.com/c/454232/5)
+### [新唐人高速入口](http://hao4.lu.lagimodiere.ca/c/454232/5)
 
-### [大纪元高速入口](http://fg1442.btg.barbervilleusa.com/c/454232/7)
+### [大纪元高速入口](http://hao4.lu.lagimodiere.ca/c/454232/7)
 
-### [明慧网高速入口](http://3r7ew44.btg.barbervilleusa.com/c/454232/3)
+### [明慧网高速入口](http://hao4.lu.lagimodiere.ca/c/454232/3)
 
-### [退党网高速入口](http://33244e.cd.cyberia.com.ars/h/454232/8)
+### [退党网高速入口](http://hao4.lu.lagimodiere.ca/h/454232/8)
 
-### [法轮大法网高速入口](http://346444.btg.barbervilleusa.com/c/5232/15)
+### [法轮大法网高速入口](http://hao4.lu.lagimodiere.ca/c/5232/15)
 
-### [美国之音网高速入口](http://33144.btg.barbervilleusa.com/c/5232/18)
+### [美国之音网高速入口](http://hao4.lu.lagimodiere.ca/c/5232/18)
 
 
 
