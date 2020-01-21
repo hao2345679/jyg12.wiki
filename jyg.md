@@ -26,21 +26,21 @@
 
 
 
-### [动态网高速入口](http://s23h.sharifdaily.ir/c/2587/520)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
+### [动态网高速入口](http://s23h.cb.cnwu.ca/c/2587/520)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
 
 ### [禁闻网高速入口](http://uee.me/cQXp4)
 
-### [新唐人高速入口](http://s23h.sharifdaily.ir/c/454232/5)
+### [新唐人高速入口](http://s23h.cb.cnwu.ca/c/abc/5)
 
-### [大纪元高速入口](http://s23h.sharifdaily.ir/c/454232/7)
+### [大纪元高速入口](http://s23h.cb.cnwu.ca/c/vbn/7)
 
-### [明慧网高速入口](http://s23h.sharifdaily.ir/c/454232/3)
+### [明慧网高速入口](http://s23h.cb.cnwu.ca/c/rty/3)
 
-### [退党网高速入口](http://s23h.sharifdaily.ir/c/454232/8)
+### [退党网高速入口](http://s23h.cb.cnwu.ca/c/u77/8)
 
-### [法轮大法网高速入口](http://s23h.sharifdaily.ir/c/5232/15)
+### [法轮大法网高速入口](http://s23h.cb.cnwu.ca/c/mju/15)
 
-### [美国之音网高速入口](http://s23h.sharifdaily.ir/c/5232/18)
+### [美国之音网高速入口](http://s23h.cb.cnwu.ca/c/nmj/18)
 
 
 ***
