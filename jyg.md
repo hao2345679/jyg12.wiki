@@ -27,7 +27,7 @@
 
 ### [动态网高速入口](http://s23ha.pas.prisma21.ch/c/2587/520)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
 
-
+### [禁闻网高速入口](https://lvfoxy9qf0.execute-api.ap-northeast-1.amazonaws.com/va)
 
 ### [新唐人高速入口](http://s23ha.pas.prisma21.ch/c/abc/5)
 
