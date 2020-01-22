@@ -23,7 +23,7 @@
 
 **本站固定域名https://git.io/juyuange**
 
-
+### [聚缘阁禁闻导航](http://s23ha.sas.stufftoddknows.com/dh/)![](https://raw.githubusercontent.com/hao369/a/master/tj.gif)
 
 ### [动态网高速入口](http://s23ha.sas.stufftoddknows.com/c/2587/520)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
 
