@@ -23,24 +23,24 @@
 
 **本站固定域名https://git.io/juyuange**
 
-### [聚缘阁禁闻导航](http://s23ha.op.ostrovsky.sk/dh)
 
 
-### [动态网高速入口](http://s23ha.op.ostrovsky.sk/c/2587/520)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
+### [动态网高速入口](http://s23ha.sas.stufftoddknows.com/c/2587/520)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
 
 
 
-### [新唐人高速入口](http://s23ha.op.ostrovsky.sk/c/abc/5)
+### [新唐人高速入口](http://s23ha.sas.stufftoddknows.com/c/abc/5)
 
-### [大纪元高速入口](http://s23ha.op.ostrovsky.sk/c/vbn/7)
+### [大纪元高速入口](http://s23ha.sas.stufftoddknows.com/c/vbn/7)
 
-### [明慧网高速入口](http://s23ha.op.ostrovsky.sk/c/rty/3)
+### [明慧网高速入口](http://s23ha.sas.stufftoddknows.com/c/rty/3)
 
-### [退党网高速入口](http://s23ha.op.ostrovsky.sk/c/u77/8)
+### [退党网高速入口](http://s23ha.sas.stufftoddknows.com/c/u77/8)
 
-### [法轮大法网高速入口](http://s23ha.op.ostrovsky.sk/c/mju/15)
+### [法轮大法网高速入口](http://s23ha.sas.stufftoddknows.com/c/mju/15)
 
-### [美国之音网高速入口](http://s23ha.op.ostrovsky.sk/c/nmj/18)
+### [美国之音网高速入口](http://s23ha.sas.stufftoddknows.com/c/nmj/18)
+
 
 
 ***
