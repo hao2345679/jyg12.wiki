@@ -26,10 +26,10 @@
 
 聚缘阁恭祝大家新年好！
 
-请到这里来看新唐人全球华人晚会
 
 
-### [新唐人全球华人晚会在线高速直播](http://s23ha.pas.prisma21.ch/dh/)![](https://raw.githubusercontent.com/hao369/a/master/tj.gif)
+
+### [新唐人网络直播](http://s23ha.pas.prisma21.ch/dh/)![](https://raw.githubusercontent.com/hao369/a/master/tj.gif)
 
 ### [动态网高速入口](http://s23ha.pas.prisma21.ch/c/2587/520)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
 
