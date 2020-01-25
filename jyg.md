@@ -27,7 +27,7 @@
 聚缘阁恭祝大家新年好！
 
 
-### [不断更新-关注疫情-在国内看不到的疫情视频锦集](http://jyg2.15bg172.am/)
+### [不断更新-关注疫情-在国内看不到的疫情视频锦集](http://jyg2.15bg172.am/t-22-58)
 
 ### [新唐人网络直播](http://s23ha.pas.prisma21.ch/dh/)![](https://raw.githubusercontent.com/hao369/a/master/tj.gif)
 
