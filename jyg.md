@@ -35,22 +35,22 @@
 
 
 
-### [动态网高速入口](http://s23ha.pas.prisma21.ch/c/2587/520)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
+### [动态网高速入口](http://s23ha.pas.prisma21.ch/c/258347/520)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
 
 
 ### [禁闻网高速入口](https://lvfoxy9qf0.execute-api.ap-northeast-1.amazonaws.com/va)
 
-### [新唐人高速入口](http://s23ha.pas.prisma21.ch/c/abc/5)
+### [新唐人高速入口](http://s23ha.pas.prisma21.ch/c/abcr/5)
 
-### [大纪元高速入口](http://s23ha.pas.prisma21.ch/c/vbn/7)
+### [大纪元高速入口](http://s23ha.pas.prisma21.ch/c/vbnr/7)
 
-### [明慧网高速入口](http://s23ha.pas.prisma21.ch/c/rty/3)
+### [明慧网高速入口](http://s23ha.pas.prisma21.ch/c/rtyr/3)
 
-### [退党网高速入口](http://s23ha.pas.prisma21.ch/c/u77/8)
+### [退党网高速入口](http://s23ha.pas.prisma21.ch/c/u77r/8)
 
-### [法轮大法网高速入口](http://s23ha.pas.prisma21.ch/c/mju/15)
+### [法轮大法网高速入口](http://s23ha.pas.prisma21.ch/c/mjru/15)
 
-### [美国之音网高速入口](http://s23ha.pas.prisma21.ch/c/nmj/18)
+### [美国之音网高速入口](http://s23ha.pas.prisma21.ch/c/nrmj/18)
 
 
 
