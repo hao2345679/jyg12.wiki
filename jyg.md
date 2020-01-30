@@ -33,7 +33,7 @@
 
 ### [新唐人网络直播](http://s23ha.pas.prisma21.ch/dh/)![](https://raw.githubusercontent.com/hao369/a/master/tj.gif)
 
-
+### [动态网加密入口](http://df3.rt5.rigdirt.com/65/jyg/2587)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
 
 ### [动态网高速入口](http://s23ha.pas.prisma21.ch/c/258347/520)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
 
