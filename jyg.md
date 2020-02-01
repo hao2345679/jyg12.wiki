@@ -29,6 +29,7 @@
 
 ### [武汉肺炎视频](http://w3.abc.26268888.com)
 
+### [聚缘阁禁闻导航](http://s23ha.pas.prisma21.ch/dh)
 
 
 ### [动态网加密入口](http://df3.rt5.rigdirt.com/65/jyg/2587)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
