@@ -27,11 +27,9 @@
 聚缘阁恭祝大家新年好！
 
 
-### [不断更新-关注疫情-在国内看不到的疫情视频锦集](http://w3.abc.26268888.com)
+### [武汉肺炎视频](http://w3.abc.26268888.com)
 
-### [自制镜像-聚缘阁禁闻导航代码下载](http://s23ha.pas.prisma21.ch/dh.zip)
 
-### [新唐人网络直播](http://s23ha.pas.prisma21.ch/dh/)![](https://raw.githubusercontent.com/hao369/a/master/tj.gif)
 
 ### [动态网加密入口](http://df3.rt5.rigdirt.com/65/jyg/2587)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
 
