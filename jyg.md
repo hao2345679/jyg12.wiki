@@ -29,7 +29,7 @@
 
 ### [武汉肺炎视频](http://w3.abc.26268888.com)
 
-### [聚缘阁禁闻导航](http://s23ha.pas.prisma21.ch/dh)
+### [聚缘阁禁闻导航](http://df3.rt5.rigdirt.com/dh)
 
 
 ### [动态网加密入口](http://df3.rt5.rigdirt.com/65/jyg/2587)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
@@ -39,17 +39,17 @@
 
 ### [禁闻网高速入口](https://lvfoxy9qf0.execute-api.ap-northeast-1.amazonaws.com/va)
 
-### [新唐人高速入口](http://s23ha.pas.prisma21.ch/c/abcr/5)
+### [新唐人高速入口](http://df3.rt5.rigdirt.com/c/abcr/5)
 
-### [大纪元高速入口](http://s23ha.pas.prisma21.ch/c/vbnr/7)
+### [大纪元高速入口](http://df3.rt5.rigdirt.com/c/vbnr/7)
 
-### [明慧网高速入口](http://s23ha.pas.prisma21.ch/c/rtyr/3)
+### [明慧网高速入口](http://df3.rt5.rigdirt.com/c/rtyr/3)
 
-### [退党网高速入口](http://s23ha.pas.prisma21.ch/c/u77r/8)
+### [退党网高速入口](http://df3.rt5.rigdirt.com/c/u77r/8)
 
-### [法轮大法网高速入口](http://s23ha.pas.prisma21.ch/c/mjru/15)
+### [法轮大法网高速入口](http://df3.rt5.rigdirt.com/c/mjru/15)
 
-### [美国之音网高速入口](http://s23ha.pas.prisma21.ch/c/nrmj/18)
+### [美国之音网高速入口](http://df3.rt5.rigdirt.com/c/nrmj/18)
 
 
 
