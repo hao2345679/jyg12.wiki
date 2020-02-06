@@ -34,22 +34,22 @@
 
 ### [动态网加密入口](http://df3.rt5.rigdirt.com/65/jyg/2587)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
 
-### [动态网高速入口](http://s23ha.pas.prisma21.ch/c/258347/520)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
+### [动态网高速入口](http://dpr.15bg172.am/d/2587/258347)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
 
 
 ### [禁闻网高速入口](https://lvfoxy9qf0.execute-api.ap-northeast-1.amazonaws.com/va)
 
-### [新唐人高速入口](http://df3.rt5.rigdirt.com/c/)
+### [新唐人高速入口](http://dpr.15bg172.am/d/2587/5)
 
-### [大纪元高速入口](http://df3.rt5.rigdirt.com/c/)
+### [大纪元高速入口](http://dpr.15bg172.am/d/2587/7)
 
-### [明慧网高速入口](http://df3.rt5.rigdirt.com/c/)
+### [明慧网高速入口](http://dpr.15bg172.am/d/2587/3)
 
-### [退党网高速入口](http://df3.rt5.rigdirt.com/c/)
+### [退党网高速入口](http://dpr.15bg172.am/d/2587/8)
 
-### [法轮大法网高速入口](http://df3.rt5.rigdirt.com/c/)
+### [法轮大法网高速入口](http://dpr.15bg172.am/d/2587/15)
 
-### [美国之音网高速入口](http://df3.rt5.rigdirt.com/c/)
+### [美国之音网高速入口](http://dpr.15bg172.am/d/2587/18)
 
 
 
