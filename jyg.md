@@ -40,17 +40,17 @@
 
 ### [禁闻网高速入口](https://lvfoxy9qf0.execute-api.ap-northeast-1.amazonaws.com/va)
 
-### [新唐人高速入口](http://df3.rt5.rigdirt.com/c/254/5)
+### [新唐人高速入口](http://df3.rt5.rigdirt.com/c/)
 
-### [大纪元高速入口](http://df3.rt5.rigdirt.com/c/254/7)
+### [大纪元高速入口](http://df3.rt5.rigdirt.com/c)
 
-### [明慧网高速入口](http://df3.rt5.rigdirt.com/c/254/3)
+### [明慧网高速入口](http://df3.rt5.rigdirt.com/c)
 
-### [退党网高速入口](http://df3.rt5.rigdirt.com/c/254/8)
+### [退党网高速入口](http://df3.rt5.rigdirt.com/c)
 
-### [法轮大法网高速入口](http://df3.rt5.rigdirt.com/c/254/15)
+### [法轮大法网高速入口](http://df3.rt5.rigdirt.com/c)
 
-### [美国之音网高速入口](http://df3.rt5.rigdirt.com/c/254/18)
+### [美国之音网高速入口](http://df3.rt5.rigdirt.com/c)
 
 
 
