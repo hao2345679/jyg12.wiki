@@ -21,7 +21,7 @@
 
 **轻松翻墙。从聚缘阁开始。。。**
 
-**本站固定域名https://git.io/juyuange**
+**本站固定域名https://git.io/juyuange9**
 
 
 
