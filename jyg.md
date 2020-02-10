@@ -33,7 +33,7 @@
 
 ### [动态网加密入口](https://h55a.15bg172.am/65/jyg/2587)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
 
-### [动态网高速入口](https://h55a.15bg172.am/c/254/7587)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
+### [动态网高速入口](https://h55a.15bg172.am/c)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
 
 
 ### [禁闻网高速入口](https://i9tqg0ey4g.execute-api.ap-northeast-1.amazonaws.com/de3)
