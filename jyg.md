@@ -30,27 +30,27 @@
 
 ### [默念法轮大法好，上天赐你平安福](http://w3.abc.26268888.com)
 
-### [聚缘阁禁闻导航](http://hao2369.15bg172.am/dh)
+### [聚缘阁禁闻导航](https://hao2369.15bg172.am/dh)
 
 
-### [动态网加密入口](http://hao2369.15bg172.am/65/jyg/2587)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
+### [动态网加密入口](https://hao2369.15bg172.am/65/jyg/2587)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
 
-### [动态网高速入口](http://hao2369.15bg172.am/c/254/7587)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
+### [动态网高速入口](https://hao2369.15bg172.am/c/254/7587)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
 
 
 ### [禁闻网高速入口](https://lvfoxy9qf0.execute-api.ap-northeast-1.amazonaws.com/va)
 
-### [新唐人高速入口](http://hao2369.15bg172.am/c/)
+### [新唐人高速入口](https://hao2369.15bg172.am/c/)
 
-### [大纪元高速入口](http://hao2369.15bg172.am/c)
+### [大纪元高速入口](https://hao2369.15bg172.am/c)
 
-### [明慧网高速入口](http://hao2369.15bg172.am/c)
+### [明慧网高速入口](https://hao2369.15bg172.am/c)
 
-### [退党网高速入口](http://hao2369.15bg172.am/c)
+### [退党网高速入口](https://hao2369.15bg172.am/c)
 
-### [法轮大法网高速入口](http://hao2369.15bg172.am/c)
+### [法轮大法网高速入口](https://hao2369.15bg172.am/c)
 
-### [美国之音网高速入口](http://hao2369.15bg172.am/c)
+### [美国之音网高速入口](https://hao2369.15bg172.am/c)
 
 
 
