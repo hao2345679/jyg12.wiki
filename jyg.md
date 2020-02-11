@@ -31,12 +31,11 @@
 ### [默念法轮大法好，上天赐你平安福](http://w3.abc.26268888.com)
 
 
-### [动态网加密入口](https://h55a.15bg172.am/65/jyg/2587)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
 
 ### [动态网高速入口](https://h55a.15bg172.am/c)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
 
 
-### [禁闻网高速入口](https://i9tqg0ey4g.execute-api.ap-northeast-1.amazonaws.com/de3)
+### [禁闻网高速入口](https://dwbcnc65n0.execute-api.ap-northeast-1.amazonaws.com/547)
 
 ### [新唐人高速入口](https://h55a.15bg172.am/c/)
 
