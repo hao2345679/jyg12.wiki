@@ -34,6 +34,7 @@
 
 ### [动态网高速入口](https://gaa3.jd4.fun/65/123/505)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
 
+### [聚缘阁禁闻导航](https://gaa3.jd4.fun/c/)
 
 ### [禁闻网高速入口](https://dwbcnc65n0.execute-api.ap-northeast-1.amazonaws.com/547)
 
