@@ -36,7 +36,7 @@
 
 ### [聚缘阁禁闻导航](http://gaa3a.pu.parkibo.com/c/)
 
-### [禁闻网高速入口](https://dwbcnc65n0.execute-api.ap-northeast-1.amazonaws.com/547)
+### [禁闻网高速入口](https://mhyurpgvvj.execute-api.ap-northeast-1.amazonaws.com/58)
 
 ### [新唐人高速入口](http://gaa3a.pu.parkibo.com/c/)
 
