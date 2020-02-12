@@ -32,23 +32,23 @@
 
 
 
-### [动态网高速入口](http://gad.pu.parkibo.com/c/)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
+### [动态网高速入口](http://gad.pu.parkibo.com/c/889/5455)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
 
-### [聚缘阁禁闻导航](http://gad.pu.parkibo.com/c/)
+### [聚缘阁禁闻导航](http://gad.pu.parkibo.com/dh/)
 
 ### [禁闻网高速入口](https://mhyurpgvvj.execute-api.ap-northeast-1.amazonaws.com/58)
 
-### [新唐人高速入口](http://gad.pu.parkibo.com/c/)
+### [新唐人高速入口](http://gad.pu.parkibo.com/c/889/5)
 
-### [大纪元高速入口](http://gad.pu.parkibo.com/c/)
+### [大纪元高速入口](http://gad.pu.parkibo.com/c/889/7)
 
-### [明慧网高速入口](http://gad.pu.parkibo.com/c/)
+### [明慧网高速入口](http://gad.pu.parkibo.com/c/889/3)
 
-### [退党网高速入口](http://gad.pu.parkibo.com/c/)
+### [退党网高速入口](http://gad.pu.parkibo.com/c/889/8)
 
-### [法轮大法网高速入口](http://gad.pu.parkibo.com/c/)
+### [法轮大法网高速入口](http://gad.pu.parkibo.com/c/889/15)
 
-### [美国之音网高速入口](http://gad.pu.parkibo.com/c/)
+### [美国之音网高速入口](http://gad.pu.parkibo.com/c/889/18)
 
 
 ***
