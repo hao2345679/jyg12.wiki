@@ -28,7 +28,7 @@
 
 
 
-### [默念法轮大法好，上天赐你平安福](https://vv2.fve75.xyz/jyg2)
+### [默念法轮大法好，上天赐你平安福](https://we1.fve75.xyz/jyg2)
 
 
 
@@ -36,7 +36,7 @@
 
 ### [聚缘阁禁闻导航](https://ju99.fve75.xyz/dh/)
 
-### [禁闻网高速入口](https://vv2.fve75.xyz/ban)
+### [禁闻网高速入口](https://we1.fve75.xyz/ban)
 
 ### [新唐人高速入口](https://ju99.fve75.xyz/c/)
 
