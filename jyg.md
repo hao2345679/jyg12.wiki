@@ -28,7 +28,7 @@
 
 
 
-### [默念法轮大法好，上天赐你平安福](http://vb1.htcumt.com/jyg2)
+### [默念法轮大法好，上天赐你平安福](https://vb1.htcumt.com/jyg2)
 
 
 
