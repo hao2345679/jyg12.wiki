@@ -32,23 +32,23 @@
 
 
 
-### [动态网高速入口](http://vb1.htcumt.com/c/ja/258)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
+### [动态网高速入口](https://vb1.htcumt.com/c/ja/258)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
 
-### [聚缘阁禁闻导航](http://vb1.htcumt.com/dh)
+### [聚缘阁禁闻导航](https://vb1.htcumt.com/dh)
 
-### [禁闻网高速入口](http://vb1.htcumt.com/ban)
+### [禁闻网高速入口](https://vb1.htcumt.com/ban)
 
-### [新唐人高速入口](http://vb1.htcumt.com/c/ja/5)
+### [新唐人高速入口](https://vb1.htcumt.com/c/ja/5)
 
-### [大纪元高速入口](http://vb1.htcumt.com/c/ja/7)
+### [大纪元高速入口](https://vb1.htcumt.com/c/ja/7)
 
-### [明慧网高速入口](http://vb1.htcumt.com/c/ja/3)
+### [明慧网高速入口](https://vb1.htcumt.com/c/ja/3)
 
-### [退党网高速入口](http://vb1.htcumt.com/c/ja/8)
+### [退党网高速入口](https://vb1.htcumt.com/c/ja/8)
 
-### [法轮大法网高速入口](http://vb1.htcumt.com/c/ja/15)
+### [法轮大法网高速入口](https://vb1.htcumt.com/c/ja/15)
 
-### [美国之音网高速入口](http://vb1.htcumt.com/c/ja/18)
+### [美国之音网高速入口](https://vb1.htcumt.com/c/ja/18)
 
 
 ***
