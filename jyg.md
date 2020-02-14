@@ -28,27 +28,27 @@
 
 
 
-### [默念法轮大法好，上天赐你平安福](http://we1.hab.highmaster.com.br/jyg2)
+### [默念法轮大法好，上天赐你平安福](http://234e.jd4.fun/jyg2)
 
 
 
-### [动态网高速入口](http://ju99w.hac.highmaster.com.br/c/ja/258)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
+### [动态网高速入口](http://234e.jd4.fun/c/ja/258)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
 
-### [聚缘阁禁闻导航](http://ju99h.hab.highmaster.com.br/dh)
+### [聚缘阁禁闻导航](http://234e.jd4.fun/dh)
 
-### [禁闻网高速入口](http://ju99q.hab.highmaster.com.br/ban)
+### [禁闻网高速入口](http://234e.jd4.fun/ban)
 
-### [新唐人高速入口](http://ju99w.hac.highmaster.com.br/c/ja/5)
+### [新唐人高速入口](http://234e.jd4.fun/c/ja/5)
 
-### [大纪元高速入口](http://ju99d.hab.highmaster.com.br/c/ja/7)
+### [大纪元高速入口](http://234e.jd4.fun/c/ja/7)
 
-### [明慧网高速入口](http://ju99f.hab.highmaster.com.br/c/ja/3)
+### [明慧网高速入口](http://234e.jd4.fun/c/ja/3)
 
-### [退党网高速入口](http://ju99e.hab.highmaster.com.br/c/ja/8)
+### [退党网高速入口](http://234e.jd4.fun/c/ja/8)
 
-### [法轮大法网高速入口](http://ju99b.hab.highmaster.com.br/c/ja/15)
+### [法轮大法网高速入口](http://234e.jd4.fun/c/ja/15)
 
-### [美国之音网高速入口](http://ju99a.hab.highmaster.com.br/c/ja/18)
+### [美国之音网高速入口](http://234e.jd4.fun/c/ja/18)
 
 
 ***
