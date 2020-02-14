@@ -28,27 +28,19 @@
 
 
 
-### [默念法轮大法好，上天赐你平安福](https://ga43.jd4.fun/jyg2)
+### [默念法轮大法好，上天赐你平安福](https://ku78.jd4.fun/jyg2)
 
 
 
-### [动态网高速入口](https://ga43.jd4.fun/c/ja/258)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
+### [动态网高速入口](https://ku78.jd4.fun/c/ja/258)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
 
-### [聚缘阁禁闻导航](https://ga43.jd4.fun/dh)
+### [聚缘阁禁闻导航](https://ku78.jd4.fun/dh)
 
-### [禁闻网高速入口](https://ga43.jd4.fun/ban)
+### [禁闻网高速入口](https://ku78.jd4.fun/ban)
 
-### [新唐人高速入口](https://ga43.jd4.fun/c/ja/5)
+### [新唐人高速入口](https://ku78.jd4.fun/c/ja/5)
 
-### [大纪元高速入口](https://ga43.jd4.fun/c/ja/7)
-
-### [明慧网高速入口](https://ga43.jd4.fun/c/ja/3)
-
-### [退党网高速入口](https://ga43.jd4.fun/c/ja/8)
-
-### [法轮大法网高速入口](https://ga43.jd4.fun/c/ja/15)
-
-### [美国之音网高速入口](https://ga43.jd4.fun/c/ja/18)
+### [大纪元高速入口](https://ku78.jd4.fun/c/ja/7)
 
 
 ***
