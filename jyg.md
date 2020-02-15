@@ -30,11 +30,11 @@
 
 ### [默念法轮大法好，上天赐你平安福](https://ku78.jd4.fun/jyg2)
 
-
+### [聚缘阁禁闻导航](https://ku78.jd4.fun/dh)
 
 ### [动态网高速入口](https://ku78.jd4.fun/c/ja/258)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
 
-### [聚缘阁禁闻导航](https://ku78.jd4.fun/dh)
+
 
 ### [禁闻网高速入口](https://ku78.jd4.fun/ban)
 
