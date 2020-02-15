@@ -28,7 +28,7 @@
 
 
 
-### [默念法轮大法好，上天赐你平安福](https://ku78.jd4.fun/jyg2)
+
 
 ### [聚缘阁禁闻导航](https://ku78.jd4.fun/dh)
 
@@ -41,6 +41,8 @@
 ### [新唐人高速入口](https://ku78.jd4.fun/c/ja/5)
 
 ### [大纪元高速入口](https://ku78.jd4.fun/c/ja/7)
+
+### [退党网高速入口](https://ku78.jd4.fun/c/ja/8)
 
 
 ***
