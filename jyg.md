@@ -32,7 +32,7 @@
 
 ### [聚缘阁禁闻导航](https://ku78.jd4.fun/dh)
 
-### [动态网高速入口](https://ku78.jd4.fun/c/)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
+### [动态网高速入口](https://ku78.jd4.fun/ssl/hao/547)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
 
 
 
