@@ -38,11 +38,11 @@
 
 ### [禁闻网高速入口](https://ku78.jd4.fun/ban)
 
-### [新唐人高速入口](https://ku78.jd4.fun/c/)
+### [新唐人高速入口](https://ku78.jd4.fun/ssl/hao/5)
 
-### [大纪元高速入口](https://ku78.jd4.fun/c/)
+### [大纪元高速入口](https://ku78.jd4.fun/ssl/hao/7)
 
-### [退党网高速入口](https://ku78.jd4.fun/c/)
+### [退党网高速入口](https://ku78.jd4.fun/ssl/hao/8)
 
 
 ***
