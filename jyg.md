@@ -30,9 +30,9 @@
 
 
 
-### [禁闻导航加密镜像](https://dh99.jd4.fun/d)
+### [禁闻导航加密站](https://dh99.jd4.fun/d)
 
-### [禁闻导航临时镜像](https://ku78.jd4.fun/dh)
+### [禁闻导航临时站](https://ku78.jd4.fun/dh)
 
 ### [动态网高速入口](https://ku78.jd4.fun/ssl/hao/547)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
 
