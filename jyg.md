@@ -32,18 +32,18 @@
 
 
 
-### [聚缘阁禁闻导航](https://fa4.fve75.club/dh)
+### [聚缘阁禁闻导航](https://hz.cllyu.cf/d)
 
 ### [动态网高速入口](https://ku78.jd4.fun/ssl/hao/547)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
 
 
-### [新唐人高速入口](https://htz.kuut.ga/c/525/5)
+### [新唐人高速入口](https://hz.cllyu.cf/c/525/5)
 
-### [大纪元高速入口](https://htz.kuut.ga/c/525/7)
+### [大纪元高速入口](https://hz.cllyu.cf/c/525/7)
 
-### [退党网高速入口](https://htz.kuut.ga/c/525/8)
+### [退党网高速入口](https://hz.cllyu.cf/c/525/8)
 
-### [禁闻网高速入口](https://htz.kuut.ga/ban)
+### [禁闻网高速入口](https://hz.cllyu.cf/ban)
 
 ***
 
