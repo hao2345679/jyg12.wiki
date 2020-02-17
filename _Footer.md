@@ -15,7 +15,7 @@
 
 ### 请来信索取长久网址
 
-### 联系聚缘阁：juyuange@gmail.com
+### juyuange@gmail.com
 
 ### 突破封锁、获取信息
 
