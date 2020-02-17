@@ -40,11 +40,11 @@
 
 ### [禁闻网高速入口](https://fa4.fve75.club/ban)
 
-### [新唐人高速入口](https://fa4.fve75.club/c/hao/5)
+### [新唐人高速入口](https://fa4.fve75.club/c/)
 
-### [大纪元高速入口](https://fa4.fve75.club/c/hao/7)
+### [大纪元高速入口](https://fa4.fve75.club/c/)
 
-### [退党网高速入口](https://fa4.fve75.club/c/hao/8)
+### [退党网高速入口](https://fa4.fve75.club/c/)
 
 
 ***
