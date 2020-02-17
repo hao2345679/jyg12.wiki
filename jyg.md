@@ -38,13 +38,13 @@
 
 
 
-### [禁闻网高速入口](https://fa4.fve75.club/ban)
+### [禁闻网高速入口](https://htz.kuut.ga/c/525/5)
 
-### [新唐人高速入口](https://fa4.fve75.club/c/)
+### [新唐人高速入口](https://htz.kuut.ga/c/525/5)
 
-### [大纪元高速入口](https://fa4.fve75.club/c/)
+### [大纪元高速入口](https://htz.kuut.ga/c/525/7)
 
-### [退党网高速入口](https://fa4.fve75.club/c/)
+### [退党网高速入口](https://htz.kuut.ga/c/525/8)
 
 
 ***
