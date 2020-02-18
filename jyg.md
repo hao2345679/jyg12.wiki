@@ -6,16 +6,16 @@
 
 
 
-### [动态网高速入口](https://et.tzaq3.cf/ssl/hao/547)
+### [动态网高速入口](https://ev.tzaq3.cf/ssl/hao/547)
 
 
-### [新唐人高速入口](https://ew.cllyu.cf/c/525/5)
+### [新唐人高速入口](https://ev.cllyu.cf/c/525/5)
 
-### [大纪元高速入口](https://ew.cllyu.cf/c/525/7)
+### [大纪元高速入口](https://ev.cllyu.cf/c/525/7)
 
-### [退党网高速入口](https://ew.cllyu.cf/c/525/8)
+### [退党网高速入口](https://ev.cllyu.cf/c/525/8)
 
-### [禁闻网高速入口](https://ew.cllyu.cf/ban)
+### [禁闻网高速入口](https://ev.cllyu.cf/ban)
 
 ***
 
