@@ -4,7 +4,7 @@
 
 网址正常，欢迎使用
 
-
+### [聚缘阁高速入口](https://jc.cllyu.cf/c/jyg2)
 
 ### [动态网高速入口](https://rg.tzaq3.cf/ssl/hao/547)
 
