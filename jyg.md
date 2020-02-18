@@ -6,16 +6,16 @@
 
 
 
-### [动态网高速入口](https://eg.tzaq3.cf/ssl/hao/547)
+### [动态网高速入口](https://rg.tzaq3.cf/ssl/hao/547)
 
 
-### [新唐人高速入口](https://ew.tzgga.ga/c/525/5)
+### [新唐人高速入口](https://er.tzgga.ga/c/525/5)
 
-### [大纪元高速入口](https://ew.tzgga.ga/c/525/7)
+### [大纪元高速入口](https://er.tzgga.ga/c/525/7)
 
-### [退党网高速入口](https://ew.tzgga.ga/c/525/8)
+### [退党网高速入口](https://er.tzgga.ga/c/525/8)
 
-### [禁闻网高速入口](https://ew.tzgga.ga/ban)
+### [禁闻网高速入口](https://er.tzgga.ga/ban)
 
 ***
 
