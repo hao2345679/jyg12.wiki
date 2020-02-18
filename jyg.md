@@ -4,7 +4,7 @@
 
 网址正常，欢迎使用
 
-### [聚缘阁禁闻导航](https://dc.yytu7.tk/dh)
+
 
 ### [动态网高速入口](https://ke.tzaq3.cf/ssl/hao/547)
 
