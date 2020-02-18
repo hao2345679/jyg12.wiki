@@ -4,18 +4,18 @@
 
 网址正常，欢迎使用
 
-### [聚缘阁禁闻导航](https://da.yytu7.tk/dh)
+### [聚缘阁禁闻导航](https://dc.yytu7.tk/dh)
 
-### [动态网高速入口](https://ku.tzaq3.cf/ssl/hao/547)
+### [动态网高速入口](https://ke.tzaq3.cf/ssl/hao/547)
 
 
-### [新唐人高速入口](https://er.cllyu.cf/c/525/5)
+### [新唐人高速入口](https://yr.cllyu.cf/c/525/5)
 
-### [大纪元高速入口](https://er.cllyu.cf/c/525/7)
+### [大纪元高速入口](https://yr.cllyu.cf/c/525/7)
 
-### [退党网高速入口](https://er.cllyu.cf/c/525/8)
+### [退党网高速入口](https://yr.cllyu.cf/c/525/8)
 
-### [禁闻网高速入口](https://er.cllyu.cf/ban)
+### [禁闻网高速入口](https://yr.cllyu.cf/ban)
 
 ***
 
