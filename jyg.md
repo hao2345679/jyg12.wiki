@@ -1,6 +1,6 @@
 ## 轻松翻墙 从聚缘阁开始
 
-
+[聚缘阁代理安卓版下载](https://gitlab.com/juyuange/2/-/raw/master/jyg.apk)
 
 网址正常，欢迎使用
 
