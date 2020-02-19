@@ -4,7 +4,7 @@
 
 网址正常，欢迎使用
 
-### [聚缘阁高速入口](https://fj.ee.b82ka.club/jyg2)
+### [聚缘阁高速入口](https://ee.b82ka.club/jyg2)
 
 ### [动态网高速入口](https://so.tzaq3.cf/ssl/hao/547)
 
