@@ -4,18 +4,18 @@
 
 网址正常，欢迎使用
 
-### [聚缘阁高速入口](https://fj.tzrt4.cf/jyg2)
+### [聚缘阁高速入口](https://fj.ee.b82ka.club/jyg2)
 
 ### [动态网高速入口](https://so.tzaq3.cf/ssl/hao/547)
 
 
-### [新唐人高速入口](https://io.tzrt4.cf/c/jyg/5)
+### [新唐人高速入口](https://io.b82ka.club/c/jyg/5)
 
-### [大纪元高速入口](https://oi.tzrt4.cf/c/jyg/7)
+### [大纪元高速入口](https://oi.b82ka.club/c/jyg/7)
 
-### [退党网高速入口](https://wi.tzrt4.cf/c/jyg/8)
+### [退党网高速入口](https://wi.b82ka.club/c/jyg/8)
 
-### [禁闻网高速入口](https://iq.tzrt4.cf/ban)
+### [禁闻网高速入口](https://iq.b82ka.club/ban)
 
 ***
 
