@@ -6,16 +6,16 @@
 
 ### [聚缘阁高速入口](https://pe.b82ka.club/jyg2)
 
-### [动态网高速入口](https://so.tzaq3.cf/ssl/hao/547)
+### [动态网高速入口](https://sy.tzaq3.cf/ssl/hao/547)
 
 
-### [新唐人高速入口](https://io.cllyu.cf/c/jyg/5)
+### [新唐人高速入口](https://yh.cllyu.cf/c/123/5)
 
-### [大纪元高速入口](https://oi.cllyu.cf/c/jyg/7)
+### [大纪元高速入口](https://yh.cllyu.cf/c/123/7)
 
-### [退党网高速入口](https://wi.cllyu.cf/c/jyg/8)
+### [退党网高速入口](https://yh.cllyu.cf/c/123/8)
 
-### [禁闻网高速入口](https://iq.cllyu.cf/ban)
+### [禁闻网高速入口](https://yh.cllyu.cf/ban)
 
 ***
 
