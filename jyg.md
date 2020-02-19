@@ -4,6 +4,9 @@
 
 网址正常，欢迎使用
 
+### [聚缘阁禁闻导航](https://pe.yytu7.tk/c/)
+
+
 ### [聚缘阁高速入口](https://pe.tzdd.tk/jyg2)
 
 ### [动态网高速入口](https://sy.tzaq3.cf/ssl/hao/547)
