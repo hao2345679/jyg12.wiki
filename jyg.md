@@ -9,13 +9,13 @@
 ### [动态网高速入口](https://sy.tzaq3.cf/ssl/hao/547)
 
 
-### [新唐人高速入口](https://asd1.tzvc.tk/c/123/5)
+### [新唐人高速入口](https://asd1.tzvc.tk/c/tca/5)
 
-### [大纪元高速入口](https://asd1.tzvc.tk/c/123/7)
+### [大纪元高速入口](https://asd1.tzvc.tk/c/tca/7)
 
-### [退党网高速入口](https://asd1.tzvc.tk/c/123/8)
+### [退党网高速入口](https://asd1.tzvc.tk/c/tca/8)
 
-### [禁闻网高速入口](https://yh.cllyu.cf/ban)
+### [禁闻网高速入口](https://hk.cllyu.cf/ban)
 
 ***
 
