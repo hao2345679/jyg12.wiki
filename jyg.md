@@ -15,7 +15,7 @@
 
 ### [退党网高速入口](https://as.tzvc.tk/c/tca/8)
 
-### [禁闻网高速入口](https://hk.tzvc.tk/ban)
+### [禁闻网高速入口](https://hk.tzvc.tk/ban/hao)
 
 ***
 
