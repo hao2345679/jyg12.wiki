@@ -4,7 +4,7 @@
 
 网址正常，欢迎使用
 
-### [聚缘阁禁闻导航](https://cd.tzbf.gq/d/?yahoo.com/tv)
+### [聚缘阁禁闻导航](https://yytu7.tk/c/?1223)
 
 
 ### [聚缘阁高速入口](https://vc.tzdd.tk/jyg2)
