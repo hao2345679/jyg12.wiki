@@ -4,21 +4,21 @@
 
 网址正常，欢迎使用
 
-### [聚缘阁禁闻导航](https://pe.yytu7.tk/c/)
+### [聚缘阁禁闻导航](https://pm.yytu7.tk/c/)
 
 
-### [聚缘阁高速入口](https://pe.tzdd.tk/jyg2)
+### [聚缘阁高速入口](https://vc.tzdd.tk/jyg2)
 
-### [动态网高速入口](https://sy.tzaq3.cf/ssl/hao/547)
+### [动态网高速入口](https://cd.tzaq3.cf/ssl/hao/547)
 
 
-### [新唐人高速入口](https://ee.tzvc.tk/c/tca/5)
+### [新唐人高速入口](https://cd.tzvc.tk/c/tca/5)
 
-### [大纪元高速入口](https://es.tzvc.tk/c/tca/7)
+### [大纪元高速入口](https://cd.tzvc.tk/c/tca/7)
 
-### [退党网高速入口](https://es.tzvc.tk/c/tca/8)
+### [退党网高速入口](https://cd.tzvc.tk/c/tca/8)
 
-### [禁闻网高速入口](https://hg.tzvc.tk/ban/hao)
+### [禁闻网高速入口](https://cd.tzvc.tk/ban/hao)
 
 ***
 
