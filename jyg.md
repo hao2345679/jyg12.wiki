@@ -8,16 +8,16 @@
 
 
 
-### [动态网高速入口](https://zr.tzaq3.cf/ssl/hao/547)
+### [动态网高速入口](https://zr.tzaq3.cf/ssl/5852214/3698)
 
 
-### [新唐人高速入口](https://zr.tzbf.gq/c/tca/5)
+### [新唐人高速入口](https://zr.tzbf.gq/c/opop/5)
 
-### [大纪元高速入口](https://zr.tzbf.gq/c/tca/7)
+### [大纪元高速入口](https://zr.tzbf.gq/c/iuyt/7)
 
-### [退党网高速入口](https://zr.tzbf.gq/c/tca/8)
+### [退党网高速入口](https://zr.tzbf.gq/c/nhgf/8)
 
-### [禁闻网高速入口](https://zr.tzbf.gq/ban/hao)
+### [禁闻网高速入口](https://zr.tzbf.gq/ban/haopo)
 
 ***
 
