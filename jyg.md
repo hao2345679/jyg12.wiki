@@ -8,7 +8,7 @@
 
 
 
-### [动态网高速入口](https://ko.tzgga.ga/c/257/471)
+### [动态网高速入口](https://ht.tzaq3.cf/c/?58784)
 
 
 ### [新唐人高速入口](https://ht.tzaq3.cf/c/?58784)
