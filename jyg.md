@@ -17,7 +17,7 @@
 
 ### [退党网高速入口](https://ht.tzaq3.cf/c/?58784)
 
-### [禁闻网高速入口](https://zr.tzbf.gq/ban/haopo)
+### [禁闻网高速入口](https://zr.tzbf.gq/ban)
 
 ***
 
