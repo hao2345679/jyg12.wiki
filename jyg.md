@@ -13,9 +13,9 @@
 
 ### [新唐人高速入口](http://fa.dkuuy.ga/2c/5847/5)
 
-### [大纪元高速入口](https://ht.tzaq3.cf/c/)
+### [大纪元高速入口](http://fa.dkuuy.ga/2c/5847/7)
 
-### [退党网高速入口](https://ht.tzaq3.cf/c/)
+### [退党网高速入口](http://fa.dkuuy.ga/2c/5847/8)
 
 ### [禁闻网高速入口](https://zr.tzbf.gq/ban)
 
