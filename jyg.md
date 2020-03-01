@@ -8,10 +8,10 @@
 
 
 
-### [动态网高速入口](https://ht.tzaq3.cf/c/)
+### [动态网高速入口](http://fa.dkuuy.ga/2c/5847/524)
 
 
-### [新唐人高速入口](http://fa.dkuuy.ga/2c/5847/524)
+### [新唐人高速入口](http://fa.dkuuy.ga/2c/5847/5)
 
 ### [大纪元高速入口](https://ht.tzaq3.cf/c/)
 
