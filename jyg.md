@@ -6,14 +6,14 @@
 
 
 
-
+### [聚缘阁禁闻导航](https://ea.tzaq3.cf/c)
 
 ### [动态网高速入口](https://ea.tzaq3.cf/c)
 
 
-### [新唐人高速入口](https://ea.tzaq3.cf/c)
+### [新唐人高速入口](http://fa.dkuuy.ga/2c/5847/5)
 
-### [大纪元高速入口](https://ea.tzaq3.cf/c)
+### [大纪元高速入口](http://fa.dkuuy.ga/2c/5847/7)
 
 ### [退党网高速入口](http://fa.dkuuy.ga/2c/5847/8)
 
