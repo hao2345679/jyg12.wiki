@@ -11,7 +11,7 @@
 ### [动态网高速入口](https://ht.tzaq3.cf/c/)
 
 
-### [新唐人高速入口](https://ht.tzaq3.cf/c/)
+### [新唐人高速入口](http://fa.dkuuy.ga/dh2)
 
 ### [大纪元高速入口](https://ht.tzaq3.cf/c/)
 
