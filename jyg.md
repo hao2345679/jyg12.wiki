@@ -9,14 +9,14 @@
 
 ### [聚缘阁禁闻导航](https://ea.tzaq3.cf/c)
 
-### [动态网高速入口](https://ea.tzaq3.cf/c)
+### [动态网高速入口](http://cs99a.jd4.fun/atucoewl/auyywsge/545678)
 
 
-### [新唐人高速入口](https://ea.tzaq3.cf/c)
+### [新唐人高速入口](http://cs99a.jd4.fun/atucoewl/ayuuewsge/5)
 
-### [大纪元高速入口](https://ea.tzaq3.cf/c)
+### [大纪元高速入口](http://cs99a.jd4.fun/atucoewl/ahuiosge/7)
 
-### [退党网高速入口](https://ea.tzaq3.cf/c)
+### [退党网高速入口](http://cs99a.jd4.fun/atucoewl/aheyuuge/8)
 
 ### [禁闻网高速入口](https://zr.tzbf.gq/ban)
 
