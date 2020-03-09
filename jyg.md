@@ -9,14 +9,14 @@
 
 ### [聚缘阁禁闻导航](https://eu.tzaq3.cf/c)
 
-### [动态网高速入口](https://vu.gelya.cf/-----https://123.tzma.ml/h/hha/563)
+### [动态网高速入口](https://vq.gelya.cf/-----https://123.tzma.ml/h/hao/563)
 
 
-### [新唐人高速入口](https://vu.gelya.cf/-----https://123.tzma.ml/h/hha/5)
+### [新唐人高速入口](https://vq.gelya.cf/-----https://123.tzma.ml/h/hap/5)
 
-### [大纪元高速入口](https://vu.gelya.cf/-----https://123.tzma.ml/h/hha/7)
+### [大纪元高速入口](https://vq.gelya.cf/-----https://123.tzma.ml/h/hao/7)
 
-### [退党网高速入口](https://vu.gelya.cf/-----https://123.tzma.ml/h/hha/8)
+### [退党网高速入口](https://vq.gelya.cf/-----https://123.tzma.ml/h/hao/8)
 
 ### [禁闻网高速入口](https://zu.tzbf.gq/ban)
 
