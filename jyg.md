@@ -7,18 +7,18 @@
 ### [法轮功纽约游行 传递救世良方【多图】](https://zr.tzbf.gq/jyg2)
 
 
-### [聚缘阁禁闻导航](https://ea.tzaq3.cf/c)
+### [聚缘阁禁闻导航](https://eu.tzaq3.cf/c)
 
-### [动态网高速入口](https://vb.gelya.cf/-----https://123.tzma.ml/h/hha/563)
+### [动态网高速入口](https://vu.gelya.cf/-----https://123.tzma.ml/h/hha/563)
 
 
-### [新唐人高速入口](https://vb.gelya.cf/-----https://123.tzma.ml/h/hha/5)
+### [新唐人高速入口](https://vu.gelya.cf/-----https://123.tzma.ml/h/hha/5)
 
-### [大纪元高速入口](https://vb.gelya.cf/-----https://123.tzma.ml/h/hha/7)
+### [大纪元高速入口](https://vu.gelya.cf/-----https://123.tzma.ml/h/hha/7)
 
-### [退党网高速入口](https://vb.gelya.cf/-----https://123.tzma.ml/h/hha/8)
+### [退党网高速入口](https://vu.gelya.cf/-----https://123.tzma.ml/h/hha/8)
 
-### [禁闻网高速入口](https://zr.tzbf.gq/ban)
+### [禁闻网高速入口](https://zu.tzbf.gq/ban)
 
 ***
 
@@ -37,6 +37,7 @@
 ### [安卓翻墙软件](https://git.io/afq)
 
 ### [全球禁闻聚合](https://github.com/gfw-breaker/banned-news1/blob/master/README.md)
+
 
 
 
