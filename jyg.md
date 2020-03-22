@@ -7,18 +7,18 @@
 ### [法轮功纽约游行 传递救世良方【多图】](https://zr.gooyt.gq/jyg2)
 
 
-### [聚缘阁禁闻导航](http://sss3.skywalker1980.de)
+### [聚缘阁禁闻导航](https://tt5.hre4s.ml)
 
-### [动态网高速入口](http://sss3.skywalker1980.de)
+### [动态网高速入口](https://tt5.hre4s.ml)
 
 
-### [新唐人高速入口](http://sss3.skywalker1980.de)
+### [新唐人高速入口](https://tt5.hre4s.ml)
 
-### [大纪元高速入口](http://sss3.skywalker1980.de)
+### [大纪元高速入口](https://tt5.hre4s.ml)
 
-### [退党网高速入口](http://sss3.skywalker1980.de)
+### [退党网高速入口](https://tt5.hre4s.ml)
 
-### [禁闻网高速入口](http://sss3.skywalker1980.de)
+### [禁闻网高速入口](https://tt5.hre4s.ml)
 
 ***
 
