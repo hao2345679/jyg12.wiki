@@ -9,7 +9,7 @@
 
 ### [聚缘阁禁闻导航](https://tt5.hre4s.ml)
 
-### [动态网高速入口](https://tt5.hre4s.ml)
+### [动态网高速入口](https://605.fjte4.tk/2587/288)
 
 
 ### [新唐人高速入口](https://tt5.hre4s.ml)
