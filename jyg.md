@@ -9,14 +9,14 @@
 
 ### [聚缘阁禁闻导航](https://tt5.hre4s.ml)
 
-### [动态网高速入口](https://605.fjte4.tk/2587/288)
+### [动态网高速入口](https://rr.jfrre.cf/-----https://605.fjte4.tk/2587/288)
 
 
-### [新唐人高速入口](https://605.fjte4.tk/2587/5)
+### [新唐人高速入口](https://rr.jfrre.cf/-----https://605.fjte4.tk/2587/5)
 
-### [大纪元高速入口](https://605.fjte4.tk/2587/7)
+### [大纪元高速入口](https://rr.jfrre.cf/-----https://605.fjte4.tk/2587/7)
 
-### [退党网高速入口](https://605.fjte4.tk/2587/8)
+### [退党网高速入口](https://rr.jfrre.cf/-----https://605.fjte4.tk/2587/8)
 
 ### [禁闻网高速入口](https://ju7.dfae3.ml/ban)
 
