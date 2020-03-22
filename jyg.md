@@ -9,10 +9,10 @@
 
 ### [聚缘阁禁闻导航](https://tt5.hre4s.ml)
 
-### [动态网高速入口](https://tt5.hre4s.ml)
+### [动态网高速入口](https://haoc.gkyt56.ga/c/haoa/5667)
 
 
-### [新唐人高速入口](https://tt5.hre4s.ml)
+### [新唐人高速入口](https://haoc.gkyt56.ga/c/haoa/5)
 
 ### [大纪元高速入口](https://tt5.hre4s.ml)
 
