@@ -18,7 +18,7 @@
 
 ### [退党网高速入口](https://tt5.hre4s.ml)
 
-### [禁闻网高速入口](https://ju7.dfae3.ml/ban)
+### [禁闻网高速入口]( https://github.com/fqnews/bnews   )
 
 ***
 
