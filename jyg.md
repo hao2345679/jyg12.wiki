@@ -7,16 +7,16 @@
 ### [法轮功纽约游行 传递救世良方【多图】](https://ju7.dfae3.ml/jyg2)
 
 
-### [聚缘阁禁闻导航](https://tt5.hre4s.ml)
+### [聚缘阁禁闻导航](http://x.co/3824)
 
-### [动态网高速入口](https://tt5.hre4s.ml)
+### [动态网高速入口](http://x.co/3824)
 
 
-### [新唐人高速入口](https://tt5.hre4s.ml)
+### [新唐人高速入口](http://x.co/3824)
 
-### [大纪元高速入口](https://tt5.hre4s.ml)
+### [大纪元高速入口](http://x.co/3824)
 
-### [退党网高速入口](https://tt5.hre4s.ml)
+### [退党网高速入口](http://x.co/3824)
 
 ### [禁闻网高速入口]( https://github.com/fqnews/bnews   )
 
