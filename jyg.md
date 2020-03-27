@@ -8,16 +8,16 @@
 
 
 
-### [聚缘阁禁闻导航](https://rt.tuhgs.ga/ccc/hao/585888)
+### [聚缘阁禁闻导航](http://vc.crgeek.net/ccc/hao/5)
 
 ### [动态网加密入口](https://rt.tuhgs.ga/ccc/hao/585888)
 
 
-### [新唐人高速入口](https://rt.tuhgs.ga/ccc/hao/5)
+### [新唐人高速入口](http://vc.crgeek.net/ccc/hao/5)
 
-### [大纪元高速入口](https://rt.tuhgs.ga/ccc/hao/7)
+### [大纪元高速入口](http://vc.crgeek.net/ccc/hao/7)
 
-### [退党网高速入口](https://rt.tuhgs.ga/ccc/hao/8)
+### [退党网高速入口](http://vc.crgeek.net/ccc/hao/8)
 
 ### [禁闻网高速入口]( https://github.com/fqnews/bnews   )
 
