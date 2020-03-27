@@ -8,16 +8,16 @@
 
 
 
-### [聚缘阁禁闻导航](https://22e.dfae3.cf/c)
+### [聚缘阁禁闻导航](https://a3.hsre47.cf/c/?5667)
 
-### [动态网加密入口](https://22e.dfae3.cf/c)
+### [动态网加密入口](https://a3.hsre47.cf/c/?5667)
 
 
-### [新唐人高速入口](https://22e.dfae3.cf/c)
+### [新唐人高速入口](https://a3.hsre47.cf/c/?5667)
 
-### [大纪元高速入口](https://22e.dfae3.cf/c)
+### [大纪元高速入口](https://a3.hsre47.cf/c/?5667)
 
-### [退党网高速入口](https://22e.dfae3.cf/c)
+### [退党网高速入口](https://a3.hsre47.cf/c/?5667)
 
 ### [禁闻网高速入口]( https://github.com/fqnews/bnews   )
 
