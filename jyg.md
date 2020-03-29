@@ -10,7 +10,7 @@
 
 ### [聚缘阁禁闻导航](http://vc.crgeek.net/ccc/hao/5)
 
-### [动态网加密入口](https://rt.tuhgs.ga/ccc/hao/585888)
+### [动态网加密入口](http://vc.crgeek.net/ccc/hao/585888)
 
 
 ### [新唐人高速入口](http://vc.crgeek.net/ccc/hao/5)
