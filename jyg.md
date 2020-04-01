@@ -8,7 +8,7 @@
 
 
 
-### [聚缘阁禁闻导航](http://vc.crgeek.net/ccc/hao/5)
+### [聚缘阁禁闻导航](https://dh99.csewe.ga/h)
 
 ### [动态网加密入口](https://t5.herdg.ga/ccc/hao/585888)
 
