@@ -4,20 +4,20 @@
 
 网址正常，欢迎使用
 
-### [法轮功纽约游行 传递救世良方【多图】](https://cc3.dfae3.tk/c/?25588)
+### [法轮功纽约游行 传递救世良方【多图】](https://t5.herdg.ga/ccc/rrre/57547)
 
 
 
 ### [聚缘阁禁闻导航](http://vc.crgeek.net/ccc/hao/5)
 
-### [动态网加密入口](http://vc.crgeek.net/ccc/hao/585888)
+### [动态网加密入口](https://t5.herdg.ga/ccc/hao/585888)
 
 
-### [新唐人高速入口](http://vc.crgeek.net/ccc/hao/5)
+### [新唐人高速入口](https://t5.herdg.ga/ccc/hao/5)
 
-### [大纪元高速入口](http://vc.crgeek.net/ccc/hao/7)
+### [大纪元高速入口](https://t5.herdg.ga/ccc/hao/7)
 
-### [退党网高速入口](http://vc.crgeek.net/ccc/hao/8)
+### [退党网高速入口](https://t5.herdg.ga/ccc/hao/8)
 
 ### [禁闻网高速入口]( https://github.com/fqnews/bnews   )
 
