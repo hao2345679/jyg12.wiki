@@ -4,20 +4,20 @@
 
 网址正常，欢迎使用
 
-### [法轮功纽约游行 传递救世良方【多图】](https://bb6.saert.cf/jyg2)
+### [法轮功纽约游行 传递救世良方【多图】](https://uu2.hsre47.cf/jyg2)
 
 
 
 ### [聚缘阁禁闻导航](https://cc2.hsre47.cf/c)
 
-### [动态网加密入口](https://ss1.bssds.tk/ccc/hao/585888)
+### [动态网加密入口](https://uu2.hsre47.cf/ccc/hao/585888)
 
 
-### [新唐人高速入口](https://ss1.bssds.tk/ccc/hao/5)
+### [新唐人高速入口](https://uu2.hsre47.cf/ccc/hao/5)
 
-### [大纪元高速入口](https://ss1.bssds.tk/ccc/hao/7)
+### [大纪元高速入口](https://uu2.hsre47.cf/ccc/hao/7)
 
-### [退党网高速入口](https://ss1.bssds.tk/ccc/hao/8)
+### [退党网高速入口](https://uu2.hsre47.cf/ccc/hao/8)
 
 ### [禁闻网高速入口]( https://github.com/fqnews/bnews   )
 
