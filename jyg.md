@@ -8,7 +8,7 @@
 
 
 
-### [聚缘阁禁闻导航](https://dh99.csewe.ga/h)
+### [聚缘阁禁闻导航](https://cc2.hsre47.cf/c)
 
 ### [动态网加密入口](https://ss1.bssds.tk/ccc/hao/585888)
 
