@@ -8,7 +8,7 @@
 
 
 
-### [聚缘阁禁闻导航](https://cc1.cdde3.ga/c)
+### [聚缘阁禁闻导航](https://vz1.ddety.ml/c)
 
 ### [动态网加密入口](https://a1.gddrry.gq/ccc/hao/585888)
 
