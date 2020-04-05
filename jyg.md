@@ -15,7 +15,7 @@
 
 ### [新唐人高速入口](https://uu2.hsre47.cf/ccc/hao/5)
 
-### [大纪元高速入口](https://uu2.hsre47.cf/ccc/hao/7)
+### [大纪元高速入口](https://t1.zawe4.ml/ccc/hao/7)
 
 ### [退党网高速入口](https://uu2.hsre47.cf/ccc/hao/8)
 
