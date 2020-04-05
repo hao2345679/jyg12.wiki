@@ -4,11 +4,11 @@
 
 网址正常，欢迎使用
 
-### [法轮功纽约游行 传递救世良方【多图】](https://zx1.byrrw.ga/jyg2)
+### [法轮功纽约游行 传递救世良方【多图】](https://a1.gddrry.gq/jyg2)
 
 
 
-### [聚缘阁禁闻导航](https://vz1.ddety.ml/c)
+### [聚缘阁禁闻导航](https://zx1.byrrw.ga/c)
 
 ### [动态网加密入口](https://a1.gddrry.gq/ccc/hao/585888)
 
