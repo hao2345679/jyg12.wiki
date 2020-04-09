@@ -11,7 +11,7 @@
 
 ### [聚缘阁禁闻导航](https://ga1.8etg.ga/c)
 
-### [动态网加密入口](https://a1.gddrry.gq/ccc/hao/585888)
+### [动态网加密入口](https://df.asaet.ml/)
 
 
 ### [新唐人高速入口](https://a1.gddrry.gq/ccc/hao/5)
