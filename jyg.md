@@ -8,7 +8,7 @@
 
 
 
-### [聚缘阁禁闻导航](https://s2.erwcd.ga/c)
+### [聚缘阁禁闻导航](https://ga1.8etg.ga/c)
 
 ### [动态网加密入口](https://a1.gddrry.gq/ccc/hao/585888)
 
