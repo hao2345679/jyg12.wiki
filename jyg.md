@@ -14,7 +14,7 @@
 ### [动态网加密入口](https://df.asaet.ml/)
 
 
-### [新唐人高速入口](https://a1.gddrry.gq/ccc/hao/5)
+### [新唐人高速入口](https://j1.rr434.gq/)
 
 ### [大纪元高速入口](https://a1.gddrry.gq/ccc/hao/7)
 
