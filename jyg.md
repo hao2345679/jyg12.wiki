@@ -7,7 +7,7 @@
 ### [法轮功纽约游行 传递救世良方【多图】](https://a1.gddrry.gq/jyg2)
 
 
-### [聚缘阁高速入口](https://df.asaet.ml/)
+
 
 ### [聚缘阁禁闻导航](https://ga1.8etg.ga/c)
 
