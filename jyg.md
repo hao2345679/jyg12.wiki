@@ -11,10 +11,10 @@
 
 ### [聚缘阁禁闻导航](https://ga1.8etg.ga/c)
 
-### [动态网加密入口](https://dtw1.dfae3.ml)
+### [动态网加密入口](https://a1.gddrry.gq/ccc/hao/8434)
 
 
-### [新唐人高速入口](https://j1.rr434.gq/)
+### [新唐人高速入口](https://a1.gddrry.gq/ccc/hao/5)
 
 ### [大纪元高速入口](https://a1.gddrry.gq/ccc/hao/7)
 
