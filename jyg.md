@@ -8,6 +8,9 @@
 
 ### [动态网高速入口](https://x.co/3824)
 
+
+### [聚缘阁高速入口](https://x.co/2244)
+
 ### [聚缘阁禁闻导航](https://ga2.8etg.ga/c)
 
 ### [动态网加密入口](https://a1.gddrry.gq/ccc/hao/8434)
