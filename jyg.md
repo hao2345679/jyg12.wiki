@@ -17,14 +17,14 @@
 
 ### [聚缘阁禁闻导航](https://tz.yytu7.tk/dh)
 
-### [动态网加密入口](https://df2.jhfth.ml/6/458/888)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
+### [动态网加密入口](https://df2.jhfth.ml/ccc/458/888)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
 
 
-### [新唐人高速入口](https://df2.jhfth.ml/6/458/5)
+### [新唐人高速入口](https://df2.jhfth.ml/ccc/458/5)
 
-### [大纪元高速入口](https://df2.jhfth.ml/6/458/7)
+### [大纪元高速入口](https://df2.jhfth.ml/ccc/458/7)
 
-### [退党网高速入口](https://df2.jhfth.ml/6/458/8)
+### [退党网高速入口](https://df2.jhfth.ml/ccc/458/8)
 
 ### [禁闻网高速入口](https://df2.jhfth.ml/ban)
 
