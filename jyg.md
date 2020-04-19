@@ -21,7 +21,7 @@
 ### [动态网加密入口](https://weibo.ws/JHSnQX)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
 
 
-### [新唐人高速入口](https://df2.jhfth.ml/ccc/458/5)
+### [新唐人高速入口](https://weibo.ws/kzHPGv)
 
 ### [大纪元高速入口](https://df2.jhfth.ml/ccc/458/7)
 
