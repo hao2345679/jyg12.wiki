@@ -18,14 +18,14 @@
 
 ### [聚缘阁禁闻导航](https://weibo.ws/cfBmpb)
 
-### [动态网加密入口](https://jp1.tgg5.ml/j1/aaiop/u1544g)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
+### [动态网加密入口](https://ku4.aeetu.tk/j1/aaiop/y1574g)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
 
 
-### [新唐人高速入口](https://jp1.tgg5.ml/j1/aay/r5u)
+### [新唐人高速入口](https://ku4.aeetu.tk/j1/gry/g5u)
 
-### [大纪元高速入口](https://jp1.tgg5.ml/j1/ara/r7u/)
+### [大纪元高速入口](https://ku4.aeetu.tk/j1/ars/q7u/)
 
-### [退党网高速入口](https://jp1.tgg5.ml/j1/ara/o8u)
+### [退党网高速入口](https://ku4.aeetu.tk/j1/ssa/q8u)
 
 ### [禁闻网高速入口](https://df2.jhfth.ml/ban)
 
