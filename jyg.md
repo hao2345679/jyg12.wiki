@@ -21,9 +21,11 @@
 ### [动态网加密入口](https://2a.1retw.tk/j1/aaiop/z1566774c)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
 
 
-### [新唐人高速入口](https://2a.1retw.tk/j1/aqy/z5u)
+### [新唐人高速入口](https://2a.1retw.tk/j1/aqy/b5u)
 
-### [大纪元高速入口](https://2a.1retw.tk/j1/acv/z7u/)
+### [大纪元高速入口](https://2a.1retw.tk/j1/acv/l7u/)
+
+### [明慧网高速入口](https://2a.1retw.tk/j1/acv/j3u/)
 
 ### [退党网高速入口](https://2a.1retw.tk/j1/tya/z8u)
 
