@@ -18,16 +18,16 @@
 
 ### [聚缘阁禁闻导航](https://2a.1retw.tk/d2/?447)
 
-### [动态网加密入口](https://2a.1retw.tk/j1/aaiop/z1566774c)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
+### [动态网加密入口](https://54.tggaee.tk/j1/aaiop/z1566774c)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
 
 
-### [新唐人高速入口](https://2a.1retw.tk/j1/aqy/b5u)
+### [新唐人高速入口](https://54.tggaee.tk/j1/nnf/r5u)
 
-### [大纪元高速入口](https://2a.1retw.tk/j1/acv/l7u/)
+### [大纪元高速入口](https://54.tggaee.tk/j1/nng/l7u/)
 
-### [明慧网高速入口](https://2a.1retw.tk/j1/acv/j3u/)
+### [明慧网高速入口](https://54.tggaee.tk/j1/aff/r3u/)
 
-### [退党网高速入口](https://2a.1retw.tk/j1/tya/z8u)
+### [退党网高速入口](https://54.tggaee.tk/j1/tff/r8u)
 
 ### [禁闻网高速入口](https://er1.taaw7.ga/ban)
 
