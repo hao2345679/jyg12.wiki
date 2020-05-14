@@ -29,7 +29,7 @@
 
 ### [退党网高速入口](https://er1.tgg2.ga/j1/tff/r8u)
 
-### [禁闻网高速入口](https://er1.taaw7.ga/ban)
+### [禁闻网高速入口](https://vc2.taaw6.cf/ban)
 
 
 ***
