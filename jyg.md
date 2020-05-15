@@ -18,7 +18,7 @@
 
 ### [聚缘阁禁闻导航](https://as1.tggaee.tk/d2/?447)
 
-### [动态网加密入口](https://as1.tggaee.tk/j1/jju/z154674c)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
+### [动态网加密入口](https://211a.tgg1.ml/j1/jju/z154674c)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
 
 
 ### [新唐人高速入口](https://as1.tggaee.tk/j1/hyy/a5u)
