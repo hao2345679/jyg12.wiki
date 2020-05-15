@@ -16,18 +16,18 @@
 ### [法轮功对中国社会的贡献](https://vc2.taaw6.cf/jyg2)
 
 
-### [聚缘阁禁闻导航](https://as1.tggaee.tk/d2/?447)
+### [聚缘阁禁闻导航](https://er1.tgg2.ga/d2/?447)
 
-### [动态网加密入口](https://211a.tgg1.ml/j1/jju/z154674c)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
+### [动态网加密入口](https://er1.tgg2.ga/j1/jju/z1556474c)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
 
 
-### [新唐人高速入口](https://as1.tggaee.tk/j1/hyy/a5u)
+### [新唐人高速入口](https://er1.tgg2.ga/j1/hyy/r5r)
 
-### [大纪元高速入口](https://as1.tggaee.tk/j1/yyh/g7u/)
+### [大纪元高速入口](https://er1.tgg2.ga/j1/yyh/r7r/)
 
-### [明慧网高速入口](https://as1.tggaee.tk/j1/hhu/r3u/)
+### [明慧网高速入口](https://er1.tgg2.ga/j1/hhu/u3u/)
 
-### [退党网高速入口](https://as1.tggaee.tk/j1/aaq/r8k)
+### [退党网高速入口](https://er1.tgg2.ga/j1/aaq/u8k)
 
 ### [禁闻网高速入口](https://vc2.taaw6.cf/ban)
 
