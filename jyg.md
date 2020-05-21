@@ -13,7 +13,7 @@
 
 一键点击 轻松翻墙
 
-### [法轮功对中国社会的贡献](https://cdn.rawgit.org/vc2.taaw6.cf/jyg2)
+### [聚缘阁高速入口](https://cdn.rawgit.org/vc2.taaw6.cf/jyg2)
 
 
 ### [聚缘阁禁闻导航](https://zx88.teewo3.tk/d2/?447)
