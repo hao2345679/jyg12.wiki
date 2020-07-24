@@ -22,7 +22,7 @@
 
 ### [动态网加密入口](https://is.gd/Qaq3Eu)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
 
-### [新唐人高速入口](https://ed1.jftrtr.ml/juyuange9/hgre/e5b)
+### [新唐人高速入口](https://is.gd/3bbaJP)
 
 ### [大纪元高速入口](https://ed1.jftrtr.ml/juyuange9/mnvfe/e7b)
 
