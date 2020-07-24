@@ -20,6 +20,7 @@
 
 ### [动态网加密入口](https://ed1.jftrtr.ml/juyuange9/mubt/b7452g)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
 
+### [动态网加密入口](https://is.gd/Qaq3Eu)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
 
 ### [新唐人高速入口](https://ed1.jftrtr.ml/juyuange9/hgre/e5b)
 
