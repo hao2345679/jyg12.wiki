@@ -24,11 +24,11 @@
 
 ### [新唐人高速入口](https://is.gd/3bbaJP)
 
-### [大纪元高速入口](https://ed1.jftrtr.ml/juyuange9/mnvfe/e7b)
+### [大纪元高速入口](https://is.gd/4lPKt7)
 
-### [明慧网高速入口](https://ed1.jftrtr.ml/juyuange9/ggt/b3w)
+### [明慧网高速入口](https://is.gd/tOVWbe)
 
-### [退党网高速入口](https://ed1.jftrtr.ml/juyuange9/wweeh/b8w)
+### [退党网高速入口](https://is.gd/tyMcX2)
 
 ### [禁闻网高速入口](https://fd4.tgg2.ga/ban)
 
