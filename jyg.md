@@ -18,7 +18,7 @@
 
 ### [聚缘阁禁闻导航](https://zx88.teewo3.tk/d2/?447)
 
-### [动态网加密入口](https://ed1.jftrtr.ml/juyuange9/mubt/b7452g)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
+### [动态网加密入口](http://jyg.taaw4.gq/faew/e33r)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
 
 ### [动态网加密入口](https://is.gd/Qaq3Eu)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
 
