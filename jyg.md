@@ -13,18 +13,18 @@
 
 一键点击 轻松翻墙
 
-### [聚缘阁高速入口](https://fd4.tgg2.ga/jyg2)
+### [聚缘阁高速入口](https://gitlab.com/juyuange/2/-/wikis/home)
 
 
 ### [动态网加密入口](https://gitlab.com/juyuange/2/-/wikis/home)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
 
 ### [新唐人高速入口](https://gitlab.com/juyuange/2/-/wikis/home)
 
-### [大纪元高速入口](https://is.gd/xBaEfB)
+### [大纪元高速入口](https://gitlab.com/juyuange/2/-/wikis/home)
 
-### [明慧网高速入口](https://is.gd/jpjQnC)
+### [明慧网高速入口](https://gitlab.com/juyuange/2/-/wikis/home)
 
-### [退党网高速入口](https://is.gd/tw1s6C)
+### [退党网高速入口](https://gitlab.com/juyuange/2/-/wikis/home)
 
 
 
