@@ -16,11 +16,9 @@
 ### [聚缘阁高速入口](https://fd4.tgg2.ga/jyg2)
 
 
-### [聚缘阁禁闻导航](https://zx88.teewo3.tk/d2/?447)
+### [动态网加密入口](https://gitlab.com/juyuange/2/-/wikis/home)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
 
-### [动态网加密入口](https://is.gd/IPhLcU)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
-
-### [新唐人高速入口](https://is.gd/KmMxTr)
+### [新唐人高速入口](https://gitlab.com/juyuange/2/-/wikis/home)
 
 ### [大纪元高速入口](https://is.gd/xBaEfB)
 
@@ -28,7 +26,7 @@
 
 ### [退党网高速入口](https://is.gd/tw1s6C)
 
-### [禁闻网高速入口](https://fd4.tgg2.ga/ban)
+
 
 
 ***
