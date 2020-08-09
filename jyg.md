@@ -18,11 +18,11 @@
 
 ### [新唐人高速入口](https://juyuange.gaher.tk/juyuange9/gaa/r5t/)
 
-### [大纪元高速入口](https://juyuange.gaher.tk/juyuange9/gaa/r7/)
+### [大纪元高速入口](https://juyuange.gaher.tk/juyuange9/gaa/r7s/)
 
-### [明慧网高速入口](https://juyuange.gaher.tk/juyuange9/gaa/r3/)
+### [明慧网高速入口](https://juyuange.gaher.tk/juyuange9/gaa/r3a/)
 
-### [退党网高速入口](https://juyuange.gaher.tk/juyuange9/gaa/r8/)
+### [退党网高速入口](https://juyuange.gaher.tk/juyuange9/gaa/r8a/)
 
 
 
