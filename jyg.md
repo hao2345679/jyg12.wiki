@@ -11,18 +11,18 @@
 
 一键点击 轻松翻墙
 
-### [聚缘阁高速入口](https://juyuange.gaher.tk/)
+### [聚缘阁高速入口](https://juyuange.gaher.tk/juyuange9/gaa/r446t/)
 
 
-### [动态网加密入口](https://juyuange.gaher.tk/gaa/r446t/)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
+### [动态网加密入口](https://juyuange.gaher.tk/juyuange9/gaa/r446t/)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
 
-### [新唐人高速入口](https://juyuange.gaher.tk/gaa/r5f/)
+### [新唐人高速入口](https://juyuange.gaher.tk/juyuange9/gaa/r5t/)
 
-### [大纪元高速入口](https://juyuange.gaher.tk/gaa/r7j/)
+### [大纪元高速入口](https://juyuange.gaher.tk/juyuange9/gaa/r7/)
 
-### [明慧网高速入口](https://juyuange.gaher.tk/gaa/r3t/)
+### [明慧网高速入口](https://juyuange.gaher.tk/juyuange9/gaa/r3/)
 
-### [退党网高速入口](https://juyuange.gaher.tk/gaa/r8u/)
+### [退党网高速入口](https://juyuange.gaher.tk/juyuange9/gaa/r8/)
 
 
 
