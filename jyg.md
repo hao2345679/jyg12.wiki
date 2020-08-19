@@ -16,7 +16,7 @@
 ### [聚缘阁高速入口](https://ss2.gaher.cf/dh)
 
 
-### [动态网加密入口](https://gitlab.com/juyuange/2/-/wikis/home)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
+### [动态网加密入口](https://e34.zaqwc.ml/dh)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
 
 ### [新唐人高速入口](https://gitlab.com/juyuange/2/-/wikis/home)
 
