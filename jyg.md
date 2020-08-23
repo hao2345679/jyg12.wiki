@@ -13,6 +13,12 @@
 
 一键点击 轻松翻墙
 
+### [动态网加密入口](https://3e.taaw1.tk/ssl/hao/e33e)![](https://raw.githubusercontent.com/hao369/a/master/jygdl.gif)
+
+
+
+
+
 ### [聚缘阁高速入口](https://gitlab.com/juyuange/2/-/wikis/home)
 
 
