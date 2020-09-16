@@ -32,19 +32,19 @@
 
 
 
-### [聚缘阁禁闻导航](https://6yy.4fbae.tk/j7/hau/u33e)
+### [聚缘阁禁闻导航](http://r44a.mydomohome.eu/j7/hau/u33e)
 
-### [动态网加密入口](https://6yy.4fbae.tk/j7/hau/u33e)
+### [动态网加密入口](http://r44a.mydomohome.eu/j7/hau/u33e)
 
-### [新唐人高速入口](https://6yy.4fbae.tk/j7/hau/u5e)
+### [新唐人高速入口](http://r44a.mydomohome.eu/j7/hau/u5e)
 
-### [大纪元高速入口](https://6yy.4fbae.tk/j7/hau/j7e)
+### [大纪元高速入口](http://r44a.mydomohome.eu/j7/hau/j7e)
 
-### [明慧网高速入口](https://6yy.4fbae.tk/j7/hau/u3e)
+### [明慧网高速入口](http://r44a.mydomohome.eu/j7/hau/u3e)
 
-### [退党网高速入口](https://6yy.4fbae.tk/j7/hat/u8k)
+### [退党网高速入口](http://r44a.mydomohome.eu/j7/hat/u8k)
 
-### [禁闻网高速入口](https://6yy.4fbae.tk/j7/hkk/j16k)
+### [禁闻网高速入口](http://r44a.mydomohome.eu/j7/hkk/j16k)
 
 ***
 
