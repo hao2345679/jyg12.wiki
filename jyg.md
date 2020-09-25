@@ -36,7 +36,7 @@
 
 ### [动态网加密入口](https://x.co/zh999)
 
-### [新唐人高速入口](https://x.co/zh999)
+### [新唐人高速入口](https://rebrand.ly/rq322)
 
 ### [大纪元高速入口](https://x.co/zh999)
 
