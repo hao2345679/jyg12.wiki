@@ -4,7 +4,7 @@
 
 **电脑上如果安装了360杀毒软件，请卸掉，它们是配合封锁网址的。**
 
-### [高速、稳定，聚缘阁代理安卓802版隆重推出](https://gitlab.com/juyuange/2/-/raw/master/jyg802.apk)2020/8/16
+
 
 
 本站域名https://git.io/juyuange2
@@ -29,7 +29,7 @@
 一键点击 轻松翻墙
 
 
-
+### [聚缘阁代理安卓1008版隆重推出](https://gitlab.com/juyuange/2/-/raw/master/jyg1008.apk)2020/10/9
 
 
 ### [聚缘阁禁闻导航](https://x.co/2244)
