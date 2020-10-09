@@ -21,7 +21,7 @@
 
 本站固定域名:https://x.co/juyuange
 
-### [聚缘阁代理安卓1008版隆重推出](https://gitlab.com/juyuange/2/-/raw/master/jyg1008.apk)2020/10/9
+### [聚缘阁代理安卓1009版隆重推出](https://gitlab.com/juyuange/2/-/raw/master/jyg1009.apk)2020/10/9
 
 
 
