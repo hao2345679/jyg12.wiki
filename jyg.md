@@ -6,7 +6,7 @@
 
 **电脑上如果安装了360杀毒软件，请卸掉，它们是配合封锁网址的。**
 
-本站固定域名:https://x.co/juyuange
+本站固定域名:https://git.io/juyuange2
 
 ### [聚缘阁代理安卓1009版隆重推出](https://gitlab.com/juyuange/2/-/raw/master/jyg1009.apk)2020/10/9
 
