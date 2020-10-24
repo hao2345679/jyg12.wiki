@@ -21,7 +21,7 @@
 
 ### [聚缘阁禁闻导航](http://weibo.ws/THkwkW)
 
-### [动态网加密入口](http://weibo.ws/THkwkW)
+### [动态网加密入口](https://x.co/zh999)
 
 ### [高速翻墙入口](http://weibo.ws/THkwkW)
 
