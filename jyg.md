@@ -19,7 +19,7 @@
 
 
 
-### [聚缘阁禁闻导航](https://x.co/zh999)
+### [聚缘阁禁闻导航](http://uu3.ajoh1.tk/daohang)
 
 ### [动态网加密入口](https://x.co/zh999)
 
