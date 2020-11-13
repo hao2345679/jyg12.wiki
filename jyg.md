@@ -19,7 +19,7 @@
 
 
 
-### [聚缘阁禁闻导航](https://345.2uut.ga/)
+### [聚缘阁禁闻导航](http://weibo.ws/yEdUYg)
 
 ### [动态网加密入口](https://x.co/zh999)
 
