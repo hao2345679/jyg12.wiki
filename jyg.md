@@ -19,7 +19,7 @@
 
 
 
-### [聚缘阁禁闻导航](http://rebrand.ly/hao123)
+### [聚缘阁禁闻导航](http://f4.2ggr.ml)
 
 ### [动态网加密入口](https://x.co/zh999)
 
