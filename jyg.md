@@ -21,17 +21,17 @@
 
 ### [聚缘阁禁闻导航](https://x.co/jygbbs)
 
-### [动态网加密入口](https://a2.coo9.cf/654/abc/a999t)
+### [动态网加密入口](http://a2.coo9.cf/654/abc/a999t)
 
-### [新唐人高速入口](https://a2.coo9.cf/654/abc/a5t)
+### [新唐人高速入口](http://a2.coo9.cf/654/abc/a5t)
 
-### [大纪元高速入口](https://a2.coo9.cf/654/abc/a7t)
+### [大纪元高速入口](http://a2.coo9.cf/654/abc/a7t)
 
-### [明慧网高速入口](https://a2.coo9.cf/654/abc/a3t)
+### [明慧网高速入口](http://a2.coo9.cf/654/abc/a3t)
 
-### [退党网高速入口](https://a2.coo9.cf/654/abc/a8t)
+### [退党网高速入口](http://a2.coo9.cf/654/abc/a8t)
 
-### [禁闻网高速入口](https://a2.coo9.cf/654/abc/a17t)
+### [禁闻网高速入口](http://a2.coo9.cf/654/abc/a17t)
 
 ***
 
