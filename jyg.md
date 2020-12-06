@@ -21,7 +21,7 @@
 
 ### [聚缘阁禁闻导航](https://x.co/jygbbs)
 
-### [动态网加密入口](https://x.co/zh999)
+### [动态网加密入口](http://6y.2ggr.ml)
 
 ### [新唐人高速入口](https://x.co/zh999)
 
