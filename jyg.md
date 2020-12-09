@@ -21,9 +21,9 @@
 
 ### [聚缘阁禁闻导航](https://x.co/jygbbs)
 
-### [动态网加密入口](http://d33.adxq6.ga)
+### [动态网加密入口](http://4r.2aae.gq)
 
-### [新唐人高速入口](http://d33.adxq6.ga)
+### [新唐人高速入口](http://4r.2aae.gq)
 
 ### [大纪元高速入口](https://x.co/zh999)
 
