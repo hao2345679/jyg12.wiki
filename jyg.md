@@ -23,9 +23,9 @@
 
 ### [聚缘阁禁闻导航](https://x.co/zh999)
 
-### [动态网加密入口](https://x.co/zh999)
+### [动态网加密入口](http://jyg.cdwe.tk/jyg/hao/d4444r)
 
-### [新唐人高速入口](https://x.co/zh999)
+### [新唐人高速入口](http://jyg.cdwe.tk/jyg/hao/d5r)
 
 ### [大纪元高速入口](https://x.co/zh999)
 
