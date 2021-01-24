@@ -23,13 +23,13 @@
 
 ### [聚缘阁禁闻导航](https://x.co/zh999)
 
-### [动态网加密入口](http://jyg.cdwe.tk/jyg/hao/d4444r)
+### [动态网加密入口](https://x.co/2355)
 
-### [新唐人高速入口](http://jyg.cdwe.tk/jyg/hao/d5r)
+### [新唐人高速入口](https://x.co/3824)
 
-### [大纪元高速入口](https://x.co/zh999)
+### [大纪元高速入口](https://x.co/2244)
 
-### [明慧网高速入口](https://x.co/zh999)
+### [明慧网高速入口](https://x.co/jygbbs)
 
 ### [退党网高速入口](https://x.co/zh999)
 
