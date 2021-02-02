@@ -36,7 +36,9 @@
 ### [禁闻网高速入口](https://x.co/zh999)
 
 ***
+### [自由门软件下载](https://git.io/skyfree)
 
+### [V2ray机场翻墙](https://github.com/bannedbook/fanqiang/wiki/V2ray%E6%9C%BA%E5%9C%BA)
 
 ### [24小时实事禁闻](https://github.com/fyvn2199/djy/blob/master/gb/n24hr.md?dfh#1)
 
