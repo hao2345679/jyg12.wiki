@@ -1,12 +1,7 @@
 ### 保持联系，本站域名：
 
-### https://git.io/juyuange2
+### https://git.io/聚缘阁翻墙
 
-### https://git.io/h2369
-
-### https://x.co/juyuange
-
-### https://x.co/hao369
 
 
 ### https://git.io/juyuange
