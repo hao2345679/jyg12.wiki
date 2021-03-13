@@ -34,11 +34,11 @@ https://git.io/聚缘阁翻墙
 
 ### [大纪元高速入口](https://x.co/2244)
 
-### [明慧网高速入口](https://f5.zaqwc.ml/td/hao/t3t)
+### [明慧网高速入口](https://f5.zaqwc.ml/td2/hao/t3t)
 
-### [退党网高速入口](https://f5.zaqwc.ml/td/hao/t8t)
+### [退党网高速入口](https://f5.zaqwc.ml/td2/hao/t8t)
 
-### [禁闻网高速入口](https://f5.zaqwc.ml/td/hao/t16t)
+### [禁闻网高速入口](https://f5.zaqwc.ml/td2/hao/t16t)
 
 ***
 ### [自由门软件下载](https://git.io/skyfree)
