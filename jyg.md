@@ -6,11 +6,9 @@
 
 **电脑上如果安装了360杀毒软件，请卸掉，它们是配合封锁网址的。**
 
+### [聚缘阁代理安卓j325增强翻墙版隆重推出](https://gitlab.com/juyuange/2/-/raw/master/j3025.apk)2021/3/25
 
-
-### [聚缘阁代理501电脑版隆重推出](https://gitlab.com/juyuange/2/-/raw/master/jyg501.rar)2021/2/11
-
-### [聚缘阁代理安卓j325增强翻墙版版隆重推出](https://gitlab.com/juyuange/2/-/raw/master/j3025.apk)2021/3/25
+### [聚缘阁代理j325电脑增强翻墙版隆重推出](https://gitlab.com/juyuange/2/-/raw/master/jyg501.rar)2021/3/25
 
 
 
