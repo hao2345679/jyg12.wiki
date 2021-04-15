@@ -30,9 +30,9 @@ https://git.io/聚缘阁翻墙
 
 ### [新唐人高速入口](https://x.co/3824)
 
-### [大纪元高速入口](https://x.co/2244)
+### [大纪元高速入口](https://va.44q1.tk/123/hdeed/t3t)
 
-### [明慧网高速入口](https://va.44q1.tk/td2/hao/t3t)
+### [明慧网高速入口](https://va.44q1.tk/123/hdd/t3t)
 
 ### [退党网高速入口](https://va.44q1.tk/td2/hao/t8t)
 
