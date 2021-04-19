@@ -28,15 +28,15 @@ https://git.io/聚缘阁翻墙
 
 ### [动态网加密入口](https://x.co/2355)
 
-### [新唐人高速入口](http://7u.cwj8.ml/td2/hao/t8t)
+### [新唐人高速入口](http://7u.cwj8.ml/td2/haao/g8t)
 
-### [大纪元高速入口](http://7u.cwj8.ml/123/hdeed/t3t)
+### [大纪元高速入口](http://7u.cwj8.ml/123/hdeaed/t3g)
 
-### [明慧网高速入口](http://7u.cwj8.ml/123/hdd/t3t)
+### [明慧网高速入口](http://7u.cwj8.ml/123/hdda/t3g)
 
-### [退党网高速入口](http://7u.cwj8.ml/td2/hao/t8t)
+### [退党网高速入口](http://7u.cwj8.ml/td2/haoa/g8t)
 
-### [禁闻网高速入口](http://7u.cwj8.ml/td2/hao/t16t)
+### [禁闻网高速入口](http://7u.cwj8.ml/td2/haao/t16g)
 
 ***
 ### [自由门软件下载](https://git.io/skyfree)
