@@ -28,9 +28,9 @@ https://git.io/聚缘阁翻墙
 
 ### [动态网加密入口](http://7u.cwj8.ml/123/huaed/t33343g)
 
-### [新唐人高速入口](http://7u.cwj8.ml/td2/haao/g5t)
+### [新唐人高速入口](http://7u.cwj8.ml/51/haao/g5t)
 
-### [大纪元高速入口](http://7u.cwj8.ml/123/hdeaed/t7g)
+### [大纪元高速入口](http://7u.cwj8.ml/51/hdeaed/t7g)
 
 ### [明慧网高速入口](http://7u.cwj8.ml/123/hdda/t3g)
 
