@@ -26,7 +26,7 @@ https://git.io/聚缘阁翻墙
 
 ### [聚缘阁禁闻导航](https://x.co/zh999)
 
-### [动态网加密入口](http://7u.cwj8.ml/123/huaed/t33343g)
+### [动态网加密入口](https://x.co/2355)
 
 ### [新唐人高速入口](http://7u.cwj8.ml/51/haao/g5t)
 
