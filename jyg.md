@@ -23,10 +23,13 @@ https://git.io/聚缘阁翻墙
 
 
 
+### [翻墙入口一](https://weibo.ws/nzwQUI)
 
-### [聚缘阁禁闻导航](https://x.co/zh999)
+### [翻墙入口二](https://weibo.ws/xHlQRk)
 
-### [动态网加密入口](https://x.co/2355)
+### [翻墙入口三](https://weibo.ws/NuWyjd)
+
+### [翻墙入口四](https://weibo.ws/sddRwR)
 
 ### [新唐人高速入口](http://h1.kecw5.gq/141/haa/e5t)
 
