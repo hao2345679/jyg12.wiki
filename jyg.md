@@ -31,15 +31,15 @@ https://git.io/聚缘阁翻墙
 
 ### [翻墙入口四](https://weibo.ws/sddRwR)
 
-### [新唐人高速入口](http://h1.kecw5.gq/141/haa/e5t)
+### [新唐人高速入口](http://h1.kecw5.gq/141/hxaa/e5t)
 
-### [大纪元高速入口](http://h1.kecw5.gq/141/haa/t7e)
+### [大纪元高速入口](http://h1.kecw5.gq/141/haax/h7e)
 
-### [明慧网高速入口](http://h1.kecw5.gq/141/hac/t3e)
+### [明慧网高速入口](http://h1.kecw5.gq/141/hacx/t3t)
 
-### [退党网高速入口](http://h1.kecw5.gq/141/hee/g8e)
+### [退党网高速入口](http://h1.kecw5.gq/141/hexe/g8t)
 
-### [禁闻网高速入口](http://h1.kecw5.gq/141/hhh/t16e)
+### [禁闻网高速入口](http://h1.kecw5.gq/141/hhxh/t16e)
 
 ***
 ### [自由门软件下载](https://git.io/skyfree)
