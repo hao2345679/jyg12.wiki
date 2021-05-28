@@ -23,11 +23,11 @@ https://git.io/聚缘阁翻墙
 
 
 
-### [翻墙入口一](https://weibo.ws/nzwQUI)
+### [翻墙入口一](http://a1.hheer.cf/t1/hao/e444r)
 
-### [翻墙入口二](https://weibo.ws/xHlQRk)
+### [翻墙入口二](http://a1.hheer.cf/t1/hao/e5r)
 
-### [翻墙入口三](https://weibo.ws/NuWyjd)
+### [翻墙入口三](http://a1.hheer.cf/t1/hao/e7r)
 
 ### [聚缘阁禁闻导航](http://h7.2aae.gq/1)
 
