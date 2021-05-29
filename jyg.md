@@ -29,17 +29,17 @@ https://git.io/聚缘阁翻墙
 
 ### [翻墙入口三](http://a1.hheer.cf/t1/hao/e7r)
 
-### [聚缘阁禁闻导航](http://h7.2aae.gq/1)
+### [聚缘阁禁闻导航](http://a1.hheer.cf/1)
 
-### [新唐人高速入口](http://h1.kecw5.gq/141/hxaa/e5t)
+### [新唐人高速入口](http://a1.hheer.cf/t1/hao/e5r)
 
-### [大纪元高速入口](http://h1.kecw5.gq/141/haax/h7e)
+### [大纪元高速入口](http://a1.hheer.cf/t1/hao/e7r)
 
-### [明慧网高速入口](http://h1.kecw5.gq/141/hacx/t3t)
+### [明慧网高速入口](http://a1.hheer.cf/t1/hao/e3r)
 
-### [退党网高速入口](http://h1.kecw5.gq/141/hexe/g8t)
+### [退党网高速入口](http://a1.hheer.cf/t1/hao/e8r)
 
-### [禁闻网高速入口](http://h1.kecw5.gq/141/hhxh/t16e)
+### [禁闻网高速入口](http://a1.hheer.cf/t1/hao/e16r)
 
 ***
 ### [自由门软件下载](https://git.io/skyfree)
