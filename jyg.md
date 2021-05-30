@@ -23,23 +23,23 @@ https://git.io/聚缘阁翻墙
 
 
 
-### [翻墙入口一](http://a1.hheer.cf/t1/hao/e444r)
+### [翻墙入口一](http://a1.cd.ccmtc.com.au/t1/hao/e444r)
 
-### [翻墙入口二](http://a1.hheer.cf/t1/hao/e5r)
+### [翻墙入口二](http://a1.cd.ccmtc.com.au/t1/hao/e5r)
 
-### [翻墙入口三](http://a1.hheer.cf/t1/hao/e7r)
+### [翻墙入口三](http://a1.cd.ccmtc.com.au/t1/hao/e7r)
 
-### [聚缘阁禁闻导航](http://a1.hheer.cf/1)
+### [聚缘阁禁闻导航](http://a1.cd.ccmtc.com.au/1)
 
-### [新唐人高速入口](http://a1.hheer.cf/t1/hao/e5r)
+### [新唐人高速入口](http://a1.cd.ccmtc.com.au/t1/hao/e5r)
 
-### [大纪元高速入口](http://a1.hheer.cf/t1/hao/e7r)
+### [大纪元高速入口](http://a1.cd.ccmtc.com.au/t1/hao/e7r)
 
-### [明慧网高速入口](http://a1.hheer.cf/t1/hao/e3r)
+### [明慧网高速入口](http://a1.cd.ccmtc.com.au/t1/hao/e3r)
 
-### [退党网高速入口](http://a1.hheer.cf/t1/hao/e8r)
+### [退党网高速入口](http://a1.cd.ccmtc.com.au/t1/hao/e8r)
 
-### [禁闻网高速入口](http://a1.hheer.cf/t1/hao/e16r)
+### [禁闻网高速入口](http://a1.cd.ccmtc.com.au/t1/hao/e16r)
 
 ***
 ### [自由门软件下载](https://git.io/skyfree)
