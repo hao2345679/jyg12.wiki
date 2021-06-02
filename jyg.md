@@ -29,7 +29,7 @@ https://git.io/聚缘阁翻墙
 
 ### [翻墙入口三](http://aew.aae.mecq9.ga/t1/hao/e7r)
 
-### [聚缘阁禁闻导航](http://e55.aaey.ml/1)
+### [聚缘阁禁闻导航](http://aew.aae.mecq9.ga/1)
 
 ### [新唐人高速入口](http://aew.aae.mecq9.ga/t1/hao/e5r)
 
