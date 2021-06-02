@@ -23,23 +23,23 @@ https://git.io/聚缘阁翻墙
 
 
 
-### [翻墙入口一](http://aew.aae.mecq9.ga/t1/hao/e444r)
+### [翻墙入口一](http://aeaw.aae.mecq9.ga/t1/hao/e444r)
 
-### [翻墙入口二](http://aew.aae.mecq9.ga/t1/hao/e5r)
+### [翻墙入口二](http://aeew.aae.mecq9.ga/t1/hao/e5r)
 
-### [翻墙入口三](http://aew.aae.mecq9.ga/t1/hao/e7r)
+### [翻墙入口三](http://aew2.aae.mecq9.ga/t1/hao/e7r)
 
-### [聚缘阁禁闻导航](http://aew.aae.mecq9.ga/1)
+### [聚缘阁禁闻导航](http://ae2w.aae.mecq9.ga/1)
 
-### [新唐人高速入口](http://aew.aae.mecq9.ga/t1/hao/e5r)
+### [新唐人高速入口](http://aew2.aae.mecq9.ga/t1/hao/e5r)
 
-### [大纪元高速入口](http://aew.aae.mecq9.ga/t1/hao/e7r)
+### [大纪元高速入口](http://a22ew.aae.mecq9.ga/t1/hao/e7r)
 
-### [明慧网高速入口](http://aew.aae.mecq9.ga/t1/hao/e3r)
+### [明慧网高速入口](http://ae22w.aae.mecq9.ga/t1/hao/e3r)
 
-### [退党网高速入口](http://aew.aae.mecq9.ga/t1/hao/e8r)
+### [退党网高速入口](http://ae33w.aae.mecq9.ga/t1/hao/e8r)
 
-### [禁闻网高速入口](http://aew.aae.mecq9.ga/t1/hao/e16r)
+### [禁闻网高速入口](http://ae334w.aae.mecq9.ga/t1/hao/e16r)
 
 ***
 ### [自由门软件下载](https://git.io/skyfree)
