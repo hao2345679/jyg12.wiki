@@ -23,23 +23,23 @@ https://git.io/聚缘阁翻墙
 
 
 
-### [翻墙入口一](http://dd3.aaooe.gq/t1/hao/e444r)
+### [翻墙入口一](http://123.herjy.ml/t1/hao/e444r)
 
-### [翻墙入口二](http://dd3.aaooe.gq/t1/hao/e5r)
+### [翻墙入口二](http://123.herjy.ml/t1/hao/e5r)
 
-### [翻墙入口三](http://dd3.aaooe.gq/t1/hao/e7r)
+### [翻墙入口三](http://123.herjy.ml/t1/hao/e7r)
 
-### [聚缘阁禁闻导航](http://dd3.aaooe.gq/1)
+### [聚缘阁禁闻导航](http://123.herjy.ml/1)
 
-### [新唐人高速入口](http://dd3.aaooe.gq/t1/hao/e5r)
+### [新唐人高速入口](http://123.herjy.ml/t1/hao/e5r)
 
-### [大纪元高速入口](http://dd3.aaooe.gq/t1/hao/e7r)
+### [大纪元高速入口](http://123.herjy.ml/t1/hao/e7r)
 
-### [明慧网高速入口](http://dd3.aaooe.gq/t1/hao/e3r)
+### [明慧网高速入口](http://123.herjy.ml/t1/hao/e3r)
 
-### [退党网高速入口](http://dd3.aaooe.gq/t1/hao/e8r)
+### [退党网高速入口](http://123.herjy.ml/t1/hao/e8r)
 
-### [禁闻网高速入口](http://dd3.aaooe.gq/t1/hao/e16r)
+### [禁闻网高速入口](http://123.herjy.ml/t1/hao/e16r)
 
 ***
 ### [自由门软件下载](https://git.io/skyfree)
