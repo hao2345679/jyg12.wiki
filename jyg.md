@@ -19,29 +19,28 @@ https://git.io/jyg12
 
 https://git.io/聚缘阁翻墙
 
+***
+
 一键点击 轻松翻墙
 
 
+### [聚缘阁禁闻导航](http://14t2.a3.heryye.cf/2)
 
-### [翻墙入口一](http://da5.dewarefill.co.id/t1/hao/e444r)
+### [动态网加密入口](http://a2.nfbp1.ml/a1/hao/e444t)
 
-### [翻墙入口二](http://da5.dewarefill.co.id/t1/hao/e5r)
+### [新唐人高速入口](http://a2.nfbp1.ml/a1/hao/e5t)
 
-### [翻墙入口三](http://da5.dewarefill.co.id/t1/hao/e7r)
+### [大纪元高速入口](http://a2.nfbp1.ml/a1/hao/e7t)
 
-### [聚缘阁禁闻导航](http://da5.dewarefill.co.id/1)
+### [明慧网高速入口](http://a2.nfbp1.ml/a1/hao/e3t)
 
-### [新唐人高速入口](http://da5.dewarefill.co.id/t1/hao/e5r)
+### [退党网高速入口](http://a2.nfbp1.ml/a1/hao/e8t)
 
-### [大纪元高速入口](http://da5.dewarefill.co.id/t1/hao/e7r)
-
-### [明慧网高速入口](http://da5.dewarefill.co.id/t1/hao/e3r)
-
-### [退党网高速入口](http://da5.dewarefill.co.id/t1/hao/e8r)
-
-### [禁闻网高速入口](http://da5.dewarefill.co.id/t1/hao/e16r)
+### [禁闻网高速入口](http://a2.nfbp1.ml/a1/hao/e16t)
 
 ***
+
+
 ### [自由门软件下载](https://git.io/skyfree)
 
 ### [V2ray机场翻墙](https://github.com/bannedbook/fanqiang/wiki/V2ray%E6%9C%BA%E5%9C%BA)
@@ -59,8 +58,6 @@ https://git.io/聚缘阁翻墙
 ### [安卓翻墙软件](https://git.io/afq)
 
 ### [全球禁闻聚合](https://github.com/gfw-breaker/banned-news1/blob/master/README.md)
-
-
 
 
 
