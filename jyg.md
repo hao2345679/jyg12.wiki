@@ -26,15 +26,15 @@ https://git.io/聚缘阁翻墙
 
 ### [聚缘阁禁闻导航](http://sss2.top.topadserver.com/2)
 
-### [动态网加密入口](http://a2.nfbp1.ml/a1/hao/e444t)
+### [动态网加密入口](http://ccd.boehler.us/a1/hao/e444t)
 
-### [新唐人高速入口](http://a2.nfbp1.ml/a1/hao/e5t)
+### [新唐人高速入口](http://ccd.boehler.us/a1/hao/e5t)
 
-### [大纪元高速入口](http://a2.nfbp1.ml/a1/hao/e7t)
+### [大纪元高速入口](http://ccd.boehler.us/a1/hao/e7t)
 
-### [明慧网高速入口](http://a2.nfbp1.ml/a1/hao/e3t)
+### [明慧网高速入口](http://ccd.boehler.us/a1/hao/e3t)
 
-### [退党网高速入口](http://a2.nfbp1.ml/a1/hao/e8t)
+### [退党网高速入口](http://ccd.boehler.us/a1/hao/e8t)
 
 ### [禁闻网高速入口](http://a2.nfbp1.ml/a1/hao/e16t)
 
