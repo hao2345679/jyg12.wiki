@@ -24,7 +24,7 @@ https://git.io/聚缘阁翻墙
 一键点击 轻松翻墙
 
 
-### [聚缘阁禁闻导航](http://14t2.a3.heryye.cf/2)
+### [聚缘阁禁闻导航](http://sss2.top.topadserver.com/2)
 
 ### [动态网加密入口](http://a2.nfbp1.ml/a1/hao/e444t)
 
