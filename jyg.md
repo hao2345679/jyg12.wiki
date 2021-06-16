@@ -24,7 +24,7 @@ https://git.io/聚缘阁翻墙
 一键点击 轻松翻墙
 
 
-### [聚缘阁禁闻导航](http://sss2.top.topadserver.com/2)
+### [聚缘阁禁闻导航](http://d32.artp2.cf/1)
 
 ### [动态网加密入口](http://ccd.boehler.us/a1/hao/e444t)
 
