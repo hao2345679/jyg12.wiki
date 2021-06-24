@@ -26,17 +26,17 @@ https://git.io/聚缘阁翻墙
 
 ### [聚缘阁禁闻导航](http://d32.artp2.cf/1)
 
-### [动态网加密入口](https://tzs.bransw.com/a1/hao/e444t)
+### [动态网加密入口](http://tz1.machatech.com/a1/hao/e444t)
 
-### [新唐人高速入口](https://tzs.bransw.com/a1/hao/e5t)
+### [新唐人高速入口](http://tz1.machatech.com/a1/hao/e5t)
 
-### [大纪元高速入口](https://tzs.bransw.com/a1/hao/e7t)
+### [大纪元高速入口](http://tz1.machatech.com/a1/hao/e7t)
 
-### [明慧网高速入口](https://tzs.bransw.com/a1/hao/e3t)
+### [明慧网高速入口](http://tz1.machatech.com/a1/hao/e3t)
 
-### [退党网高速入口](https://tzs.bransw.com/a1/hao/e8t)
+### [退党网高速入口](http://tz1.machatech.com/a1/hao/e8t)
 
-### [禁闻网高速入口](https://tzs.bransw.com/a1/hao/e16t)
+### [禁闻网高速入口](https://tz1.machatech.com/a1/hao/e16t)
 
 ***
 
