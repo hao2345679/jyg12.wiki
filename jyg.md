@@ -24,7 +24,7 @@ https://git.io/聚缘阁翻墙
 一键点击 轻松翻墙
 
 
-### [聚缘阁禁闻导航](http://d32.artp2.cf/1)
+### [聚缘阁禁闻导航](http://tz2.machatech.com/dh1)
 
 
 ### [动态网加密入口](https://tzs.bransw.com/a1/hao/e444t)
