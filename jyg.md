@@ -24,20 +24,20 @@ https://git.io/聚缘阁翻墙
 一键点击 轻松翻墙
 
 
-### [聚缘阁禁闻导航](https://123.pczu9.ml/dh1)
+### [聚缘阁禁闻导航](https://pczu9.ml/dh1)
 
 
-### [动态网加密入口](https://123.pczu9.ml/a1/ccc/f444t)
+### [动态网加密入口](https://pczu9.ml/a1/ccc/f444t)
 
-### [新唐人高速入口](https://123.pczu9.ml/a1/ccc/f5t)
+### [新唐人高速入口](https://pczu9.ml/a1/ccc/f5t)
 
-### [大纪元高速入口](https://123.pczu9.ml/a1/ccc/f7t)
+### [大纪元高速入口](https://.pczu9.ml/a1/ccc/f7t)
 
-### [明慧网高速入口](https://123.pczu9.ml/a1/ccc/f3t)
+### [明慧网高速入口](https://pczu9.ml/a1/ccc/f3t)
 
-### [退党网高速入口](https://123.pczu9.ml/a1/ccc/f8t)
+### [退党网高速入口](https://pczu9.ml/a1/ccc/f8t)
 
-### [禁闻网高速入口](https://123.pczu9.ml/a1/ccc/e16f)
+### [禁闻网高速入口](https://pczu9.ml/a1/ccc/e16f)
 
 ***
 
