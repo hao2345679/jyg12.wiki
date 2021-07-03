@@ -24,7 +24,7 @@ https://git.io/聚缘阁翻墙
 一键点击 轻松翻墙
 
 
-### [聚缘阁禁闻导航](https://pczu9.ml/dh1)
+### [聚缘阁禁闻导航](http://pczu9.ml/dh1)
 
 
 ### [动态网加密入口](https://t66.sony.eu.org/a1/ccc/f444t)
