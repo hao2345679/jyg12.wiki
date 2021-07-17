@@ -23,9 +23,9 @@ https://git.io/聚缘阁翻墙
 
 一键点击 轻松翻墙
 
-### [聚缘阁视频网](http://tz.wiminin.be/tv)
+### [聚缘阁视频网](http://ty.fawwa.xyz/tv)
 
-### [聚缘阁禁闻导航](http://tz.wiminin.be/dh1)
+### [聚缘阁禁闻导航](http://ty.fawwa.xyz/dh1)
 
 ### [动态网加密入口](http://ty.fawwa.xyz/a1/zzz/f444t)
 
