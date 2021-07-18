@@ -25,7 +25,7 @@ https://git.io/聚缘阁翻墙
 
 ### [聚缘阁视频网](http://ty.iz.iapsp.ca/tv)
 
-### [聚缘阁禁闻导航](https://ty.fawwa.xyz/dh1)
+### [聚缘阁禁闻导航](http://ty.iz.iapsp.ca/dh1)
 
 ### [动态网加密入口](https://ty.fawwa.xyz/a1/zzz/f444t)
 
