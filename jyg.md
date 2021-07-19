@@ -23,7 +23,7 @@ https://git.io/聚缘阁翻墙
 
 一键点击 轻松翻墙
 
-### [聚缘阁视频网](http://miaa.microzed.co/tv)
+### [聚缘阁视频网](http://eee.miaa.microzed.co/tv)
 
 ### [聚缘阁禁闻导航](http://dd.miaa.microzed.co/dh1)
 
