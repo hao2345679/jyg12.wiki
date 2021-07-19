@@ -23,21 +23,21 @@ https://git.io/聚缘阁翻墙
 
 一键点击 轻松翻墙
 
-### [聚缘阁视频网](http://eee.miaa.microzed.co/tv)
+### [聚缘阁视频网](http://ee4e.miaa.microzed.co/tv)
 
-### [聚缘阁禁闻导航](http://dd.miaa.microzed.co/dh1)
+### [聚缘阁禁闻导航](http://d4d.miaa.microzed.co/dh1)
 
-### [动态网加密入口](http://dddd.miaa.microzed.co/a1/zzz/f444t)
+### [动态网加密入口](http://dd4dd.miaa.microzed.co/a1/zzz/f444t)
 
-### [新唐人高速入口](http://wwwe.miaa.microzed.co/a1/zzz/f5t)
+### [新唐人高速入口](http://www4e.miaa.microzed.co/a1/zzz/f5t)
 
-### [大纪元高速入口](http://33.miaa.microzed.co/a1/zzz/f7t)
+### [大纪元高速入口](http://334.miaa.microzed.co/a1/zzz/f7t)
 
-### [明慧网高速入口](http://655.miaa.microzed.co/a1/zzz/f3t)
+### [明慧网高速入口](http://6545.miaa.microzed.co/a1/zzz/f3t)
 
-### [退党网高速入口](http://654.miaa.microzed.co/a1/zzz/f8t)
+### [退党网高速入口](http://6454.miaa.microzed.co/a1/zzz/f8t)
 
-### [禁闻网高速入口](http://698.miaa.microzed.co/a1/zzz/e16f)
+### [禁闻网高速入口](http://6498.miaa.microzed.co/a1/zzz/e16f)
 
 ***
 
