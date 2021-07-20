@@ -23,21 +23,21 @@ https://git.io/聚缘阁翻墙
 
 一键点击 轻松翻墙
 
-### [聚缘阁视频网](http://e55e.cvtz.ciprianiestudio.com.ar/tv)
+### [聚缘阁视频网](http://e545e.cvtz.ciprianiestudio.com.ar/tv)
 
-### [聚缘阁禁闻导航](http://d455d.cvtz.ciprianiestudio.com.ar/dh1)
+### [聚缘阁禁闻导航](http://d44455d.cvtz.ciprianiestudio.com.ar/dh1)
 
-### [动态网加密入口](http://55dd.cvtz.ciprianiestudio.com.ar/a1/zzz/f444t)
+### [动态网加密入口](http://5544e.cvtz.ciprianiestudio.com.ar/a1/zzz/f444t)
 
-### [新唐人高速入口](http://ww88e.cvtz.ciprianiestudio.com.ar/a1/zzz/f5t)
+### [新唐人高速入口](http://ww22e.cvtz.ciprianiestudio.com.ar/a1/zzz/f5t)
 
-### [大纪元高速入口](http://3384.cvtz.ciprianiestudio.com.ar/a1/zzz/f7t)
+### [大纪元高速入口](http://3ff4.cvtz.ciprianiestudio.com.ar/a1/zzz/f7t)
 
-### [明慧网高速入口](http://65458.cvtz.ciprianiestudio.com.ar/a1/zzz/f3t)
+### [明慧网高速入口](http://we8.cvtz.ciprianiestudio.com.ar/a1/zzz/f3t)
 
-### [退党网高速入口](http://646654.cvtz.ciprianiestudio.com.ar/a1/zzz/f8t)
+### [退党网高速入口](http://bb654.cvtz.ciprianiestudio.com.ar/a1/zzz/f8t)
 
-### [禁闻网高速入口](http://64989.mcvtz.ciprianiestudio.com.ar/a1/zzz/e16f)
+### [禁闻网高速入口](http://63389.mcvtz.ciprianiestudio.com.ar/a1/zzz/e16f)
 
 ***
 
