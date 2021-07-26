@@ -23,21 +23,21 @@ https://git.io/聚缘阁翻墙
 
 一键点击 轻松翻墙
 
-### [聚缘阁视频网](http://aa4.jas.jaime.ch/tv)
+### [聚缘阁视频网](http://aa43.jas.jaime.ch/tv)
 
-### [聚缘阁禁闻导航](http://eer.jas.jaime.ch/dh1)
+### [聚缘阁禁闻导航](http://eer3.jas.jaime.ch/dh1)
 
-### [动态网加密入口](http://eff.jas.jaime.ch/a1/zzz/f444t)
+### [动态网加密入口](http://ef3f.jas.jaime.ch/a1/zzz/f444t)
 
-### [新唐人高速入口](http://cce6.jas.jaime.ch/a1/zzz/f5t)
+### [新唐人高速入口](http://cgce6.jas.jaime.ch/a1/zzz/f5t)
 
-### [大纪元高速入口](http://kff.jas.jaime.ch/a1/zzz/f7t)
+### [大纪元高速入口](http://kfnf.jas.jaime.ch/a1/zzz/f7t)
 
-### [明慧网高速入口](http://taae.jas.jaime.ch/a1/zzz/f3t)
+### [明慧网高速入口](http://ta44e.jas.jaime.ch/a1/zzz/f3t)
 
-### [退党网高速入口](http://t8ss.jas.jaime.ch/a1/zzz/f8t)
+### [退党网高速入口](http://t8ess.jas.jaime.ch/a1/zzz/f8t)
 
-### [禁闻网高速入口](http://tiww2.jas.jaime.ch/a1/zzz/e16f)
+### [禁闻网高速入口](http://t222.jas.jaime.ch/a1/zzz/e16f)
 
 ***
 
