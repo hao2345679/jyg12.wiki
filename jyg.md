@@ -23,21 +23,21 @@ https://git.io/聚缘阁翻墙
 
 一键点击 轻松翻墙
 
-### [聚缘阁视频网](http://aww3.luut.libdill.org/tv)
+### [聚缘阁视频网](http://aww3.ftaaw.flotas.com.ar/tv)
 
-### [聚缘阁禁闻导航](http://wbb.luut.libdill.org/dh1)
+### [聚缘阁禁闻导航](http://wbb.ftaaw.flotas.com.ar/dh1)
 
-### [动态网加密入口](http://522aa.luut.libdill.org/a61/zzz/f444t)
+### [动态网加密入口](http://522aa.ftaaw.flotas.com.ar/a61/zzz/f444t)
 
-### [新唐人高速入口](http://c555.luut.libdill.org/a61/zzz/f5t)
+### [新唐人高速入口](http://c555.ftaaw.flotas.com.ar/a61/zzz/f5t)
 
-### [大纪元高速入口](http://k5e5.luut.libdill.org/a61/zzz/f7t)
+### [大纪元高速入口](http://k5e5.ftaaw.flotas.com.ar/a61/zzz/f7t)
 
-### [明慧网高速入口](http://t888.luut.libdill.org/a61/zzz/f3t)
+### [明慧网高速入口](http://t888.ftaaw.flotas.com.ar/a61/zzz/f3t)
 
-### [退党网高速入口](http://kkk9.luut.libdill.org/a61/zzz/f8t)
+### [退党网高速入口](http://kkk9.ftaaw.flotas.com.ar/a61/zzz/f8t)
 
-### [禁闻网高速入口](http://66eyw.luut.libdill.org/a61/zzz/e16f)
+### [禁闻网高速入口](http://66eyw.ftaaw.flotas.com.ar/a61/zzz/e16f)
 
 ***
 
