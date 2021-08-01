@@ -25,19 +25,19 @@ https://git.io/聚缘阁翻墙
 
 ### [聚缘阁视频网](http://aw44.ftaaw.flotas.com.ar/tv)
 
-### [聚缘阁禁闻导航](http://44bb.ftaaw.flotas.com.ar/dh1)
+### [聚缘阁禁闻导航](http://b1.brightpearlhk.org/1/hao/e555t)
 
-### [动态网加密入口](http://5442aa.ftaaw.flotas.com.ar/a61/zzz/f444t)
+### [动态网加密入口](http://b1.brightpearlhk.org/1/hao/e555f)
 
-### [新唐人高速入口](http://c555.ftaaw.flotas.com.ar/a61/zzz/f5t)
+### [新唐人高速入口](http://b1.brightpearlhk.org/1/hao/e5f)
 
-### [大纪元高速入口](http://k555.ftaaw.flotas.com.ar/a61/zzz/f7t)
+### [大纪元高速入口](http://b1.brightpearlhk.org/1/f7t)
 
-### [明慧网高速入口](http://t558.ftaaw.flotas.com.ar/a61/zzz/f3t)
+### [明慧网高速入口](http://b1.brightpearlhk.org/1/f3t)
 
-### [退党网高速入口](http://k559.ftaaw.flotas.com.ar/a61/zzz/f8t)
+### [退党网高速入口](http://b1.brightpearlhk.org/1/f8t)
 
-### [禁闻网高速入口](http://6hhyw.ftaaw.flotas.com.ar/a61/zzz/e16f)
+### [禁闻网高速入口](http://b1.brightpearlhk.org/1/e16f)
 
 ***
 
