@@ -31,13 +31,13 @@ https://git.io/聚缘阁翻墙
 
 ### [新唐人高速入口](http://b1.brightpearlhk.org/1/hao/e5f)
 
-### [大纪元高速入口](http://b1.brightpearlhk.org/1/f7t)
+### [大纪元高速入口](http://b1.brightpearlhk.org/1/yyy/f7t)
 
-### [明慧网高速入口](http://b1.brightpearlhk.org/1/f3t)
+### [明慧网高速入口](http://b1.brightpearlhk.org/1/ooo/f3t)
 
-### [退党网高速入口](http://b1.brightpearlhk.org/1/f8t)
+### [退党网高速入口](http://b1.brightpearlhk.org/1/uuu/f8t)
 
-### [禁闻网高速入口](http://b1.brightpearlhk.org/1/e16f)
+### [禁闻网高速入口](http://b1.brightpearlhk.org/1/ppp/e16f)
 
 ***
 
