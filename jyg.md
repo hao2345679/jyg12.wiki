@@ -23,9 +23,9 @@ https://git.io/聚缘阁翻墙
 
 一键点击 轻松翻墙
 
-### [聚缘阁视频网](http://aw44.ftaaw.flotas.com.ar/tv)
+### [聚缘阁视频网](http://b1.brightpearlhk.org/v1)
 
-### [聚缘阁禁闻导航](http://b1.brightpearlhk.org/1/hao/e555t)
+### [聚缘阁禁闻导航](http://b1.brightpearlhk.org/h1)
 
 ### [动态网加密入口](http://b1.brightpearlhk.org/1/hao/e555f)
 
