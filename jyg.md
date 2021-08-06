@@ -23,21 +23,21 @@ https://git.io/聚缘阁翻墙
 
 一键点击 轻松翻墙
 
-### [聚缘阁视频网](http://b1aa.ytt9.yachtsale.us/tv)
+### [聚缘阁视频网](http://bdda.ytt9.yachtsale.us/tv)
 
-### [聚缘阁禁闻导航](http://bee1.ytt9.yachtsale.us/h1)
+### [聚缘阁禁闻导航](http://beeew.ytt9.yachtsale.us/h1)
 
-### [动态网加密入口](http://b1gg.ytt9.yachtsale.us/a61/hao/e555f)
+### [动态网加密入口](http://b1bb.ytt9.yachtsale.us/a61/hao/e555f)
 
-### [新唐人高速入口](http://bww1.ytt9.yachtsale.us/a61/hao/e5f)
+### [新唐人高速入口](http://bwww3.ytt9.yachtsale.us/a61/hao/e5f)
 
-### [大纪元高速入口](http://b1nn.ytt9.yachtsale.us/a61/yyy/f7t)
+### [大纪元高速入口](http://b1nn44.ytt9.yachtsale.us/a61/yyy/f7t)
 
-### [明慧网高速入口](http://b441.ytt9.yachtsale.us/a61/ooo/f3t)
+### [明慧网高速入口](http://b441ww.ytt9.yachtsale.us/a61/ooo/f3t)
 
-### [退党网高速入口](http://b122.ytt9.yachtsale.us/a61/uuu/f8t)
+### [退党网高速入口](http://b122aa.ytt9.yachtsale.us/a61/uuu/f8t)
 
-### [禁闻网高速入口](http://b881.ytt9.yachtsale.us/a61/ppp/e16f)
+### [禁闻网高速入口](http://b881ww3.ytt9.yachtsale.us/a61/ppp/e16f)
 
 ***
 
