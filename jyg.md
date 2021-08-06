@@ -27,17 +27,17 @@ https://git.io/聚缘阁翻墙
 
 ### [聚缘阁禁闻导航](http://beeew.n2.neuroni.ch/h1)
 
-### [动态网加密入口](http://b1bb.n2.neuroni.ch/a61/hao/e555f)
+### [动态网加密入口](http://b44b.n2.neuroni.ch/a61/hao/e555f)
 
-### [新唐人高速入口](http://bwww3.n2.neuroni.ch/a61/hao/e5f)
+### [新唐人高速入口](http://bw443.n2.neuroni.ch/a61/hao/e5f)
 
-### [大纪元高速入口](http://b1nn44.n2.neuroni.ch/a61/yyy/f7t)
+### [大纪元高速入口](http://b7744.n2.neuroni.ch/a61/yyy/f7t)
 
-### [明慧网高速入口](http://b441ww.n2.neuroni.ch/a61/ooo/f3t)
+### [明慧网高速入口](http://b47w.n2.neuroni.ch/a61/ooo/f3t)
 
-### [退党网高速入口](http://b122aa.n2.neuroni.ch/a61/uuu/f8t)
+### [退党网高速入口](http://b77a.n2.neuroni.ch/a61/uuu/f8t)
 
-### [禁闻网高速入口](http://b881ww3.n2.neuroni.ch/a61/ppp/e16f)
+### [禁闻网高速入口](http://b77w3.n2.neuroni.ch/a61/ppp/e16f)
 
 ***
 
