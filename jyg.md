@@ -23,21 +23,21 @@ https://git.io/聚缘阁翻墙
 
 一键点击 轻松翻墙
 
-### [聚缘阁视频网](http://bdda.n2.neuroni.ch/tv)
+### [聚缘阁视频网](http://b88a.n2.neuroni.ch/tv)
 
-### [聚缘阁禁闻导航](http://b66w.n2.neuroni.ch/h1)
+### [聚缘阁禁闻导航](http://b877.n2.neuroni.ch/h1)
 
-### [动态网加密入口](http://77u33.ktt5.k4gsl.org/a61/hao/e555f)
+### [动态网加密入口](http://77kk.ktt5.k4gsl.org/a61/hao/e555f)
 
-### [新唐人高速入口](http://888443.ktt5.k4gsl.org/a61/hao/e5f)
+### [新唐人高速入口](http://8tt.ktt5.k4gsl.org/a61/hao/e5f)
 
-### [大纪元高速入口](http://b5tt554.ktt5.k4gsl.org/a61/yyy/f7t)
+### [大纪元高速入口](http://b5tpp.ktt5.k4gsl.org/a61/yyy/f7t)
 
-### [明慧网高速入口](http://b44gg4.ktt5.k4gsl.org/a61/ooo/f3t)
+### [明慧网高速入口](http://byy.ktt5.k4gsl.org/a61/ooo/f3t)
 
-### [退党网高速入口](http://bggkk.ktt5.k4gsl.org/a61/uuu/f8t)
+### [退党网高速入口](http://b888.ktt5.k4gsl.org/a61/uuu/f8t)
 
-### [禁闻网高速入口](http://b22gg3.ktt5.k4gsl.org/a61/ppp/e16f)
+### [禁闻网高速入口](http://booo.ktt5.k4gsl.org/a61/ppp/e16f)
 
 ***
 
