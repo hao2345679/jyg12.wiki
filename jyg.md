@@ -23,21 +23,22 @@ https://git.io/聚缘阁翻墙
 
 一键点击 轻松翻墙
 
-### [聚缘阁视频网](http://b441.tth2.theyachtbreak.co.uk/tv)
+### [聚缘阁视频网](https://weibo.ws/ppFeMl)
 
-### [聚缘阁禁闻导航](http://b44.tth2.theyachtbreak.co.uk/h1)
+### [聚缘阁禁闻导航](http://b44.haae.hungtnt.com/h1)
 
-### [动态网加密入口](http://4441.tth2.theyachtbreak.co.uk/ee2/rro/e555f)
+### [动态网加密入口](http://weibo.ws/jXyyhk)
 
-### [新唐人高速入口](http://b441.tth2.theyachtbreak.co.uk/ee2/rrf/e5f)
+### [新唐人高速入口](http://b44rghhhb1.haae.hungtnt.com/ee2/rrf/e5f)
 
-### [大纪元高速入口](http://b441.tth2.theyachtbreak.co.uk/ee2/bbby/f7t)
+### [大纪元高速入口](http://b44hh1.haae.hungtnt.com/ee2/bbby/f7t)
 
-### [明慧网高速入口](http://b441.tth2.theyachtbreak.co.uk/ee2/onnn/f3t)
+### [明慧网高速入口](http://b4hhh41.haae.hungtnt.com/ee2/onnn/f3t)
 
-### [退党网高速入口](http://b44ee.tth2.theyachtbreak.co.uk/ee2/ooo/f8t)
+### [退党网高速入口](http://b4hhh4ee.haae.hungtnt.com/ee2/ooo/f8t)
 
-### [禁闻网高速入口](http://bn44n1.tth2.theyachtbreak.co.uk/ee2/xxx/e16f)
+### [禁闻网高速入口](http://bnoo44n1.haae.hungtnt.com/ee2/xxx/e16f)
+
 
 ***
 
