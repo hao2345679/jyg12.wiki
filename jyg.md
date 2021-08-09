@@ -23,21 +23,21 @@ https://git.io/聚缘阁翻墙
 
 一键点击 轻松翻墙
 
-### [聚缘阁视频网](http://455e55p.ktt5.k4gsl.org/tv)
+### [聚缘阁视频网](http://45555p.ktt5.k4gsl.org/tv)
 
-### [聚缘阁禁闻导航](http://44uueuu.ktt5.k4gsl.org/h1)
+### [聚缘阁禁闻导航](http://44uhhu.ktt5.k4gsl.org/h1)
 
-### [动态网加密入口](http://77444e.ktt5.k4gsl.org/a61/hao/e555f)
+### [动态网加密入口](http://7hhhe.ktt5.k4gsl.org/a61/hao/e555f)
 
-### [新唐人高速入口](http://844e4.ktt5.k4gsl.org/a61/hao/e5f)
+### [新唐人高速入口](http://hhh4.ktt5.k4gsl.org/a61/hao/e5f)
 
-### [大纪元高速入口](http://444ep.ktt5.k4gsl.org/a61/yyy/f7t)
+### [大纪元高速入口](http://4hhhp.ktt5.k4gsl.org/a61/yyy/f7t)
 
-### [明慧网高速入口](http://44e43.ktt5.k4gsl.org/a61/ooo/f3t)
+### [明慧网高速入口](http://44ehh3.ktt5.k4gsl.org/a61/ooo/f3t)
 
-### [退党网高速入口](http://66e664.ktt5.k4gsl.org/a61/uuu/f8t)
+### [退党网高速入口](http://6hhh.ktt5.k4gsl.org/a61/uuu/f8t)
 
-### [禁闻网高速入口](http://666e6o.ktt5.k4gsl.org/a61/ppp/e16f)
+### [禁闻网高速入口](http://6hhhh.ktt5.k4gsl.org/a61/ppp/e16f)
 
 ***
 
