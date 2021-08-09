@@ -23,9 +23,9 @@ https://git.io/聚缘阁翻墙
 
 一键点击 轻松翻墙
 
-### [聚缘阁视频网](http://b88a.n2.neuroni.ch/tv)
+### [聚缘阁视频网](http://444p.ktt5.k4gsl.org/tv)
 
-### [聚缘阁禁闻导航](http://b877.n2.neuroni.ch/h1)
+### [聚缘阁禁闻导航](http://444p.ktt5.k4gsl.org/h1)
 
 ### [动态网加密入口](http://77444.ktt5.k4gsl.org/a61/hao/e555f)
 
