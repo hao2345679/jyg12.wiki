@@ -27,17 +27,17 @@ https://git.io/聚缘阁翻墙
 
 ### [聚缘阁禁闻导航](http://b44.haae.hungtnt.com/h1)
 
-### [动态网加密入口](http://it.imog.info/bbs/e998e)
+### [动态网加密入口](http://it.imog.info/eee/e998e)
 
-### [新唐人高速入口](http://it.imog.info/bbs/e5f)
+### [新唐人高速入口](http://it.imog.info/eee/e5f)
 
-### [大纪元高速入口](http://it.imog.info/bbs/f7t)
+### [大纪元高速入口](http://it.imog.info/eee/f7t)
 
-### [明慧网高速入口](http://it.imog.info/bbs/f3t)
+### [明慧网高速入口](http://it.imog.info/eee/f3t)
 
-### [退党网高速入口](http://it.imog.info/bbs/f8t)
+### [退党网高速入口](http://it.imog.info/eee/f8t)
 
-### [禁闻网高速入口](http://it.imog.info/bbs/e16f)
+### [禁闻网高速入口](http://it.imog.info/eee/e16f)
 
 
 ***
