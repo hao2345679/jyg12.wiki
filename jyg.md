@@ -23,6 +23,8 @@ https://git.io/聚缘阁翻墙
 
 一键点击 轻松翻墙
 
+### [聚缘阁禁闻导航](https://jygdh.fei99.workers.dev/)
+
 ### [聚缘阁视频网](https://holy-moon-51d2.254oij.workers.dev)
 
 ### [动态网加密入口](http://cs.caixa.me/eee/e998e)
