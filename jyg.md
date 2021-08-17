@@ -24,11 +24,11 @@ https://git.io/聚缘阁翻墙
 一键点击 轻松翻墙
 
 
-### [动态网加密入口](http://ssoo.semantica-team.com/eeec/e998e)
+### [动态网加密入口](https://flat-mode-a31e.gew3.workers.dev/eeec/e998e)
 
-### [新唐人高速入口](http://ssoo.semantica-team.com/eeec/e5f)
+### [新唐人高速入口](https://flat-mode-a31e.gew3.workers.dev/eeec/e5f)
 
-### [大纪元高速入口](http://ssoo.semantica-team.com/eeec/f7t)
+### [大纪元高速入口](https://flat-mode-a31e.gew3.workers.dev/eeec/f7t)
 
 ### [明慧网高速入口](http://ssoo.semantica-team.com/eeec/f3t)
 
