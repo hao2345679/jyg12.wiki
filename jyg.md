@@ -24,17 +24,17 @@ https://git.io/聚缘阁翻墙
 一键点击 轻松翻墙
 
 
-### [动态网加密入口](http://stz.streetwiderecovery.com/cccc/e998e)
+### [动态网加密入口](https://blue-tree-7b9c.reeww.workers.dev/cccc/e998e)
 
-### [新唐人高速入口](http://stz.streetwiderecovery.com/aaaa/e5f)
+### [新唐人高速入口](https://blue-tree-7b9c.reeww.workers.dev/aaaa/e5f)
 
-### [大纪元高速入口](http://stz.streetwiderecovery.com/aaae/f7t)
+### [大纪元高速入口](https://blue-tree-7b9c.reeww.workers.dev/aaae/f7t)
 
-### [明慧网高速入口](http://stz.streetwiderecovery.com/ggge/f3t)
+### [明慧网高速入口](https://blue-tree-7b9c.reeww.workers.dev/ggge/f3t)
 
-### [退党网高速入口](http://stz.streetwiderecovery.com/cccg/f8t)
+### [退党网高速入口](https://blue-tree-7b9c.reeww.workers.dev/cccg/f8t)
 
-### [禁闻网高速入口](http://stz.streetwiderecovery.com/hhhj/e16f)
+### [禁闻网高速入口](https://blue-tree-7b9c.reeww.workers.dev/hhhj/e16f)
 
 
 ***
