@@ -27,7 +27,7 @@ https://git.io/聚缘阁翻墙
 
 ### [动态网加密入口](https://white-hat-2eee.wewlpj.workers.dev/aaae/y555f)
 
-### [新唐人高速入口](https://white-hat-2eee.wewlpj.workers.dev/ttcc/y5f)
+### [新唐人高速入口](https://floral-rain-421a.reeww.workers.dev/ttcc/y5f)
 
 ### [大纪元高速入口](https://white-hat-2eee.wewlpj.workers.dev/mttt/y7t)
 
