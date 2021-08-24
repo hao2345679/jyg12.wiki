@@ -23,7 +23,7 @@ https://git.io/聚缘阁翻墙
 
 一键点击 轻松翻墙
 
-
+### [聚缘阁视频入口](https://little-disk-3e3b.reeww.workers.dev)
 
 ### [动态网加密入口](https://666d.gasr.workers.dev/aa5/y555f)
 
