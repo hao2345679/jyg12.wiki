@@ -26,17 +26,18 @@ https://git.io/聚缘阁翻墙
 
 
 
-### [动态网加密入口](http://c1.cgtutor.com/ayyc/y555f)
 
-### [新唐人高速入口](http://c1.cgtutor.com/syyc/y5f)
+### [动态网加密入口](https://green-mountain-ad98.reeww.workers.dev/ayyc/y555f)
 
-### [大纪元高速入口](http://c1.cgtutor.com/yyy/y7t)
+### [新唐人高速入口](https://green-mountain-ad98.reeww.workers.dev/syyc/y5f)
 
-### [明慧网高速入口](http://c1.cgtutor.com/tyysb/y3t)
+### [大纪元高速入口](https://green-mountain-ad98.reeww.workers.dev/yyy/y7t)
 
-### [退党网高速入口](http://c1.cgtutor.com/bbbsy/y8t)
+### [明慧网高速入口](https://green-mountain-ad98.reeww.workers.dev/tyysb/y3t)
 
-### [禁闻网高速入口](http://c1.cgtutor.com/thhh/y16f)
+### [退党网高速入口](https://green-mountain-ad98.reeww.workers.dev/bbbsy/y8t)
+
+### [禁闻网高速入口](https://green-mountain-ad98.reeww.workers.dev/thhh/y16f)
 
 
 ***
