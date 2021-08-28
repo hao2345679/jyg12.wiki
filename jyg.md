@@ -40,7 +40,6 @@ https://git.io/聚缘阁翻墙
 
 ### [禁闻网高速入口](https://j2.f32.workers.dev/thhh/y16f)
 
-### [禁闻网高速入口](https://j1.f32.workers.dev/thhh/y16f)
 
 
 ***
