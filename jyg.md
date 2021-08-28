@@ -37,7 +37,7 @@ https://git.io/聚缘阁翻墙
 
 ### [退党网高速入口](https://green-mountain-ad98.reeww.workers.dev/bbbsy/y8t)
 
-### [禁闻网高速入口](https://green-mountain-ad98.reeww.workers.dev/thhh/y16f)
+### [禁闻网高速入口](https://j1.f32.workers.dev/thhh/y16f)
 
 
 ***
