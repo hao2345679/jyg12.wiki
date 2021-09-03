@@ -23,8 +23,7 @@ https://git.io/聚缘阁翻墙
 
 一键点击 轻松翻墙
 
-
-
+### [聚缘阁视频网站](https://muddy-breeze-a798.reeww.workers.dev)
 
 ### [动态网加密入口](https://wild-band-e4d5.reeww.workers.dev/thh/j555f)
 
