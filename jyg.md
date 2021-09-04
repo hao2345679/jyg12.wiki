@@ -23,6 +23,10 @@ https://git.io/聚缘阁翻墙
 
 一键点击 轻松翻墙
 
+
+
+### [聚缘阁视频网站](https://tight-sun-523d.dawew3.workers.dev/)
+
 ### [动态网加密入口](https://blue-resonance-4afc.dawew3.workers.dev/auuc/y555f)
 
 ### [新唐人高速入口](https://blue-resonance-4afc.dawew3.workers.dev/uuft/y5f)
