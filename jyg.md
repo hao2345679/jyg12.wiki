@@ -23,21 +23,17 @@ https://git.io/聚缘阁翻墙
 
 一键点击 轻松翻墙
 
-### [聚缘阁禁闻导航](https://lucky-field-be24.rwyw43.workers.dev/)
+### [动态网加密入口](https://gyy5.rwyw43.workers.dev/auuc/y555f)
 
-### [聚缘阁视频网站](https://tight-sun-523d.dawew3.workers.dev/)
+### [新唐人高速入口](https://gyy5.rwyw43.workers.dev/uuft/y5f)
 
-### [动态网加密入口](https://geww.tou138926.workers.dev/auuc/y555f)
+### [大纪元高速入口](https://gyy5.rwyw43.workers.dev/ccct/y7t)
 
-### [新唐人高速入口](https://geww.tou138926.workers.dev/uuft/y5f)
+### [明慧网高速入口](https://gyy5.rwyw43.workers.dev/twww/y3t)
 
-### [大纪元高速入口](https://geww.tou138926.workers.dev/ccct/y7t)
+### [退党网高速入口](https://gyy5.rwyw43.workers.dev/bbeery/y8t)
 
-### [明慧网高速入口](https://geww.tou138926.workers.dev/twww/y3t)
-
-### [退党网高速入口](https://geww.tou138926.workers.dev/bbeery/y8t)
-
-### [禁闻网高速入口](https://geww.tou138926.workers.dev/tnnn/y16f)
+### [禁闻网高速入口](https://gyy5.rwyw43.workers.dev/tnnn/y16f)
 
 
 
