@@ -25,7 +25,7 @@ https://git.io/聚缘阁翻墙
 
 ### [聚缘阁视频网站](https://nameless-frog-617a.qarfew.workers.dev/)
 
-### [聚缘阁禁闻导航](https://cool-band-2473.qarfew.workers.dev/)
+### [聚缘阁禁闻导航](https://silent-leaf-cc3f.lian.workers.dev/)
 
 ### [动态网加密入口](https://flat-snow-ecef.eww3.workers.dev/aoov/y555f)
 
