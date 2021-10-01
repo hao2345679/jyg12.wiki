@@ -23,7 +23,7 @@ https://git.io/聚缘阁翻墙
 
 一键点击 轻松翻墙
 
-### [聚缘阁视频网站](https://lucky-pine-77d5.rsaa.workers.dev/)
+### [聚缘阁视频网站](http://vt.vaqueras.com/)
 
 ### [动态网加密入口](http://at.almacen23.es/ahjjc/y555f)
 
