@@ -23,7 +23,7 @@ https://git.io/聚缘阁翻墙
 
 一键点击 轻松翻墙
 
-### [聚缘阁视频入口](http://az.avis-solutions.com)
+### [聚缘阁视频入口](https://silent-silence-1384.lian.workers.dev/)
 
 ### [动态网加密入口](http://at.almacen23.es/ahjjc/y555f)
 
