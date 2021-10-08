@@ -24,17 +24,17 @@ https://git.io/聚缘阁翻墙
 一键点击 轻松翻墙
 
 
-### [动态网加密入口](http://at.almacen23.es/ahjjc/y555f)
+### [动态网加密入口](https://11y.yooniks.com/aaae/y555f)
 
-### [新唐人高速入口](http://at.almacen23.es/chjj/y5f)
+### [新唐人高速入口](https://11y.yooniks.com/ttcc/y5f)
 
-### [大纪元高速入口](http://at.almacen23.es/chjj/y7t)
+### [大纪元高速入口](https://11y.yooniks.com/mttt/y7t)
 
-### [明慧网高速入口](http://at.almacen23.es/tyoo/y3t)
+### [明慧网高速入口](https://11y.yooniks.com/ttbb/y3t)
 
-### [退党网高速入口](http://at.almacen23.es/bkkk/y8t)
+### [退党网高速入口](https://11y.yooniks.com/ttuyy/y8t)
 
-### [禁闻网高速入口](http://at.almacen23.es/ccvy/y16f)
+### [禁闻网高速入口](https://11y.yooniks.com/ttkk/y16f)
 
 ***
 
