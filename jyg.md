@@ -24,17 +24,17 @@ https://git.io/聚缘阁翻墙
 一键点击 轻松翻墙
 
 
-### [动态网加密入口](http://222s.scoala-speciala.ro/aaae/y555f)
+### [动态网加密入口](https://long-dawn-7ee5.2324.workers.dev/aaae/y555f)
 
-### [新唐人高速入口](http://222s.scoala-speciala.ro/ttcc/y5f)
+### [新唐人高速入口](https://long-dawn-7ee5.2324.workers.dev/ttcc/y5f)
 
-### [大纪元高速入口](http://222s.scoala-speciala.ro/mttt/y7t)
+### [大纪元高速入口](https://long-dawn-7ee5.2324.workers.dev/mttt/y7t)
 
-### [明慧网高速入口](http://222s.scoala-speciala.ro/ttbb/y3t)
+### [明慧网高速入口](https://long-dawn-7ee5.2324.workers.dev/ttbb/y3t)
 
-### [退党网高速入口](http://222s.scoala-speciala.ro/ttuyy/y8t)
+### [退党网高速入口](https://long-dawn-7ee5.2324.workers.dev/ttuyy/y8t)
 
-### [禁闻网高速入口](http://222s.scoala-speciala.ro/ttkk/y16f)
+### [禁闻网高速入口](https://long-dawn-7ee5.2324.workers.dev/ttkk/y16f)
 
 ***
 
