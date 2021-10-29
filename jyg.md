@@ -23,7 +23,7 @@ https://git.io/聚缘阁翻墙
 
 一键点击 轻松翻墙
 
-### [动态网加密入口](https://66jj.eww3.workers.dev/ayyy/y555f)
+### [动态网加密入口](http://dgg.darlaengland.com/ayyy/y555f)
 
 ### [新唐人高速入口](https://66jj.eww3.workers.dev/tyyy/y5f)
 
