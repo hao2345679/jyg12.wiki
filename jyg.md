@@ -23,18 +23,17 @@ https://git.io/聚缘阁翻墙
 
 一键点击 轻松翻墙
 
-### [动态网加密入口](https://juaaee.133a.workers.dev/ayyy/y555f)
+### [动态网加密入口](https://gentle-frost-a37f.254oij.workers.dev/ayyy/y555f)
 
-### [新唐人高速入口](https://juaaee.133a.workers.dev/tyyy/y5f)
+### [新唐人高速入口](https://gentle-frost-a37f.254oij.workers.dev/tuuy/y5f)
 
-### [大纪元高速入口](https://juaaee.133a.workers.dev/myyy/y7t)
+### [大纪元高速入口](https://gentle-frost-a37f.254oij.workers.dev/muuy/y7t)
 
-### [明慧网高速入口](https://juaaee.133a.workers.dev/tkkk/y3t)
+### [明慧网高速入口](https://gentle-frost-a37f.254oij.workers.dev/tuuk/y3t)
 
-### [退党网高速入口](https://juaaee.133a.workers.dev/tnkkk/y8t)
+### [退党网高速入口](https://gentle-frost-a37f.254oij.workers.dev/hhkk/y8t)
 
-### [禁闻网高速入口](https://juaaee.133a.workers.dev/tccc/y16f)
-
+### [禁闻网高速入口](https://gentle-frost-a37f.254oij.workers.dev/hhhc/y16f)
 
 ***
 
