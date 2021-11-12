@@ -23,7 +23,7 @@ https://git.io/聚缘阁翻墙
 
 一键点击 轻松翻墙
 
-### [聚缘阁禁闻导航](https://morning-snowflake-c231.jygtv.workers.dev/)
+### [聚缘阁禁闻导航](https://shrill-block-a776.3ee.workers.dev/)
 
 ### [动态网加密入口](https://royal-glade-dba0.f32.workers.dev/ayyy/y555f)
 
