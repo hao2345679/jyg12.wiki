@@ -25,7 +25,7 @@ https://git.io/聚缘阁翻墙
 
 ### [聚缘阁视频网站](http://ytv.ykjdg.com)
 
-### [聚缘阁禁闻导航](https://shrill-flower-d0ce.rsaa.workers.dev/)
+### [聚缘阁禁闻导航](http://tdh.tilvey.com)
 
 ### [动态网加密入口](http://git.aktie.mx/ayyy/y555f)
 
