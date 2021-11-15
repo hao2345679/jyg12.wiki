@@ -23,7 +23,7 @@ https://git.io/聚缘阁翻墙
 
 一键点击 轻松翻墙
 
-### [聚缘阁视频网站](http://ytv.ykjdg.com)
+### [聚缘阁视频网站](http://atv.avanatro.ch)
 
 ### [聚缘阁禁闻导航](http://adh.avanatro.ch)
 
