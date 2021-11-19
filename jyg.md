@@ -23,9 +23,9 @@ https://git.io/聚缘阁翻墙
 
 一键点击 轻松翻墙
 
-### [聚缘阁视频网站](http://tv1.asse2.xyz)
+### [聚缘阁视频网站](http://v1.aewa6.ml)
 
-### [聚缘阁禁闻导航](http://adh.avanatro.ch)
+### [聚缘阁禁闻导航](http://d1.aewa6.ml)
 
 ### [动态网加密入口](http://vva.fawwa.xyz/ayayy/y555f)
 
