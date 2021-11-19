@@ -23,6 +23,8 @@ https://git.io/聚缘阁翻墙
 
 一键点击 轻松翻墙
 
+### [本站宣传网址http://yun.ir/jyg](http://yun.ir/jyg)
+
 ### [聚缘阁视频网站](http://v1.aewa6.ml)
 
 ### [聚缘阁禁闻导航](http://d1.aewa6.ml)
