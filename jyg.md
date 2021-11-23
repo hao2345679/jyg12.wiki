@@ -29,17 +29,17 @@ https://git.io/聚缘阁翻墙
 
 ### [聚缘阁禁闻导航](http://d1.aewa6.ml)
 
-### [动态网加密入口](http://dl1.aewa3.ml/aggg/y555f)
+### [动态网加密入口](http://g1.aewb5.tk/aggg/y555f)
 
-### [新唐人高速入口](http://dl1.aewa3.ml/teeee/y5f)
+### [新唐人高速入口](http://g1.aewb5.tk/teeee/y5f)
 
-### [大纪元高速入口](http://dl1.aewa3.ml/meeee/y7t)
+### [大纪元高速入口](http://g1.aewb5.tk/meeee/y7t)
 
-### [明慧网高速入口](http://dl1.aewa3.ml/teeee/y3t)
+### [明慧网高速入口](http://g1.aewb5.tk/teeee/y3t)
 
-### [退党网高速入口](http://dl1.aewa3.ml/heee/y8t)
+### [退党网高速入口](http://g1.aewb5.tk/heee/y8t)
 
-### [禁闻网高速入口](http://dl1.aewa3.ml/hee33/y16f)
+### [禁闻网高速入口](http://g1.aewb5.tk/hee33/y16f)
 
 ***
 
