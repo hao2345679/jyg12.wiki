@@ -39,7 +39,7 @@ https://git.io/聚缘阁翻墙
 
 ### [退党网高速入口](http://g1.aewb5.tk/heee/y8t)
 
-### [禁闻网高速入口](http://g1.aewb5.tk/hee33/y16f)
+### [看中国高速入口](http://g1.aewb5.tk/hee33/y11f)
 
 ***
 
