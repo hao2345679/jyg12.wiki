@@ -15,9 +15,7 @@
 ***
 【重要公告】本站新的网址：
 
-https://git.io/jyg12
-
-https://git.io/聚缘阁翻墙
+https://yun.ir/jyg2
 
 ***
 
