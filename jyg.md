@@ -21,23 +21,21 @@ https://yun.ir/jyg2
 
 一键点击 轻松翻墙
 
-### [本站宣传网址http://yun.ir/jyg](https://yun.ir/jyg)
+### [聚缘阁视频网站](https://yun.ir/aa5)
 
-### [聚缘阁视频网站](http://v2.49ed.tk)
+### [聚缘阁禁闻导航](https://yun.ir/aa5)
 
-### [聚缘阁禁闻导航](http://d1.aewa6.ml)
+### [动态网加密入口](https://yun.ir/aa5)
 
-### [动态网加密入口](http://f8.ffa-trading.nl/atttt/y555f)
+### [新唐人高速入口](https://yun.ir/aa5)
 
-### [新唐人高速入口](http://f8.ffa-trading.nl/teettt/y5f)
+### [大纪元高速入口](https://yun.ir/aa5)
 
-### [大纪元高速入口](http://f8.ffa-trading.nl/meettte/y7t)
+### [明慧网高速入口](https://yun.ir/aa5)
 
-### [明慧网高速入口](http://f8.ffa-trading.nl/tttte/y3t)
+### [退党网高速入口](https://yun.ir/aa5)
 
-### [退党网高速入口](http://f8.ffa-trading.nl/httte/y8t)
-
-### [看中国高速入口](http://f8.ffa-trading.nl/httt33/y11f)
+### [看中国高速入口](https://yun.ir/aa5)
 
 ***
 
