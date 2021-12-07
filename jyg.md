@@ -27,17 +27,17 @@ https://yun.ir/jyg2
 
 ### [聚缘阁禁闻导航](http://d1.aewa6.ml)
 
-### [动态网加密入口](http://1q.3l736.xyz/atttt/y555f)
+### [动态网加密入口](http://f8.ffa-trading.nl/atttt/y555f)
 
-### [新唐人高速入口](http://1q.3l736.xyz/teettt/y5f)
+### [新唐人高速入口](http://f8.ffa-trading.nl/teettt/y5f)
 
-### [大纪元高速入口](http://1q.3l736.xyz/meettte/y7t)
+### [大纪元高速入口](http://f8.ffa-trading.nl/meettte/y7t)
 
-### [明慧网高速入口](http://1q.3l736.xyz/tttte/y3t)
+### [明慧网高速入口](http://f8.ffa-trading.nl/tttte/y3t)
 
-### [退党网高速入口](http://1q.3l736.xyz/httte/y8t)
+### [退党网高速入口](http://f8.ffa-trading.nl/httte/y8t)
 
-### [看中国高速入口](http://1q.3l736.xyz/httt33/y11f)
+### [看中国高速入口](http://f8.ffa-trading.nl/httt33/y11f)
 
 ***
 
