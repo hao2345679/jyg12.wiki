@@ -21,7 +21,7 @@ https://yun.ir/jyg2
 
 一键点击 轻松翻墙
 
-### [聚缘阁视频网站](https://yun.ir/aa5)
+### [聚缘阁视频网站](http://22e.ther3.cf/aaaa/e5677u)
 
 ### [聚缘阁禁闻导航](http://rt.juav3.ga/haaa/e333t)
 
