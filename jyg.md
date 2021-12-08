@@ -27,7 +27,7 @@ https://yun.ir/jyg2
 
 ### [动态网加密入口](http://rt.999t.thea.tl/haaa/e333y)
 
-### [新唐人高速入口](http://rt.juav3.ga/haaa/e5y)
+### [新唐人高速入口](http://rrrt.999t.thea.tl/haaa/e5y)
 
 ### [大纪元高速入口](http://rt.juav3.ga/haaa/e7u)
 
