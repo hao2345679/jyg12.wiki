@@ -23,19 +23,19 @@ https://yun.ir/jyg2
 
 ### [聚缘阁视频网站](https://yun.ir/aa5)
 
-### [聚缘阁禁闻导航](https://yun.ir/aa5)
+### [聚缘阁禁闻导航](http://rt.juav3.ga/haaa/e333t)
 
-### [动态网加密入口](https://yun.ir/aa5)
+### [动态网加密入口](http://rt.juav3.ga/haaa/e333y)
 
-### [新唐人高速入口](https://yun.ir/aa5)
+### [新唐人高速入口](http://rt.juav3.ga/haaa/e5y)
 
-### [大纪元高速入口](https://yun.ir/aa5)
+### [大纪元高速入口](http://rt.juav3.ga/haaa/e7u)
 
-### [明慧网高速入口](https://yun.ir/aa5)
+### [明慧网高速入口](http://rt.juav3.ga/haaa/e3u)
 
-### [退党网高速入口](https://yun.ir/aa5)
+### [退党网高速入口](http://rt.juav3.ga/haaa/e8u)
 
-### [看中国高速入口](https://yun.ir/aa5)
+### [看中国高速入口](http://rt.juav3.ga/haaa/e11u)
 
 ***
 
