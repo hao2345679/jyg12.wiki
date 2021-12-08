@@ -25,7 +25,7 @@ https://yun.ir/jyg2
 
 ### [聚缘阁禁闻导航](http://rt.juav3.ga/haaa/e333t)
 
-### [动态网加密入口](http://rt.juav3.ga/haaa/e333y)
+### [动态网加密入口](http://rt.999t.thea.tl/haaa/e333y)
 
 ### [新唐人高速入口](http://rt.juav3.ga/haaa/e5y)
 
