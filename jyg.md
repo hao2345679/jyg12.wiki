@@ -21,19 +21,19 @@ https://yun.ir/jyg2
 
 一键点击 轻松翻墙
 
-### [聚缘阁视频网站](http://22e.ther3.cf/aaaa/e5677u)
+### [聚缘阁视频网站](http://4t.5261r.xyz/aaaa/e555y)
 
-### [聚缘阁禁闻导航](http://rt.juav3.ga/haaa/e333t)
+### [聚缘阁禁闻导航](http://4t.5261r.xyz/haaa/e333t)
 
-### [动态网加密入口](http://rt.999t.thea.tl/haaa/e333y)
+### [动态网加密入口](http://4t.5261r.xyz/haaa/e333y)
 
-### [新唐人高速入口](http://rrrt.999t.thea.tl/haaa/e5y)
+### [新唐人高速入口](http://4t.5261r.xyz/haaa/e5y)
 
-### [大纪元高速入口](http://rt.juav3.ga/haaa/e7u)
+### [大纪元高速入口](http://4t.5261r.xyz/haaa/e7u)
 
-### [明慧网高速入口](http://rt.juav3.ga/haaa/e3u)
+### [明慧网高速入口](http://4t.5261r.xyz/haaa/e3u)
 
-### [退党网高速入口](http://rt.juav3.ga/haaa/e8u)
+### [退党网高速入口](http://4t.5261r.xyz/haaa/e8u)
 
 ### [看中国高速入口](http://rt.juav3.ga/haaa/e11u)
 
