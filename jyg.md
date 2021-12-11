@@ -21,21 +21,21 @@ https://yun.ir/jyg2
 
 一键点击 轻松翻墙
 
-### [聚缘阁视频网站](http://aer.acis.ro/aaaa/e555y)
+### [聚缘阁视频网站](http://2e.aewb4.ml/bbbbba/e555b)
 
-### [聚缘阁禁闻导航](http://aer.acis.ro/haaa/e333t)
+### [聚缘阁禁闻导航](http://2e.aewb4.ml/hbbbba/b333t)
 
-### [动态网加密入口](http://aer.acis.ro/haaa/e333y)
+### [动态网加密入口](http://2e.aewb4.ml/bbbbaa/b333y)
 
-### [新唐人高速入口](http://aer.acis.ro/haaa/e5y)
+### [新唐人高速入口](http://2e.aewb4.ml/bbbbaa/e5b)
 
-### [大纪元高速入口](http://aer.acis.ro/haaa/e7u)
+### [大纪元高速入口](http://2e.aewb4.ml/hbbbb/e7b)
 
-### [明慧网高速入口](http://aer.acis.ro/haaa/e3u)
+### [明慧网高速入口](http://2e.aewb4.ml/bbbbaa/e3b)
 
-### [退党网高速入口](http://aer.acis.ro/haaa/e8u)
+### [退党网高速入口](http://2e.aewb4.ml/bbbbba/e8b)
 
-### [看中国高速入口](http://aer.acis.ro/haaa/e11u)
+### [看中国高速入口](http://2e.aewb4.ml/bbbbaa/e11u)
 
 ***
 
