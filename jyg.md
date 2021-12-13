@@ -21,21 +21,21 @@ https://yun.ir/jyg2
 
 一键点击 轻松翻墙
 
-### [聚缘阁视频网站](http://2e.aewb4.ml/bbbbba/e555b)
+### [聚缘阁视频网站](http://2e.grt.graffitifoto.ch)
 
-### [聚缘阁禁闻导航](http://2e.aewb4.ml/hbbbba/b333t)
+### [聚缘阁禁闻导航](http://2ed.grt.graffitifoto.ch)
 
-### [动态网加密入口](http://2e.aewb4.ml/bbbbaa/b333y)
+### [动态网加密入口](http://2de.grt.graffitifoto.ch)
 
-### [新唐人高速入口](http://2e.aewb4.ml/bbbbaa/e5b)
+### [新唐人高速入口](http://2ed.grt.graffitifoto.ch)
 
-### [大纪元高速入口](http://2e.aewb4.ml/hbbbb/e7b)
+### [大纪元高速入口](http://2rre.grt.graffitifoto.ch)
 
-### [明慧网高速入口](http://2e.aewb4.ml/bbbbaa/e3b)
+### [明慧网高速入口](http://2err.grt.graffitifoto.ch)
 
-### [退党网高速入口](http://2e.aewb4.ml/bbbbba/e8b)
+### [退党网高速入口](http://2err.grt.graffitifoto.ch)
 
-### [看中国高速入口](http://2e.aewb4.ml/bbbbaa/e11u)
+### [看中国高速入口](http://2e22.aewb4.ml/bbbbaa/e11u)
 
 ***
 
