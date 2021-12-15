@@ -23,7 +23,7 @@ https://yun.ir/jyg2
 
 ### [聚缘阁禁闻导航](http://8eeee.zwoa2.tk/aaa/e333r)
 
-### [动态网加密入口](http://8eeee.zwoa2.tk/aaa/e333r)
+### [动态网加密入口](https://yun.ir/ww3)
 
 ### [新唐人高速入口](http://8eeee.zwoa2.tk/aaa/e5t)
 
