@@ -21,19 +21,18 @@ https://yun.ir/jyg2
 
 一键点击 轻松翻墙
 
-### [聚缘阁视频网站](http://c678.cgtutor.com/aaa/e333r)
+### [聚缘阁禁闻导航](http://8eeee.zwoa2.tk/aaa/e333r)
 
-### [聚缘阁禁闻导航](http://a2.zwoa.tk/aaa/e333r)
+### [动态网加密入口](http://8eeee.zwoa2.tk/aaa/e333r)
 
-### [动态网加密入口](http://a2.zwoa.tk/aaa/e333r)
+### [新唐人高速入口](http://8eeee.zwoa2.tk/aaa/e5t)
 
-### [新唐人高速入口](http://a2.zwoa.tk/aaa/e5t)
+### [大纪元高速入口](http://8eeee.zwoa2.tk/aaa/e7t)
 
-### [大纪元高速入口](http://a2.zwoa.tk/aaa/e7t)
+### [明慧网高速入口](http://8eeee.zwoa2.tk/aaa/e3t)
 
-### [明慧网高速入口](http://a2.zwoa.tk/aaa/e3t)
+### [退党网高速入口](http://8eeee.zwoa2.tk/aaa/e8t)
 
-### [退党网高速入口](http://a2.zwoa.tk/aaa/e8t)
 
 ***
 
