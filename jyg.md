@@ -21,21 +21,19 @@ https://yun.ir/jyg2
 
 一键点击 轻松翻墙
 
-### [聚缘阁视频网站](http://lamm.ledernc.com/aaa/e333r)
+### [聚缘阁视频网站](http://c678.cgtutor.com/aaa/e333r)
 
-### [聚缘阁禁闻导航](http://lamm.ledernc.com/aaa/e333r)
+### [聚缘阁禁闻导航](http://c678.cgtutor.com/aaa/e333r)
 
-### [动态网加密入口](http://lamm.ledernc.com/aaa/e333r)
+### [动态网加密入口](http://c678.cgtutor.com/aaa/e333r)
 
-### [新唐人高速入口](http://lamm.ledernc.com/aaa/e5t)
+### [新唐人高速入口](http://c678.cgtutor.com/aaa/e5t)
 
-### [大纪元高速入口](http://lamm.ledernc.com/aaa/e7t)
+### [大纪元高速入口](http://c678.cgtutor.com/aaa/e7t)
 
-### [明慧网高速入口](http://lamm.ledernc.com/aaa/e3t)
+### [明慧网高速入口](http://c678.cgtutor.com/aaa/e3t)
 
-### [退党网高速入口](http://lamm.ledernc.com/aaa/e8t)
-
-### [看中国高速入口](http://2e22.aewb4.ml/bbbbaa/e11u)
+### [退党网高速入口](http://c678.cgtutor.com/aaa/e8t)
 
 ***
 
