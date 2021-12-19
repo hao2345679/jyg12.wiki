@@ -25,7 +25,7 @@ https://yun.ir/jyg2
 
 ### [动态网加密入口](http://rre.rocaway.co.za/aaae/e666u)
 
-### [新唐人高速入口](http://rre.rocaway.co.za/aaa/e5t)
+### [新唐人高速入口](http://12.zwoa5.tk/aaa/e5t)
 
 ### [大纪元高速入口](http://rre.rocaway.co.za/aaa/e7t)
 
