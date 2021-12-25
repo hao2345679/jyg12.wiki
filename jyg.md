@@ -21,15 +21,15 @@ https://yun.ir/jyg2
 
 一键点击 轻松翻墙
 
-### [聚缘阁禁闻导航](http://3.eloop.elogs.com.au/aaa/e333r)
+### [聚缘阁禁闻导航](http://3kkd.eloop.elogs.com.au/aaa/e333r)
 
-### [动态网加密入口](http://3.eloop.elogs.com.au/aaae/e666u)
+### [动态网加密入口](http://3drre.eloop.elogs.com.au/aaae/e666u)
 
-### [新唐人高速入口](http://3.eloop.elogs.com.au/aaa/e5t)
+### [新唐人高速入口](http://3ddrrea.eloop.elogs.com.au/aaa/e5t)
 
-### [大纪元高速入口](http://3.eloop.elogs.com.au/aaa/e7t)
+### [大纪元高速入口](http://3667ui.eloop.elogs.com.au/aaa/e7t)
 
-### [明慧网高速入口](http://3.eloop.elogs.com.au/aaa/e3t)
+### [明慧网高速入口](http://33322.eloop.elogs.com.au/aaa/e3t)
 
 ### [退党网高速入口](http://3.eloop.elogs.com.au/aaa/e8t)
 
