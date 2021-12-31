@@ -23,9 +23,9 @@ https://yun.ir/jyg2
 
 ### [聚缘阁禁闻导航](https://1369.zwoa1.cf/aava/e333r)
 
-### [动态网加密入口](https://1369.zwoa1.cf/aaave/e666u)
+### [动态网加密入口](http://git.zwoa9.ml/aaave/e666u)
 
-### [新唐人高速入口](https://1369.zwoa1.cf/aaav/e5t)
+### [新唐人高速入口](http://git.zwoa9.ml/aaav/e5t)
 
 ### [大纪元高速入口](https://1369.zwoa1.cf/aaav/e7t)
 
