@@ -21,17 +21,17 @@ https://yun.ir/jyg2
 
 一键点击 轻松翻墙
 
-### [聚缘阁禁闻导航](https://1369.zwoa1.cf/aava/e333r)
+### [聚缘阁禁闻导航](http://vva.velkat.org/aava/e333r)
 
-### [动态网加密入口](http://git.zwoa9.ml/aaave/e666u)
+### [动态网加密入口](http://vva.velkat.org/aaave/e666u)
 
-### [新唐人高速入口](http://git.zwoa9.ml/aaav/e5t)
+### [新唐人高速入口](http://vva.velkat.org/aaav/e5t)
 
-### [大纪元高速入口](https://1369.zwoa1.cf/aaav/e7t)
+### [大纪元高速入口](http://vva.velkat.org/aaav/e7t)
 
-### [明慧网高速入口](https://1369.zwoa1.cf/aaav/e3t)
+### [明慧网高速入口](http://vva.velkat.org/aaav/e3t)
 
-### [退党网高速入口](https://1369.zwoa1.cf/aaav/e8t)
+### [退党网高速入口](http://vva.velkat.org/aaav/e8t)
 
 
 ***
