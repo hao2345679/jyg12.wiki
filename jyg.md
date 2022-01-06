@@ -21,17 +21,17 @@ https://yun.ir/jyg2
 
 一键点击 轻松翻墙
 
-### [聚缘阁禁闻导航](http://ku.kimlun.tw/aava/e333r)
+### [聚缘阁禁闻导航](http://ha.houzez.my/aava/e333r)
 
-### [动态网加密入口](http://ku.kimlun.tw/aaave/e666u)
+### [动态网加密入口](http://ha.houzez.my/aaave/e666u)
 
-### [新唐人高速入口](http://ku.kimlun.tw/aaav/e5t)
+### [新唐人高速入口](http://ha.houzez.my/aaav/e5t)
 
-### [大纪元高速入口](http://ku.kimlun.tw/aaav/e7t)
+### [大纪元高速入口](http://ha.houzez.my/aaav/e7t)
 
-### [明慧网高速入口](http://ku.kimlun.tw/aaav/e3t)
+### [明慧网高速入口](http://ha.houzez.my/aaav/e3t)
 
-### [退党网高速入口](http://ku.kimlun.tw/aaav/e8t)
+### [退党网高速入口](http://ha.houzez.my/aaav/e8t)
 
 
 ***
