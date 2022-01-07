@@ -21,17 +21,17 @@ https://yun.ir/jyg2
 
 一键点击 轻松翻墙
 
-### [聚缘阁禁闻导航](https://r4.v2553.xyz/aava/e333r)
+### [聚缘阁禁闻导航](http://321.zwoa7.cf/aava/e333r)
 
-### [动态网加密入口](https://r4.v2553.xyz/aaave/e666u)
+### [动态网加密入口](http://321.zwoa7.cf/aaave/e666u)
 
-### [新唐人高速入口](https://r4.v2553.xyz/aaav/e5t)
+### [新唐人高速入口](http://321.zwoa7.cf/aaav/e5t)
 
-### [大纪元高速入口](https://r4.v2553.xyz/aaav/e7t)
+### [大纪元高速入口](http://321.zwoa7.cf/aaav/e7t)
 
-### [明慧网高速入口](https://r4.v2553.xyz/aaav/e3t)
+### [明慧网高速入口](http://321.zwoa7.cf/aaav/e3t)
 
-### [退党网高速入口](https://r4.v2553.xyz/aaav/e8t)
+### [退党网高速入口](http://321.zwoa7.cf/aaav/e8t)
 
 
 ***
