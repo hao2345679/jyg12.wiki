@@ -23,15 +23,15 @@ https://yun.ir/jyg2
 
 ### [聚缘阁禁闻导航](https://dd2.kkae3.cf)
 
-### [动态网加密入口](https://g2.kecw5.gq/aaave/e666u)
+### [动态网加密入口](http://g4.aewb1.ml/aaave/e666u)
 
-### [新唐人高速入口](https://g2.kecw5.gq/aaav/e5t)
+### [新唐人高速入口](http://g4.aewb1.ml/aaav/e5t)
 
-### [大纪元高速入口](https://g2.kecw5.gq/aaav/e7t)
+### [大纪元高速入口](http://g4.aewb1.ml/aaav/e7t)
 
-### [明慧网高速入口](https://g2.kecw5.gq/aaav/e3t)
+### [明慧网高速入口](http://g4.aewb1.ml/aaav/e3t)
 
-### [退党网高速入口](https://g2.kecw5.gq/aaav/e8t)
+### [退党网高速入口](http://g4.aewb1.ml/aaav/e8t)
 
 
 ***
