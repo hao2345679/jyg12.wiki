@@ -21,7 +21,7 @@ https://yun.ir/jyg2
 
 一键点击 轻松翻墙
 
-### [聚缘阁禁闻导航](https://5a.aewv5.ml)
+### [聚缘阁禁闻导航](https://a1.aewb7.ml//bbbve/e12u)
 
 ### [动态网加密入口](https://a1.aewb7.ml//bbbve/e666u)
 
