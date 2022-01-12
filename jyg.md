@@ -15,7 +15,7 @@
 ***
 【重要公告】本站新的网址：
 
-https://yun.ir/jyg2
+https://dik.si/juyuange
 
 ***
 
