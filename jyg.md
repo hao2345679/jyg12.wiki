@@ -21,18 +21,21 @@ https://dik.si/juyuange
 
 一键点击 轻松翻墙
 
-### [聚缘阁禁闻导航](https://g6.kppr.cf)
+### [动态网加密入口](https://33e.u9a0f.xyz/afff/n333r)
 
-### [动态网加密入口](https://33e.u9a0f.xyz/bbbve/e666u)
+### [无界网加密入口](https://33e.u9a0f.xyz/afff/n12r)
 
-### [新唐人高速入口](https://33e.u9a0f.xyz/cccav/e5t)
+### [新唐人高速入口](https://33e.u9a0f.xyz/mmmg/e5n)
 
-### [大纪元高速入口](https://33e.u9a0f.xyz/aeee/e7t)
+### [大纪元高速入口](https://33e.u9a0f.xyz/yyyyy/e7n)
 
-### [明慧网高速入口](https://33e.u9a0f.xyz/vvvav/e3t)
+### [明慧网高速入口](https://33e.u9a0f.xyz/aakkk/e3m)
 
-### [退党网高速入口](https://a1.aewb7.ml/auuu/e8t)
+### [阿波罗高速入口](https://33e.u9a0f.xyz/aakkk/e13m)
 
+### [看中国高速入口](https://33e.u9a0f.xyz/aakkk/e11m)
+
+### [美国之音高速入口](https://33e.u9a0f.xyz/aakkk/e18m)
 
 ***
 
