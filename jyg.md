@@ -21,6 +21,8 @@ https://dik.si/juyuange
 
 一键点击 轻松翻墙
 
+### [聚缘阁禁闻导航](http://a1.tingå.se/)
+
 ### [动态网加密入口](https://jyg2.waba6.ga/afff/n333r)
 
 ### [无界网加密入口](https://jyg2.waba6.ga/afff/n12r)
