@@ -23,21 +23,21 @@ https://dik.si/juyuange
 
 ### [聚缘阁禁闻导航](https://885.fawwa.buzz)
 
-### [动态网加密入口](https://jyg5.waba9.ga/afff/n333r)
+### [动态网加密入口](https://36.jyg5.xyz/afff/n333r)
 
-### [无界网加密入口](https://jyg5.waba9.ga/afff/n12r)
+### [无界网加密入口](https://36.jyg5.xyz/afff/n12r)
 
-### [新唐人高速入口](https://jyg5.waba9.ga/mmmg/e5n)
+### [新唐人高速入口](https://36.jyg5.xyz/mmmg/e5n)
 
-### [大纪元高速入口](https://jyg5.waba9.ga/yyyyy/e7n)
+### [大纪元高速入口](https://36.jyg5.xyz/yyyyy/e7n)
 
-### [明慧网高速入口](https://jyg5.waba9.ga/aakkk/e3m)
+### [明慧网高速入口](https://36.jyg5.xyz/aakkk/e3m)
 
-### [阿波罗高速入口](https://jyg5.waba9.ga/aakkk/e13m)
+### [阿波罗高速入口](https://36.jyg5.xyz/aakkk/e13m)
 
-### [看中国高速入口](https://jyg5.waba9.ga/aakkk/e11m)
+### [看中国高速入口](https://36.jyg5.xyz/aakkk/e11m)
 
-### [美国之音高速入口](https://jyg5.waba9.ga/aakkk/e18m)
+### [美国之音高速入口](https://36.jyg5.xyz/aakkk/e18m)
 
 
 
