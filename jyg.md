@@ -21,7 +21,7 @@ https://dik.si/juyuange
 
 一键点击 轻松翻墙
 
-### [聚缘阁禁闻导航](https://885.fawwa.buzz)
+### [聚缘阁禁闻导航](https://young-shadow-675b.a225.workers.dev)
 
 ### [动态网加密入口](https://jyg22.waba2.gq/afff/n333r)
 
@@ -30,6 +30,8 @@ https://dik.si/juyuange
 ### [新唐人高速入口](https://jyg22.waba2.gq/mmmg/e5n)
 
 ### [大纪元高速入口](https://jyg22.waba2.gq/yyyyy/e7n)
+
+### [退党网高速入口](https://jyg22.waba2.gq/yyyyy/e8n)
 
 ### [明慧网高速入口](https://jyg22.waba2.gq/aakkk/e3m)
 
