@@ -21,26 +21,27 @@ https://dik.si/juyuange
 
 一键点击 轻松翻墙
 
-### [聚缘阁禁闻导航](https://young-shadow-675b.a225.workers.dev)
 
-### [动态网加密入口](https://jyg22.waba2.gq/afff/n333r)
 
-### [无界网加密入口](https://jyg22.waba2.gq/afff/n12r)
+### [聚缘阁禁闻导航](https://old-shadow-362b.a225.workers.dev/)
 
-### [新唐人高速入口](https://jyg22.waba2.gq/mmmg/e5n)
+### [动态网加密入口](https://j88.iooza2.gq/jyg/e444r)
 
-### [大纪元高速入口](https://jyg22.waba2.gq/yyyyy/e7n)
+### [无界网加密入口](https://j88.iooza2.gq/afff/n12r)
 
-### [退党网高速入口](https://jyg22.waba2.gq/yyyyy/e8n)
+### [新唐人高速入口](https://j88.iooza2.gq/mmmg/e5n)
 
-### [明慧网高速入口](https://jyg22.waba2.gq/aakkk/e3m)
+### [大纪元高速入口](https://j88.iooza2.gq/yyyyy/e7n)
 
-### [阿波罗高速入口](https://jyg22.waba2.gq/aakkk/e13m)
+### [退党网高速入口](https://j88.iooza2.gq/aakkk/e8m)
 
-### [看中国高速入口](https://jyg22.waba2.gq/aakkk/e11m)
+### [明慧网高速入口](https://j88.iooza2.gq/aakkk/e3m)
 
-### [美国之音高速入口](https://jyg22.waba2.gq/aakkk/e18m)
+### [阿波罗高速入口](https://j88.iooza2.gq/aakkk/e13m)
 
+### [看中国高速入口](https://j88.iooza2.gq/aakkk/e11m)
+
+### [美国之音高速入口](https://j88.iooza2.gq/aakkk/e18m)
 
 
 
