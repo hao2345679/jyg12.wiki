@@ -23,7 +23,7 @@ https://dik.si/juyuange
 
 
 
-### [聚缘阁禁闻导航](https://old-shadow-362b.a225.workers.dev/)
+### [聚缘阁禁闻导航](https://sparkling-band-eccf.f32.workers.dev)
 
 ### [动态网加密入口](https://j88.iooza2.gq/jyg/e444r)
 
