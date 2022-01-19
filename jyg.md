@@ -25,23 +25,23 @@ https://dik.si/juyuange
 
 ### [聚缘阁禁闻导航](https://sparkling-band-eccf.f32.workers.dev)
 
-### [动态网加密入口](https://147.iooza1.ml/jyg/e444r)
+### [动态网加密入口](https://jy7.fawwa.buzz/jyg/e444r)
 
-### [无界网加密入口](https://147.iooza1.ml/afff/n12r)
+### [无界网加密入口](https://jy7.fawwa.buzz/afff/n12r)
 
-### [新唐人高速入口](https://147.iooza1.ml/mmmg/e5n)
+### [新唐人高速入口](https://jy7.fawwa.buzz/mmmg/e5n)
 
-### [大纪元高速入口](https://147.iooza1.ml/yyyyy/e7n)
+### [大纪元高速入口](https://jy7.fawwa.buzz/yyyyy/e7n)
 
-### [退党网高速入口](https://147.iooza1.ml/aakkk/e8m)
+### [退党网高速入口](https://jy7.fawwa.buzz/aakkk/e8m)
 
-### [明慧网高速入口](https://147.iooza1.ml/aakkk/e3m)
+### [明慧网高速入口](https://jy7.fawwa.buzz/aakkk/e3m)
 
-### [阿波罗高速入口](https://147.iooza1.ml/aakkk/e13m)
+### [阿波罗高速入口](https://jy7.fawwa.buzz/aakkk/e13m)
 
-### [看中国高速入口](https://147.iooza1.ml/aakkk/e11m)
+### [看中国高速入口](https://jy7.fawwa.buzz/aakkk/e11m)
 
-### [美国之音高速入口](https://147.iooza1.ml/aakkk/e18m)
+### [美国之音高速入口](https://jy7.fawwa.buzz/aakkk/e18m)
 
 
 
