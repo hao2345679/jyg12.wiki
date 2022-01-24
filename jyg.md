@@ -21,6 +21,8 @@ https://dik.si/juyuange
 
 一键点击 轻松翻墙
 
+### [聚缘阁禁闻导航](https://lucky-dream-b1a8.f32.workers.dev)
+
 ### [动态网加密入口](https://goog.oooa6.ga/jyg/e444r)
 
 ### [无界网加密入口](https://goog.oooa6.ga/afff/n12r)
