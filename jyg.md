@@ -25,7 +25,7 @@ https://dik.si/juyuange
 
 ### [动态网加密入口](https://goog.oooa6.ga/jyg/e444r)
 
-### [无界网加密入口](https://goog.oooa6.ga/afff/n12r)
+### [无界网加密入口](https://vca.oooa7.cf/afff/n12r)
 
 ### [新唐人高速入口](https://goog.oooa6.ga/mmmg/e5n)
 
