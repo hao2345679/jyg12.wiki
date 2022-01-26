@@ -21,7 +21,7 @@ https://dik.si/juyuange
 
 一键点击 轻松翻墙
 
-### [聚缘阁视频网站](https://tight-term-826f.fwtg3.workers.dev)
+### [聚缘阁视频网站](https://v4.lian.workers.dev)
 
 ### [聚缘阁禁闻导航](https://lucky-dream-b1a8.f32.workers.dev)
 
