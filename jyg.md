@@ -21,27 +21,23 @@ https://dik.si/juyuange
 
 一键点击 轻松翻墙
 
-### [聚缘阁视频网站](https://tv2.f32.workers.dev)
+### [动态网加密入口](https://g3.jyg2.xyz/dwwe3/e444r)
 
-### [聚缘阁禁闻导航](https://lucky-dream-b1a8.f32.workers.dev)
+### [无界网加密入口](https://g3.jyg2.xyz/afff/n12r)
 
-### [动态网加密入口](https://4r.bftw9.tk/dwwe3/e444r)
+### [新唐人高速入口](https://g3.jyg2.xyz/mmmg/e5n)
 
-### [无界网加密入口](https://4r.bftw9.tk/afff/n12r)
+### [大纪元高速入口](https://g3.jyg2.xyz/yyyyy/e7n)
 
-### [新唐人高速入口](https://4r.bftw9.tk/mmmg/e5n)
+### [退党网高速入口](https://g3.jyg2.xyz/aakkk/e8m)
 
-### [大纪元高速入口](https://4r.bftw9.tk/yyyyy/e7n)
+### [明慧网高速入口](https://g3.jyg2.xyz/aakkk/e3m)
 
-### [退党网高速入口](https://4r.bftw9.tk/aakkk/e8m)
+### [阿波罗高速入口](https://g3.jyg2.xyz/aakkk/e13m)
 
-### [明慧网高速入口](https://4r.bftw9.tk/aakkk/e3m)
+### [看中国高速入口](https://g3.jyg2.xyz/aakkk/e11m)
 
-### [阿波罗高速入口](https://4r.bftw9.tk/aakkk/e13m)
-
-### [看中国高速入口](https://4r.bftw9.tk/aakkk/e11m)
-
-### [美国之音高速入口](https://4r.bftw9.tk/aakkk/e18m)
+### [美国之音高速入口](https://g3.jyg2.xyz/aakkk/e18m)
 
 
 
