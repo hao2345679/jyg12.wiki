@@ -23,23 +23,23 @@ https://dik.si/juyuange
 
 ### [聚缘阁禁闻导航](https://dh6.bftw7.tk)
 
-### [动态网加密入口](https://g5.dokuu.ga/dwwe3/u444r)
+### [动态网加密入口](http://g5.dokuu.ga/dwwe3/u444r)
 
-### [无界网加密入口](https://g5.dokuu.ga/afff/n12u)
+### [无界网加密入口](http://g5.dokuu.ga/afff/n12u)
 
-### [新唐人高速入口](https://g5.dokuu.ga/mmmg/e5u)
+### [新唐人高速入口](http://g5.dokuu.ga/mmmg/e5u)
 
-### [大纪元高速入口](https://g5.dokuu.ga/yyyyy/e7u)
+### [大纪元高速入口](http://g5.dokuu.ga/yyyyy/e7u)
 
-### [退党网高速入口](https://g5.dokuu.ga/aakkk/e8u)
+### [退党网高速入口](http://g5.dokuu.ga/aakkk/e8u)
 
-### [明慧网高速入口](https://g5.dokuu.ga/aakkk/e3m)
+### [明慧网高速入口](http://g5.dokuu.ga/aakkk/e3m)
 
-### [阿波罗高速入口](https://g5.dokuu.ga/ddddf/e13m)
+### [阿波罗高速入口](http://g5.dokuu.ga/ddddf/e13m)
 
-### [看中国高速入口](https://g5.dokuu.ga/vvvbb/e11m)
+### [看中国高速入口](http://g5.dokuu.ga/vvvbb/e11m)
 
-### [美国之音高速入口](https://g5.dokuu.ga/ggggt/e18m)
+### [美国之音高速入口](http://g5.dokuu.ga/ggggt/e18m)
 
 
 
