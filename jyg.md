@@ -25,21 +25,21 @@ https://dik.si/juyuange
 
 ### [动态网加密入口](https://667.jubbg.cf/dwwe3/u444r)
 
-### [无界网加密入口](https://667.jubbg.cf/afff/n12u)
+### [无界网加密入口](https://go.dokuu.tk/afff/n12u)
 
-### [新唐人高速入口](https://667.jubbg.cf/mmmg/e5u)
+### [新唐人高速入口](https://go.dokuu.tk/mmmg/e5u)
 
-### [大纪元高速入口](https://667.jubbg.cf/yyyyy/e7u)
+### [大纪元高速入口](https://go.dokuu.tk/yyyyy/e7u)
 
-### [退党网高速入口](https://667.jubbg.cf/aakkk/e8u)
+### [退党网高速入口](https://go.dokuu.tk/aakkk/e8u)
 
-### [明慧网高速入口](https://667.jubbg.cf/aakkk/e3m)
+### [明慧网高速入口](https://go.dokuu.tk/aakkk/e3m)
 
-### [阿波罗高速入口](https://667.jubbg.cf/ddddf/e13m)
+### [阿波罗高速入口](https://go.dokuu.tk/ddddf/e13m)
 
-### [看中国高速入口](https://667.jubbg.cf/vvvbb/e11m)
+### [看中国高速入口](https://go.dokuu.tk/vvvbb/e11m)
 
-### [美国之音高速入口](https://667.jubbg.cf/ggggt/e18m)
+### [美国之音高速入口](https://go.dokuu.tk/ggggt/e18m)
 
 
 
