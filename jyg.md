@@ -24,23 +24,23 @@ https://dik.si/juyuange
 
 ### [聚缘阁禁闻导航](https://dh6.bftw7.tk)
 
-### [动态网加密入口](https://123.jyg999.ml/dwwe3/u444r)
+### [动态网加密入口](https://32.uoopk.cf/dwwe3/u444r)
 
-### [无界网加密入口](https://123.jyg999.ml/afff/n12u)
+### [无界网加密入口](https://32.uoopk.cf/afff/n12u)
 
-### [新唐人高速入口](https://123.jyg999.ml/mmmg/e5u)
+### [新唐人高速入口](https://32.uoopk.cf/mmmg/e5u)
 
-### [大纪元高速入口](https://123.jyg999.ml/yyyyy/e7u)
+### [大纪元高速入口](https://32.uoopk.cf/yyyyy/e7u)
 
-### [退党网高速入口](https://123.jyg999.ml/aakkk/e8u)
+### [退党网高速入口](https://32.uoopk.cf/aakkk/e8u)
 
-### [明慧网高速入口](https://123.jyg999.ml/aakkk/e3m)
+### [明慧网高速入口](https://32.uoopk.cf/aakkk/e3m)
 
-### [阿波罗高速入口](https://123.jyg999.ml/ddddf/e13m)
+### [阿波罗高速入口](https://32.uoopk.cf/ddddf/e13m)
 
-### [看中国高速入口](https://123.jyg999.ml/vvvbb/e11m)
+### [看中国高速入口](https://32.uoopk.cf/vvvbb/e11m)
 
-### [美国之音高速入口](https://123.jyg999.ml/ggggt/e18m)
+### [美国之音高速入口](https://32.uoopk.cf/ggggt/e18m)
 
 
 
