@@ -24,7 +24,7 @@ https://dik.si/juyuange
 
 ### [聚缘阁禁闻导航](https://dh78.jopk.workers.dev)
 
-### [动态网加密入口](https://git.okkpl.tk/dwwe3/u444r)
+### [动态网加密入口](https://git.pooum.gq/dwoo/u444p)
 
 ### [无界网加密入口](https://git.okkpl.tk/afff/n12u)
 
