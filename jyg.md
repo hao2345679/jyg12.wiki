@@ -24,23 +24,23 @@ https://dik.si/juyuange
 
 ### [聚缘阁禁闻导航](https://dh78.jopk.workers.dev)
 
-### [动态网加密入口](https://git.pooum.gq/dwoo/u444p)
+### [动态网加密入口](https://abc.domia.ga/dwoo/u444p)
 
-### [无界网加密入口](https://665.riiek.ml/afff/n12u)
+### [无界网加密入口](https://abc.domia.ga/afff/n12u)
 
-### [新唐人高速入口](https://664.riiek.ml/mmmg/e5u)
+### [新唐人高速入口](https://abc.domia.ga/mmmg/e5u)
 
-### [大纪元高速入口](https://663.riiek.ml/yyyyy/e7u)
+### [大纪元高速入口](https://abc.domia.ga/yyyyy/e7u)
 
-### [退党网高速入口](https://662.riiek.ml/aakkk/e8u)
+### [退党网高速入口](https://abc.domia.ga/aakkk/e8u)
 
-### [明慧网高速入口](https://661.riiek.ml/aakkk/e3m)
+### [明慧网高速入口](https://abc.domia.ga/aakkk/e3m)
 
-### [阿波罗高速入口](https://665.riiek.ml/ddddf/e13m)
+### [阿波罗高速入口](https://abc.domia.ga/ddddf/e13m)
 
-### [看中国高速入口](https://665.riiek.ml/vvvbb/e11m)
+### [看中国高速入口](https://abc.domia.ga/vvvbb/e11m)
 
-### [美国之音高速入口](https://665.riiek.ml/ggggt/e18m)
+### [美国之音高速入口](https://abc.domia.ga/ggggt/e18m)
 
 
 
