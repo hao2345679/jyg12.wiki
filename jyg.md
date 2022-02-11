@@ -24,7 +24,7 @@ https://dik.si/juyuange
 
 ### [聚缘阁禁闻导航](https://d4.bacce.gq)
 
-#### [动态网加密入口](https://g4.muuyt.ml/dwoo/u444p)
+### [动态网加密入口](https://g4.muuyt.ml/dwoo/u444p)
 
 ### [无界网加密入口](https://g4.muuyt.ml/abbbb/n12a)
 
