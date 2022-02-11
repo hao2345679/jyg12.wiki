@@ -10,8 +10,8 @@
 
 ### [聚缘阁代理电脑j325增强翻墙版隆重推出](https://gitlab.com/juyuange/2/-/raw/master/j325dn.rar)2021/3/25
 
-## **广传真相得福报，聚缘阁恭祝大家新年快乐，万事如意！**
-**新年礼包，无需技术制作聚缘阁代理教程。**[下载](https://gitlab.com/j25414/jyg/-/raw/master/jygdl.rar)
+
+**无需技术制作聚缘阁代理教程。**[下载](https://gitlab.com/j25414/jyg/-/raw/master/jygdl.rar)
 
 ***
 【重要公告】本站新的网址：
