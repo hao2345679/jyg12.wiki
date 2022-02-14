@@ -26,19 +26,19 @@ https://dik.si/juyuange
 
 ### [动态网加密入口](https://gi7.iuytf.cf/dwoo/u444p)
 
-### [无界网加密入口](https://gi7.iuytf.cf/abbbb/n12a)
+### [无界网加密入口](https://gt.ffnfy.ml/abbbb/n12a)
 
-### [新唐人高速入口](https://gi7.iuytf.cf/mtttt/e5r)
+### [新唐人高速入口](https://gt.ffnfy.ml/mtttt/e5r)
 
-### [大纪元高速入口](https://gi7.iuytf.cf/yyyyy/e7b)
+### [大纪元高速入口](https://gt.ffnfy.ml/yyyyy/e7b)
 
-### [退党网高速入口](https://gi7.iuytf.cf/aakkk/e8h)
+### [退党网高速入口](https://gt.ffnfy.ml/aakkk/e8h)
 
-### [明慧网高速入口](https://gi7.iuytf.cf/aakkk/e3r)
+### [明慧网高速入口](https://gt.ffnfy.ml/aakkk/e3r)
 
-### [阿波罗高速入口](https://gi7.iuytf.cf/aakkk/e13e)
+### [阿波罗高速入口](https://gt.ffnfy.ml/aakkk/e13e)
 
-### [看中国高速入口](https://gi7.iuytf.cf/aakkk/e11n)
+### [看中国高速入口](https://gt.ffnfy.ml/aakkk/e11n)
 
 ### [美国之音高速入口](https://gi7.iuytf.cf/aakkk/e18m)
 
