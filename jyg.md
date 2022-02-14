@@ -22,7 +22,7 @@ https://dik.si/juyuange
 
 一键点击 轻松翻墙
 
-### [聚缘阁禁闻导航](https://d5.iooza4.ga)
+### [聚缘阁禁闻导航](https://g8.bttfk.gq)
 
 ### [动态网加密入口](https://gi7.iuytf.cf/dwoo/u444p)
 
