@@ -28,13 +28,13 @@ https://dik.si/juyuange
 
 ### [无界网加密入口](https://25.uyygg.cf/abbbb/n12a)
 
-### [新唐人高速入口](https://36.ffnfy.ml/mtttt/e5r)
+### [新唐人高速入口](https://gt1.xsssw.ga/mtttt/e5r)
 
-### [大纪元高速入口](https://36.ffnfy.ml/yyyyy/e7b)
+### [大纪元高速入口](https://gt1.xsssw.ga/yyyyy/e7b)
 
-### [退党网高速入口](https://36.ffnfy.ml/aakkk/e8h)
+### [退党网高速入口](https://gt1.xsssw.ga/aakkk/e8h)
 
-### [明慧网高速入口](https://36.ffnfy.ml/aakkk/e3r)
+### [明慧网高速入口](https://gt1.xsssw.ga/aakkk/e3r)
 
 ### [阿波罗高速入口](https://36.ffnfy.ml/aakkk/e13e)
 
