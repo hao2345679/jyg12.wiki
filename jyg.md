@@ -26,7 +26,7 @@ https://dik.si/juyuange
 
 ### [动态网加密入口](https://36.ffnfy.ml/dwoo/u444p)
 
-### [无界网加密入口](https://36.ffnfy.ml/abbbb/n12a)
+### [无界网加密入口](https://25.uyygg.cf/abbbb/n12a)
 
 ### [新唐人高速入口](https://36.ffnfy.ml/mtttt/e5r)
 
