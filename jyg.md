@@ -28,19 +28,19 @@ https://dik.si/juyuange
 
 ### [无界网加密入口](https://a4.yeenk.tk/abbbb/n12a)
 
-### [新唐人高速入口](https://94.yeenk.ml/mtttt/e5r)
+### [新唐人高速入口](https://47.iuytf.gq/mtttt/e5r)
 
-### [大纪元高速入口](https://94.yeenk.ml/yyyyy/e7b)
+### [大纪元高速入口](https://47.iuytf.gq/yyyyy/e7b)
 
-### [退党网高速入口](https://94.yeenk.ml/aakkk/e8h)
+### [退党网高速入口](https://47.iuytf.gq/aakkk/e8h)
 
-### [明慧网高速入口](https://94.yeenk.ml/aakkk/e3r)
+### [明慧网高速入口](https://47.iuytf.gq/aakkk/e3r)
 
-### [阿波罗高速入口](https://94.yeenk.ml/aakkk/e13e)
+### [阿波罗高速入口](https://47.iuytf.gq/aakkk/e13e)
 
-### [看中国高速入口](https://94.yeenk.ml/aakkk/e11n)
+### [看中国高速入口](https://47.iuytf.gq/aakkk/e11n)
 
-### [美国之音高速入口](https://94.yeenk.ml/aakkk/e18m)
+### [美国之音高速入口](https://47.iuytf.gq/aakkk/e18m)
 ***
 
 
