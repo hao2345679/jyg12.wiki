@@ -24,9 +24,9 @@ https://dik.si/juyuange
 
 ### [聚缘阁禁闻导航](https://21.yeenk.ml)
 
-### [动态网加密入口](https://94.yeenk.ml/dwoo/u444p)
+### [动态网加密入口](https://a4.yeenk.tk/dwoo/u444p)
 
-### [无界网加密入口](https://94.yeenk.ml/abbbb/n12a)
+### [无界网加密入口](https://a4.yeenk.tk/abbbb/n12a)
 
 ### [新唐人高速入口](https://94.yeenk.ml/mtttt/e5r)
 
