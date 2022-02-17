@@ -24,8 +24,6 @@ https://dik.si/juyuange
 
 ### [聚缘阁禁闻导航](https://dh2.qarfew.workers.dev)
 
-### [聚缘阁禁闻导航](https://d3.uyygg.ga)
-
 ### [动态网加密入口](https://44r.fwwegw.ga/dho/u444p)
 
 ### [无界网加密入口](https://44r.fwwegw.ga/ayb/n12a)
