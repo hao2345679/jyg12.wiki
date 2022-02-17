@@ -28,9 +28,9 @@ https://dik.si/juyuange
 
 ### [无界网加密入口](https://g67.ngopp.ml/abbbb/n12a)
 
-### [新唐人高速入口](https://g67.ngopp.ml/mtttt/e5r)
+### [新唐人高速入口](https://gt.oiuuy.gq/mtttt/e5r)
 
-### [大纪元高速入口](https://g67.ngopp.ml/yyyyy/e7b)
+### [大纪元高速入口](https://gt.oiuuy.gq/yyyyy/e7b)
 
 ### [退党网高速入口](https://g67.ngopp.ml/aakkk/e8h)
 
