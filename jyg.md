@@ -32,15 +32,15 @@ https://dik.si/juyuange
 
 ### [大纪元高速入口](https://gt.oiuuy.gq/yyyyy/e7b)
 
-### [退党网高速入口](https://g67.ngopp.ml/aakkk/e8h)
+### [退党网高速入口](https://76.ouubf.gq/aakkk/e8h)
 
-### [明慧网高速入口](https://g67.ngopp.ml/aakkk/e3r)
+### [明慧网高速入口](https://76.ouubf.gq/aakkk/e3r)
 
-### [阿波罗高速入口](https://g67.ngopp.ml/aakkk/e13e)
+### [阿波罗高速入口](https://76.ouubf.gq/aakkk/e13e)
 
-### [看中国高速入口](https://g67.ngopp.ml/aakkk/e11n)
+### [看中国高速入口](https://76.ouubf.gq/aakkk/e11n)
 
-### [美国之音高速入口](https://g67.ngopp.ml/aakkk/e18m)
+### [美国之音高速入口](https://76.ouubf.gq/aakkk/e18m)
 
 
 ***
