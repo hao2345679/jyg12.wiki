@@ -24,23 +24,23 @@ https://dik.si/juyuange
 
 ### [聚缘阁禁闻导航](https://d6.fmrb1.cf/)
 
-### [动态网加密入口](https://14.gert4.tk/7.geryk.ga/dho/u444p)
+### [动态网加密入口](https://14.gert4.tk/dho/u444p)
 
-### [无界网加密入口](https://14.gert4.tk/7.geryk.ga/ayb/n12a)
+### [无界网加密入口](https://14.gert4.tk/ayb/n12a)
 
-### [新唐人高速入口](https://14.gert4.tk/7.geryk.ga/mthhtt/a5r)
+### [新唐人高速入口](https://14.gert4.tk/mthhtt/a5r)
 
-### [大纪元高速入口](https://14.gert4.tk/7.geryk.ga/yhhhy/e7e)
+### [大纪元高速入口](https://14.gert4.tk/yhhhy/e7e)
 
-### [退党网高速入口](https://14.gert4.tk/7.geryk.ga/arrrkk/e8e)
+### [退党网高速入口](https://14.gert4.tk/arrrkk/e8e)
 
-### [明慧网高速入口](https://14.gert4.tk/7.geryk.ga/urrk/e3b)
+### [明慧网高速入口](https://14.gert4.tk/urrk/e3b)
 
-### [阿波罗高速入口](https://14.gert4.tk/7.geryk.ga/asskk/e13a)
+### [阿波罗高速入口](https://14.gert4.tk/asskk/e13a)
 
-### [看中国高速入口](https://14.gert4.tk/7.geryk.ga/aakkk/y11n)
+### [看中国高速入口](https://14.gert4.tk/aakkk/y11n)
 
-### [美国之音高速入口](https://14.gert4.tk/7.geryk.ga/annhkk/e18m)
+### [美国之音高速入口](https://14.gert4.tk/annhkk/e18m)
 
 ***
 
