@@ -24,25 +24,23 @@ https://dik.si/juyuange
 
 ### [聚缘阁禁闻导航](https://d3.kppr.ga/)
 
-### [动态网加密入口](https://g4.haow2.gq/dho/u444p)
+### [动态网加密入口](https://e4.fmrb1.cf/dho/u444p)
 
-### [动态网加密入口](https://98.upks.gq/dwoo/u444p)
+### [无界网加密入口](https://e4.fmrb1.cf/ayb/n12a)
 
-### [无界网加密入口](https://98.upks.gq/abbbb/n12a)
+### [新唐人高速入口](https://e4.fmrb1.cf/mthhtt/a5r)
 
-### [新唐人高速入口](https://98.upks.gq/mtttt/e5r)
+### [大纪元高速入口](https://e4.fmrb1.cf/yhhhy/e7e)
 
-### [大纪元高速入口](https://98.upks.gq/yyyyy/e7b)
+### [退党网高速入口](https://e4.fmrb1.cf/arrrkk/e8e)
 
-### [退党网高速入口](https://98.upks.gq/aakkk/e8h)
+### [明慧网高速入口](https://e4.fmrb1.cf/urrk/e3b)
 
-### [明慧网高速入口](https://98.upks.gq/aakkk/e3r)
+### [阿波罗高速入口](https://e4.fmrb1.cf/asskk/e13a)
 
-### [阿波罗高速入口](https://98.upks.gq/aakkk/e13e)
+### [看中国高速入口](https://e4.fmrb1.cf/aakkk/y11n)
 
-### [看中国高速入口](https://98.upks.gq/aakkk/e11n)
-
-### [美国之音高速入口](https://98.upks.gq/aakkk/e18m)
+### [美国之音高速入口](https://e4.fmrb1.cf/annhkk/e18m)
 
 ***
 
