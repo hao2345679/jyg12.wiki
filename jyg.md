@@ -26,23 +26,23 @@ https://dik.si/juyuange
 
 ### [聚缘阁禁闻导航](https://apmipbwdmo.s3.amazonaws.com/index.html)
 
-### [动态网加密入口](https://3t.holoavalon.com/dwoo/u444p)
+### [动态网加密入口](https://a99.yoou5.tk/dwoo/u444p)
 
-### [无界网加密入口](https://3t.holoavalon.com/abbbb/n12a)
+### [无界网加密入口](https://a99.yoou5.tk/abbbb/n12a)
 
-### [新唐人高速入口](https://3t.holoavalon.com/mtttt/e5r)
+### [新唐人高速入口](https://a99.yoou5.tk/mtttt/e5r)
 
-### [大纪元高速入口](https://3t.holoavalon.com/yyyyy/e7b)
+### [大纪元高速入口](https://a99.yoou5.tk/yyyyy/e7b)
 
-### [退党网高速入口](https://3t.holoavalon.com/aakkk/e8h)
+### [退党网高速入口](https://a99.yoou5.tk/aakkk/e8h)
 
-### [明慧网高速入口](https://3t.holoavalon.com/aakkk/e3r)
+### [明慧网高速入口](https://a99.yoou5.tk/aakkk/e3r)
 
-### [阿波罗高速入口](https://3t.holoavalon.com/aakkk/e13e)
+### [阿波罗高速入口](https://a99.yoou5.tk/aakkk/e13e)
 
-### [看中国高速入口](https://3t.holoavalon.com/aakkk/e11n)
+### [看中国高速入口](https://a99.yoou5.tk/aakkk/e11n)
 
-### [美国之音高速入口](https://3t.holoavalon.com/aakkk/e18m)
+### [美国之音高速入口](https://a99.yoou5.tk/aakkk/e18m)
 
 ***
 
