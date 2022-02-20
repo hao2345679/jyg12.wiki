@@ -24,7 +24,7 @@ https://dik.si/juyuange
 
 ### [聚缘阁视频网站](https://anfxqqnihr.s3.ap-northeast-1.amazonaws.com/index.html)
 
-### [聚缘阁禁闻导航](https://vg.jopk.workers.dev/)
+### [聚缘阁禁闻导航](https://apmipbwdmo.s3.amazonaws.com/index.html)
 
 ### [动态网加密入口](https://3t.holoavalon.com/dwoo/u444p)
 
