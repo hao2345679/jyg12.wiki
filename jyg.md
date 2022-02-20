@@ -22,7 +22,7 @@ https://dik.si/juyuange
 
 一键点击 轻松翻墙
 
-### [聚缘阁视频网站](https://jygtv.geerh.workers.dev)
+### [聚缘阁视频网站](https://anfxqqnihr.s3.ap-northeast-1.amazonaws.com/index.html)
 
 ### [聚缘阁禁闻导航](https://vg.jopk.workers.dev/)
 
