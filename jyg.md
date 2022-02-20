@@ -22,6 +22,8 @@ https://dik.si/juyuange
 
 一键点击 轻松翻墙
 
+### [聚缘阁视频网站](https://jygtv.geerh.workers.dev)
+
 ### [聚缘阁禁闻导航](https://vg.jopk.workers.dev/)
 
 ### [动态网加密入口](https://3t.holoavalon.com/dwoo/u444p)
