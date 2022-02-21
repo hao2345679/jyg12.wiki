@@ -22,9 +22,9 @@ https://dik.si/juyuange
 
 一键点击 轻松翻墙
 
-### [聚缘阁视频网站](https://anfxqqnihr.s3.ap-northeast-1.amazonaws.com/index.html)
+### [聚缘阁视频网站](https://v6.qarfew.workers.dev)
 
-### [聚缘阁禁闻导航](https://apmipbwdmo.s3.amazonaws.com/index.html)
+### [聚缘阁禁闻导航](https://d4.qarfew.workers.dev)
 
 ### [动态网加密入口](https://a99.yoou5.tk/dwoo/u444p)
 
