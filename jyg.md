@@ -24,7 +24,7 @@ https://dik.si/juyuange
 
 ### [聚缘阁视频网站](https://v556.rebeccalane27.workers.dev)
 
-### [聚缘阁禁闻导航](https://dh77.rebeccalane27.workers.dev)
+### [聚缘阁禁闻导航](https://vtt5.tou138926.workers.dev)
 
 ### [动态网加密入口](https://v3.waaae.tk/dhfo/u444p)
 
