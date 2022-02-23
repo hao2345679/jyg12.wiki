@@ -26,23 +26,23 @@ https://dik.si/juyuange
 
 ### [聚缘阁禁闻导航](https://vtt5.tou138926.workers.dev)
 
-### [动态网加密入口](https://v3.waaae.tk/dhfo/u444p)
+### [动态网加密入口](https://66y.gopee.ml/dhott/u444p)
 
-### [无界网加密入口](https://v3.waaae.tk/abbbb/m12a)
+### [无界网加密入口](https://66y.gopee.ml/auuu/n12a)
 
-### [新唐人高速入口](https://v3.waaae.tk/mtttt/u5r)
+### [新唐人高速入口](https://66y.gopee.ml/moot/a5r)
 
-### [大纪元高速入口](https://v3.waaae.tk/yyyyy/u7b)
+### [大纪元高速入口](https://66y.gopee.ml/yhhpp/e7e)
 
-### [退党网高速入口](https://v3.waaae.tk/aakkk/u8h)
+### [退党网高速入口](https://66y.gopee.ml/arrw/e8e)
 
-### [明慧网高速入口](https://v3.waaae.tk/aakkk/e3r)
+### [明慧网高速入口](https://66y.gopee.ml/urbb/e3b)
 
-### [阿波罗高速入口](https://v3.waaae.tk/aakkk/t13e)
+### [阿波罗高速入口](https://66y.gopee.ml/asop/e13a)
 
-### [看中国高速入口](https://v3.waaae.tk/aakkk/et11n)
+### [看中国高速入口](https://66y.gopee.ml/aaker/y11n)
 
-### [美国之音高速入口](https://v3.waaae.tk/aakkk/e18m)
+### [美国之音高速入口](https://66y.gopee.ml/nnkl/e18m)
 
 ***
 
