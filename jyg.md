@@ -26,11 +26,11 @@ https://dik.si/juyuange
 
 ### [聚缘阁禁闻导航](https://dh55.3ee.workers.dev)
 
-### [动态网加密入口](https://rt.muyyt.ga/dhott/u444p)
+### [动态网加密入口](https://23.muyyt.ga/dhott/u444p)
 
 ### [无界网加密入口](https://rt.muyyt.ga/auuu/n12a)
 
-### [新唐人高速入口](https://rt.muyyt.ga/moot/a5r)
+### [新唐人高速入口](https://24.muyyt.ga/moot/a5r)
 
 ### [大纪元高速入口](https://rt.muyyt.ga/yhhpp/e7e)
 
