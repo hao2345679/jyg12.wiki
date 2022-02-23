@@ -28,7 +28,7 @@ https://dik.si/juyuange
 
 ### [动态网加密入口](https://taa.machatech.com/dhott/u444p)
 
-### [无界网加密入口](https://taa.machatech.com/auuu/n12a)
+### [无界网加密入口](https://6b.wams.ro/auuu/n12a)
 
 ### [新唐人高速入口](https://taa.machatech.com/moot/a5r)
 
