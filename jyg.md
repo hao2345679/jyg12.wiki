@@ -26,23 +26,23 @@ https://dik.si/juyuange
 
 ### [聚缘阁禁闻导航](https://dh55.3ee.workers.dev)
 
-### [动态网加密入口](https://4b.wams.ro/dhott/u444p)
+### [动态网加密入口](https://rt.muyyt.ga/dhott/u444p)
 
-### [无界网加密入口](https://4b.wams.ro/auuu/n12a)
+### [无界网加密入口](https://rt.muyyt.ga/auuu/n12a)
 
-### [新唐人高速入口](https://4b.wams.ro/moot/a5r)
+### [新唐人高速入口](https://rt.muyyt.ga/moot/a5r)
 
-### [大纪元高速入口](https://4b.wams.ro/yhhpp/e7e)
+### [大纪元高速入口](https://rt.muyyt.ga/yhhpp/e7e)
 
-### [退党网高速入口](https://4b.wams.ro/arrw/e8e)
+### [退党网高速入口](https://rt.muyyt.ga/arrw/e8e)
 
-### [明慧网高速入口](https://4b.wams.ro/urbb/e3b)
+### [明慧网高速入口](https://rt.muyyt.ga/urbb/e3b)
 
-### [阿波罗高速入口](https://4b.wams.ro/asop/e13a)
+### [阿波罗高速入口](https://rt.muyyt.ga/asop/e13a)
 
-### [看中国高速入口](https://4b.wams.ro/aaker/y11n)
+### [看中国高速入口](https://rt.muyyt.ga/aaker/y11n)
 
-### [美国之音高速入口](https://4b.wams.ro/nnkl/e18m)
+### [美国之音高速入口](https://rt.muyyt.ga/nnkl/e18m)
 
 ***
 
