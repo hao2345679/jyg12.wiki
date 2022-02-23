@@ -26,23 +26,23 @@ https://dik.si/juyuange
 
 ### [聚缘阁禁闻导航](https://dh55.3ee.workers.dev)
 
-### [动态网加密入口](https://gt.muhii.gq/dhott/u444p)
+### [动态网加密入口](https://taa.machatech.com/dhott/u444p)
 
-### [无界网加密入口](https://gt.muhii.gq/auuu/n12a)
+### [无界网加密入口](https://taa.machatech.com/auuu/n12a)
 
-### [新唐人高速入口](https://gt.muhii.gq/moot/a5r)
+### [新唐人高速入口](https://taa.machatech.com/moot/a5r)
 
-### [大纪元高速入口](https://gt.muhii.gq/yhhpp/e7e)
+### [大纪元高速入口](https://taa.machatech.com/yhhpp/e7e)
 
-### [退党网高速入口](https://gt.muhii.gq/arrw/e8e)
+### [退党网高速入口](https://taa.machatech.com/arrw/e8e)
 
-### [明慧网高速入口](https://gt.muhii.gq/urbb/e3b)
+### [明慧网高速入口](https://taa.machatech.com/urbb/e3b)
 
-### [阿波罗高速入口](https://gt.muhii.gq/asop/e13a)
+### [阿波罗高速入口](https://taa.machatech.com/asop/e13a)
 
-### [看中国高速入口](https://gt.muhii.gq/aaker/y11n)
+### [看中国高速入口](https://taa.machatech.com/aaker/y11n)
 
-### [美国之音高速入口](https://gt.muhii.gq/nnkl/e18m)
+### [美国之音高速入口](https://taa.machatech.com/nnkl/e18m)
 
 ***
 
