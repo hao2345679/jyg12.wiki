@@ -26,23 +26,23 @@ https://dik.si/juyuange
 
 ### [聚缘阁禁闻导航](https://dh55.3ee.workers.dev)
 
-### [动态网加密入口](https://66y.gopee.ml/dhott/u444p)
+### [动态网加密入口](https://gaa.muhii.cf/dhott/u444p)
 
-### [无界网加密入口](https://66y.gopee.ml/auuu/n12a)
+### [无界网加密入口](https://gaa.muhii.cf/auuu/n12a)
 
-### [新唐人高速入口](https://66y.gopee.ml/moot/a5r)
+### [新唐人高速入口](https://gaa.muhii.cf/moot/a5r)
 
-### [大纪元高速入口](https://66y.gopee.ml/yhhpp/e7e)
+### [大纪元高速入口](https://gaa.muhii.cf/yhhpp/e7e)
 
-### [退党网高速入口](https://66y.gopee.ml/arrw/e8e)
+### [退党网高速入口](https://gaa.muhii.cf/arrw/e8e)
 
-### [明慧网高速入口](https://66y.gopee.ml/urbb/e3b)
+### [明慧网高速入口](https://gaa.muhii.cf/urbb/e3b)
 
-### [阿波罗高速入口](https://66y.gopee.ml/asop/e13a)
+### [阿波罗高速入口](https://gaa.muhii.cf/asop/e13a)
 
-### [看中国高速入口](https://66y.gopee.ml/aaker/y11n)
+### [看中国高速入口](https://gaa.muhii.cf/aaker/y11n)
 
-### [美国之音高速入口](https://66y.gopee.ml/nnkl/e18m)
+### [美国之音高速入口](https://gaa.muhii.cf/nnkl/e18m)
 
 ***
 
