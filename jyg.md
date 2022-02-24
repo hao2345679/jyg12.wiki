@@ -26,23 +26,24 @@ https://dik.si/juyuange
 
 ### [聚缘阁禁闻导航](https://ds-bird-0bb5.hfrsm2k-2992.workers.dev)
 
-### [动态网加密入口](https://32.vcnng.ml/duutt/u444p)
+### [动态网加密入口](https://gt5.awecc.gq/123/duutt/u444p)
 
-### [无界网加密入口](https://456.ebra3.ml/abbru/n12a)
+### [无界网加密入口](https://gt5.awecc.gq/123/abbru/n12a)
 
-### [新唐人高速入口](https://7u7.vcnng.ml/morrt/a5r)
+### [新唐人高速入口](https://gt5.awecc.gq/123/morrt/a5r)
 
-### [大纪元高速入口](https://7u7.vcnng.ml/yuup/e7e)
+### [大纪元高速入口](https://gt5.awecc.gq/123/yuup/e7e)
 
-### [退党网高速入口](https://7u7.vcnng.ml/akkkw/e8e)
+### [退党网高速入口](https://gt5.awecc.gq/123/akkkw/e8e)
 
-### [明慧网高速入口](https://7u7.vcnng.ml/urtb/e3b)
+### [明慧网高速入口](https://gt5.awecc.gq/123/urtb/e3b)
 
-### [阿波罗高速入口](https://7u7.vcnng.ml/aso5p/e13a)
+### [阿波罗高速入口](https://gt5.awecc.gq/123/aso5p/e13a)
 
-### [看中国高速入口](https://7u7.vcnng.ml/aa5ker/y11n)
+### [看中国高速入口](https://gt5.awecc.gq/123/aa5ker/y11n)
 
-### [美国之音高速入口](https://7u7.vcnng.ml/nn3kl/e18m)
+### [美国之音高速入口](https://gt5.awecc.gq/123/nn3kl/e18m)
+
 
 
 ***
