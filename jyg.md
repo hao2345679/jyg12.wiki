@@ -26,7 +26,7 @@ https://dik.si/juyuange
 
 ### [聚缘阁禁闻导航](https://d4365.uuyt.workers.dev)
 
-### [动态网加密入口](https://j1.byyyu.gq/dhott/u444p)
+### [动态网加密入口](https://abcd.258659.hk/dhott/u444p)
 
 ### [无界网加密入口](https://j2.byyyu.gq/auuu/n12a)
 
