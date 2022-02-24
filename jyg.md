@@ -26,24 +26,23 @@ https://dik.si/juyuange
 
 ### [聚缘阁禁闻导航](https://ds-bird-0bb5.hfrsm2k-2992.workers.dev)
 
-### [动态网加密入口](https://ac.awewa.ml/duutt/u444p)
+### [动态网加密入口](https://cd.ebra9.ga/duutt/u444p)
 
-### [无界网加密入口](https://ac.awewa.ml/abbru/n12a)
+### [无界网加密入口](https://cd.ebra9.ga/abbru/n12a)
 
-### [新唐人高速入口](https://ac.awewa.ml/morrt/a5r)
+### [新唐人高速入口](https://cd.ebra9.ga/morrt/a5r)
 
-### [大纪元高速入口](https://ac.awewa.ml/yuup/e7e)
+### [大纪元高速入口](https://cd.ebra9.ga/yuup/e7e)
 
-### [退党网高速入口](https://ac.awewa.ml/akkkw/e8e)
+### [退党网高速入口](https://cd.ebra9.ga/akkkw/e8e)
 
-### [明慧网高速入口](https://ac.awewa.ml/urtb/e3b)
+### [明慧网高速入口](https://cd.ebra9.ga/urtb/e3b)
 
-### [阿波罗高速入口](https://ac.awewa.ml/aso5p/e13a)
+### [阿波罗高速入口](https://cd.ebra9.ga/aso5p/e13a)
 
-### [看中国高速入口](https://ac.awewa.ml/aa5ker/y11n)
+### [看中国高速入口](https://cd.ebra9.ga/aa5ker/y11n)
 
-### [美国之音高速入口](https://ac.awewa.ml/nn3kl/e18m)
-
+### [美国之音高速入口](https://cd.ebra9.ga/nn3kl/e18m)
 
 ***
 
