@@ -28,7 +28,7 @@ https://dik.si/juyuange
 
 ### [动态网加密入口](https://at.ebra2.cf/duutt/u444p)
 
-### [无界网加密入口](https://at.ebra2.cf/abbru/n12a)
+### [无界网加密入口](https://456.ebra3.ml/abbru/n12a)
 
 ### [新唐人高速入口](https://at.ebra2.cf/morrt/a5r)
 
