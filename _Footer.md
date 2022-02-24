@@ -1,6 +1,6 @@
 ### 保持联系，本站域名：
 
-### https://git.io/聚缘阁翻墙
+### https://git.io/juyuange
 
 ### 本站由：聚缘阁制作维护！
 
