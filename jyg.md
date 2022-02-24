@@ -26,7 +26,7 @@ https://dik.si/juyuange
 
 ### [聚缘阁禁闻导航](https://ds-bird-0bb5.hfrsm2k-2992.workers.dev)
 
-### [动态网加密入口](https://at.ebra2.cf/duutt/u444p)
+### [动态网加密入口](https://32.vcnng.ml/duutt/u444p)
 
 ### [无界网加密入口](https://456.ebra3.ml/abbru/n12a)
 
