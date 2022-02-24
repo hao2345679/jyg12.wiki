@@ -30,19 +30,19 @@ https://dik.si/juyuange
 
 ### [无界网加密入口](https://456.ebra3.ml/abbru/n12a)
 
-### [新唐人高速入口](https://at.ebra2.cf/morrt/a5r)
+### [新唐人高速入口](https://7u7.vcnng.ml/morrt/a5r)
 
-### [大纪元高速入口](https://at.ebra2.cf/yuup/e7e)
+### [大纪元高速入口](https://7u7.vcnng.ml/yuup/e7e)
 
-### [退党网高速入口](https://at.ebra2.cf/akkkw/e8e)
+### [退党网高速入口](https://7u7.vcnng.ml/akkkw/e8e)
 
-### [明慧网高速入口](https://at.ebra2.cf/urtb/e3b)
+### [明慧网高速入口](https://7u7.vcnng.ml/urtb/e3b)
 
-### [阿波罗高速入口](https://at.ebra2.cf/aso5p/e13a)
+### [阿波罗高速入口](https://7u7.vcnng.ml/aso5p/e13a)
 
-### [看中国高速入口](https://at.ebra2.cf/aa5ker/y11n)
+### [看中国高速入口](https://7u7.vcnng.ml/aa5ker/y11n)
 
-### [美国之音高速入口](https://at.ebra2.cf/nn3kl/e18m)
+### [美国之音高速入口](https://7u7.vcnng.ml/nn3kl/e18m)
 
 
 ***
