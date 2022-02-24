@@ -28,7 +28,7 @@ https://dik.si/juyuange
 
 ### [动态网加密入口](https://abcd.258659.hk/dhott/u444p)
 
-### [无界网加密入口](https://j2.byyyu.gq/auuu/n12a)
+### [无界网加密入口](https://aacc.alphanimal.at/auuu/n12a)
 
 ### [新唐人高速入口](https://j3.byyyu.gq/moot/a5r)
 
