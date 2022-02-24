@@ -22,9 +22,9 @@ https://dik.si/juyuange
 
 一键点击 轻松翻墙
 
-### [聚缘阁视频网站](https://v43566.uuyt.workers.dev)
+### [聚缘阁视频网站](https://vewe3.uuyt.workers.dev/)
 
-### [聚缘阁禁闻导航](https://dssew.uuyt.workers.dev/)
+### [聚缘阁禁闻导航](https://d4365.uuyt.workers.dev)
 
 ### [动态网加密入口](https://j1.byyyu.gq/dhott/u444p)
 
