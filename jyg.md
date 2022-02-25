@@ -24,7 +24,7 @@ https://dik.si/juyuange
 
 ### [聚缘阁视频网站](https://v1.fmrb1.cf)
 
-### [聚缘阁禁闻导航](https://d1.ebra7.gq/)
+### [聚缘阁禁闻导航](https://d2.haaqq.ga/)
 
 ### [动态网加密入口](https://g9.haaqq.ga/duutt/u444p)
 
