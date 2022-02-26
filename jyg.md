@@ -22,9 +22,9 @@ https://dik.si/juyuange
 
 一键点击 轻松翻墙
 
-### [聚缘阁视频网站](https://v23t32.svnpgyiu.workers.dev)
+### [聚缘阁视频网站](https://v-wildflower-d178.eww3.workers.dev)
 
-### [聚缘阁禁闻导航](https://d2.haaqq.ga/)
+### [聚缘阁禁闻导航](https://d-smoke-6ddb.abjt.workers.dev)
 
 ### [动态网加密入口](https://gi.hyyr5.ga/deett/u4555p)
 
