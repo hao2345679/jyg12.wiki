@@ -24,25 +24,26 @@ https://dik.si/juyuange
 
 ### [聚缘阁视频网站](https://v-wildflower-d178.eww3.workers.dev)
 
-### [聚缘阁禁闻导航](https://d-smoke-6ddb.abjt.workers.dev)
+### [聚缘阁禁闻导航](https://dh.apioo.tk)
 
-### [动态网加密入口](https://g43.hyyr5.gq/deett/u4555p)
+### [动态网加密入口](https://g9.apioo.tk/duutt/t444p)
 
-### [无界网加密入口](https://g43.hyyr5.gq/aeeu/r12a)
+### [无界网加密入口](https://g9.apioo.tk/abbru/n12t)
 
-### [新唐人高速入口](https://g43.hyyr5.gq/moeert/rb5r)
+### [新唐人高速入口](https://g9.apioo.tk/morrt/a5t)
 
-### [大纪元高速入口](https://g43.hyyr5.gq/yvvv/r7e)
+### [大纪元高速入口](https://g9.apioo.tk/yuup/e7b)
 
-### [退党网高速入口](https://g43.hyyr5.gq/akvvkw/g8e)
+### [退党网高速入口](https://g9.apioo.tk/akkkw/w8e)
 
-### [明慧网高速入口](https://g43.hyyr5.gq/uvvvb/n3b)
+### [明慧网高速入口](https://g9.apioo.tk/urtb/e3w)
 
-### [阿波罗高速入口](https://g43.hyyr5.gq/asvvvp/o13a)
+### [阿波罗高速入口](https://g9.apioo.tk/aso5p/p13a)
 
-### [看中国高速入口](https://g43.hyyr5.gq/avvver/b11n)
+### [看中国高速入口](https://g9.apioo.tk/aa5ker/p11n)
 
-### [美国之音高速入口](https://g43.hyyr5.gq/nnewwl/al18m)
+### [美国之音高速入口](https://g9.apioo.tk/nn3kl/y18m)
+
 
 ***
 
