@@ -26,24 +26,23 @@ https://dik.si/juyuange
 
 ### [聚缘阁禁闻导航](https://dh.apioo.tk)
 
-### [动态网加密入口](https://g9.apioo.tk/duutt/t444p)
+### [动态网加密入口](https://66.gserry.cf/duyytt/t444p)
 
-### [无界网加密入口](https://g9.apioo.tk/abbru/n12t)
+### [无界网加密入口](https://66.gserry.cf/avvru/n12t)
 
-### [新唐人高速入口](https://g9.apioo.tk/morrt/a5t)
+### [新唐人高速入口](https://66.gserry.cf/ooort/a5t)
 
-### [大纪元高速入口](https://g9.apioo.tk/yuup/e7b)
+### [大纪元高速入口](https://66.gserry.cf/yeep/e7b)
 
-### [退党网高速入口](https://g9.apioo.tk/akkkw/w8e)
+### [退党网高速入口](https://66.gserry.cf/akttw/w8e)
 
-### [明慧网高速入口](https://g9.apioo.tk/urtb/e3w)
+### [明慧网高速入口](https://66.gserry.cf/utttb/e3w)
 
-### [阿波罗高速入口](https://g9.apioo.tk/aso5p/p13a)
+### [阿波罗高速入口](https://66.gserry.cf/aso5p/p13a)
 
-### [看中国高速入口](https://g9.apioo.tk/aa5ker/p11n)
+### [看中国高速入口](https://66.gserry.cf/aa5ker/p11n)
 
-### [美国之音高速入口](https://g9.apioo.tk/nn3kl/y18m)
-
+### [美国之音高速入口](https://66.gserry.cf/nn3kl/y18m)
 
 ***
 
