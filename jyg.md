@@ -24,7 +24,7 @@ https://dik.si/juyuange
 
 ### [聚缘阁视频网站](https://v67.aaaew.tk)
 
-### [聚缘阁禁闻导航](https://dh.apioo.tk)
+### [聚缘阁禁闻导航](https://d68.5678a.ml/)
 
 ### [动态网加密入口](https://gga.4215g.ga/deertt/u45565p)
 
