@@ -26,23 +26,24 @@ https://dik.si/juyuange
 
 ### [聚缘阁禁闻导航](https://dh.apioo.tk)
 
-### [动态网加密入口](https://66.gserry.cf/duyytt/t444p)
+### [动态网加密入口](https://gga.4215g.ga/deertt/u45565p)
 
-### [无界网加密入口](https://66.gserry.cf/avvru/n12t)
+### [无界网加密入口](https://gga.4215g.ga/aeeu/r12a)
 
-### [新唐人高速入口](https://66.gserry.cf/ooort/a5t)
+### [新唐人高速入口](https://gga.4215g.ga/moeert/r5r)
 
-### [大纪元高速入口](https://66.gserry.cf/yeep/e7b)
+### [大纪元高速入口](https://gga.4215g.ga/yvvv/b7c)
 
-### [退党网高速入口](https://66.gserry.cf/akttw/w8e)
+### [退党网高速入口](https://gga.4215g.ga/aevvkw/b8c)
 
-### [明慧网高速入口](https://66.gserry.cf/utttb/e3w)
+### [明慧网高速入口](https://gga.4215g.ga/uveeb/n3c)
 
-### [阿波罗高速入口](https://66.gserry.cf/aso5p/p13a)
+### [阿波罗高速入口](https://gga.4215g.ga/asnnp/c13a)
 
-### [看中国高速入口](https://66.gserry.cf/aa5ker/p11n)
+### [看中国高速入口](https://gga.4215g.ga/accer/c11n)
 
-### [美国之音高速入口](https://66.gserry.cf/nn3kl/y18m)
+### [美国之音高速入口](https://gga.4215g.ga/nneewwl/cl18m)
+
 
 ***
 
