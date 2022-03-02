@@ -26,7 +26,7 @@ https://dik.si/juyuange
 
 ### [聚缘阁禁闻导航](https://d68.5678a.ml/)
 
-### [动态网加密入口](https://gig.hhaew.ml/jjttt/u45565p)
+### [动态网加密入口](https://ha.baawe.cf/jjttt/u45565p)
 
 ### [无界网加密入口](https://gig.hhaew.ml/auuuu/r12a)
 
