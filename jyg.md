@@ -26,25 +26,23 @@ https://dik.si/juyuange
 
 ### [聚缘阁禁闻导航](https://dh3.hsry.ml/)
 
-### [动态网加密入口](https://g44.baonj.tk/jjttt/u45565p)
+### [动态网加密入口](https://g77.dvau9.tk/duyytt/t444p)
 
-### [无界网加密入口](https://g44.baonj.tk/auuuu/r12a)
+### [无界网加密入口](https://g77.dvau9.tk/abbu/n12t)
 
-### [新唐人高速入口](https://g44.baonj.tk/vvvrt/r5r)
+### [新唐人高速入口](https://g77.dvau9.tk/oofft/a5t)
 
-### [大纪元高速入口](https://g44.baonj.tk/yvee/b7c)
+### [大纪元高速入口](https://g77.dvau9.tk/yyyye/e7b)
 
-### [退党网高速入口](https://g44.baonj.tk/aeekw/b8c)
+### [退党网高速入口](https://g77.dvau9.tk/akccc/w8e)
 
-### [明慧网高速入口](https://g44.baonj.tk/uvnnb/n3c)
+### [明慧网高速入口](https://g77.dvau9.tk/utbbbb/e3w)
 
-### [阿波罗高速入口](https://g44.baonj.tk/aaanp/c13a)
+### [阿波罗高速入口](https://g77.dvau9.tk/acccs/p13a)
 
-### [看中国高速入口](https://g44.baonj.tk/accer/c11n)
+### [看中国高速入口](https://g77.dvau9.tk/abbbr/p11n)
 
-### [美国之音高速入口](https://g44.baonj.tk/noewwl/t18m)
-
-### [美国之音高速入口](https://gaa.baowd.gq/noewwl/e18m)
+### [美国之音高速入口](https://g77.dvau9.tk/nngg/y18m)
 
 ***
 
