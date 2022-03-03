@@ -42,7 +42,7 @@ https://dik.si/juyuange
 
 ### [看中国高速入口](https://gaa.baowd.gq/accer/c11n)
 
-### [美国之音高速入口](https://gaa.baowd.gq/noewwl/cl18m)
+### [美国之音高速入口](https://gaa.baowd.gq/noewwl/e18m)
 ***
 
 
