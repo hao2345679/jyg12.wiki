@@ -26,23 +26,23 @@ https://dik.si/juyuange
 
 ### [聚缘阁禁闻导航](https://dh3.hsry.ml/)
 
-### [动态网加密入口](http://g4.aewa7.ml/jjttt/u45565p)
+### [动态网加密入口](https://a3e.aewb2.tk/jjttt/u45565p)
 
-### [无界网加密入口](http://g4.aewa7.ml/auuuu/r12a)
+### [无界网加密入口](https://a3e.aewb2.tk/auuuu/r12a)
 
-### [新唐人高速入口](http://g4.aewa7.ml/vvvrt/r5r)
+### [新唐人高速入口](https://a3e.aewb2.tk/vvvrt/r5r)
 
-### [大纪元高速入口](http://g4.aewa7.ml/yvee/b7c)
+### [大纪元高速入口](https://a3e.aewb2.tk/yvee/b7c)
 
-### [退党网高速入口](http://g4.aewa7.ml/aeekw/b8c)
+### [退党网高速入口](https://a3e.aewb2.tk/aeekw/b8c)
 
-### [明慧网高速入口](http://g4.aewa7.ml/uvnnb/n3c)
+### [明慧网高速入口](https://a3e.aewb2.tk/uvnnb/n3c)
 
-### [阿波罗高速入口](http://g4.aewa7.ml/aaanp/c13a)
+### [阿波罗高速入口](https://a3e.aewb2.tk/aaanp/c13a)
 
-### [看中国高速入口](http://g4.aewa7.ml/accer/c11n)
+### [看中国高速入口](https://a3e.aewb2.tk/accer/c11n)
 
-### [美国之音高速入口](http://g4.aewa7.ml/noewwl/t18m)
+### [美国之音高速入口](https://a3e.aewb2.tk/noewwl/t18m)
 
 ***
 
