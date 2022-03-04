@@ -22,7 +22,7 @@ https://dik.si/juyuange
 
 一键点击 轻松翻墙
 
-### [聚缘阁视频网站](https://v33.hsry.ga)
+### [聚缘阁视频网站](https://v55.aegge.gq/)
 
 ### [聚缘阁禁闻导航](https://dh3.hsry.ml/)
 
