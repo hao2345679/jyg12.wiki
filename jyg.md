@@ -24,7 +24,7 @@ https://dik.si/juyuange
 
 ### [聚缘阁视频网站](https://vvvmpty-grass-a565.uysmoo4r.workers.dev)
 
-### [聚缘阁禁闻导航](https://ddmpty-wood-cc8f.gi6vi15d.workers.dev)
+### [聚缘阁禁闻导航](https://dh-dawn-b937.vbw0kjvu59.workers.dev)
 
 ### [动态网加密入口](https://gbb.aabvg.gq/cccst/g444p)
 
