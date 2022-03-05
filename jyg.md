@@ -24,7 +24,7 @@ https://dik.si/juyuange
 
 ### [聚缘阁视频网站](https://v1.naeyu.ml/)
 
-### [聚缘阁禁闻导航](http://d55.nfbp9.ml)
+### [聚缘阁禁闻导航](https://ddmpty-wood-cc8f.gi6vi15d.workers.dev)
 
 ### [动态网加密入口](https://ee4.naeyu.ga/vvvvtt/t444p)
 
