@@ -22,7 +22,7 @@ https://dik.si/juyuange
 
 一键点击 轻松翻墙
 
-### [聚缘阁视频网站](https://v1.naeyu.ml/)
+### [聚缘阁视频网站](https://vvvmpty-grass-a565.uysmoo4r.workers.dev)
 
 ### [聚缘阁禁闻导航](https://ddmpty-wood-cc8f.gi6vi15d.workers.dev)
 
