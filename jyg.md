@@ -25,7 +25,7 @@ https://dik.si/juyuange
 
 ### [聚缘阁视频网站](https://v1.yyrru.ml/)
 
-### [聚缘阁禁闻导航](https://dh-resonance-54c6.tck3vfna1546.workers.dev)
+### [聚缘阁禁闻导航](https://d-hrobbing-pine-5f7b.987uubtw.workers.dev)
 
 ### [动态网高速入口](https://gt.ccddr.gq/cuuu/y444p)
 
