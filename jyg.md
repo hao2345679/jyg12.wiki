@@ -27,23 +27,23 @@ https://dik.si/juyuange
 
 ### [聚缘阁禁闻导航](https://d-hrobbing-pine-5f7b.987uubtw.workers.dev)
 
-### [动态网高速入口](https://gt.ccddr.gq/cuuu/y444p)
+### [动态网高速入口](https://q1.yyuoo.gq/cuuu/y444p)
 
-### [无界网高速入口](https://gt.ccddr.gq/buuuu/u12t)
+### [无界网高速入口](https://q1.yyuoo.gq/buuuu/u12t)
 
-### [新唐人高速入口](https://gt.ccddr.gq/dkkkk/u5t)
+### [新唐人高速入口](https://q1.yyuoo.gq/dkkkk/u5t)
 
-### [大纪元高速入口](https://gt.ccddr.gq/fyyyy/d7t)
+### [大纪元高速入口](https://q1.yyuoo.gq/fyyyy/d7t)
 
-### [退党网高速入口](https://gt.ccddr.gq/reee/d8t)
+### [退党网高速入口](https://q1.yyuoo.gq/reee/d8t)
 
-### [明慧网高速入口](https://gt.ccddr.gq/rwwww/d3e)
+### [明慧网高速入口](https://q1.yyuoo.gq/rwwww/d3e)
 
-### [阿波罗高速入口](https://gt.ccddr.gq/wooo/e13a)
+### [阿波罗高速入口](https://q1.yyuoo.gq/wooo/e13a)
 
-### [看中国高速入口](https://gt.ccddr.gq/geeee/a11n)
+### [看中国高速入口](https://q1.yyuoo.gq/geeee/a11n)
 
-### [美国之音高速入口](https://gt.ccddr.gq/qyyyy/a18m)
+### [美国之音高速入口](https://q1.yyuoo.gq/qyyyy/a18m)
 
 ***
 
