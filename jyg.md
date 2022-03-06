@@ -22,27 +22,27 @@ https://dik.si/juyuange
 
 一键点击 轻松翻墙
 
-### [聚缘阁视频网站](https://vvvmpty-grass-a565.uysmoo4r.workers.dev)
+### [聚缘阁视频网站](https://bitbucket.org/ewwmakye/mo/src/master/)
 
-### [聚缘阁禁闻导航](https://dh-dawn-b937.vbw0kjvu59.workers.dev)
+### [聚缘阁禁闻导航](https://bitbucket.org/ewwmakye/mo/src/master/)
 
-### [动态网加密入口](https://goo.accce.tk/cccst/g444p)
+### [动态网加密入口](https://bitbucket.org/ewwmakye/mo/src/master/)
 
-### [无界网加密入口](https://goo.accce.tk/bhhhu/g12t)
+### [无界网加密入口](https://bitbucket.org/ewwmakye/mo/src/master/)
 
-### [新唐人高速入口](https://goo.accce.tk/dddd/d5t)
+### [新唐人高速入口](https://bitbucket.org/ewwmakye/mo/src/master/)
 
-### [大纪元高速入口](https://goo.accce.tk/fddde/d7b)
+### [大纪元高速入口](https://bitbucket.org/ewwmakye/mo/src/master/)
 
-### [退党网高速入口](https://goo.accce.tk/rrbbc/d8e)
+### [退党网高速入口](https://bitbucket.org/ewwmakye/mo/src/master/)
 
-### [明慧网高速入口](https://goo.accce.tk/rgggb/d3w)
+### [明慧网高速入口](https://bitbucket.org/ewwmakye/mo/src/master/)
 
-### [阿波罗高速入口](https://goo.accce.tk/wwggg/d13a)
+### [阿波罗高速入口](https://bitbucket.org/ewwmakye/mo/src/master/)
 
-### [看中国高速入口](https://goo.accce.tk/gggur/d11n)
+### [看中国高速入口](https://bitbucket.org/ewwmakye/mo/src/master/)
 
-### [美国之音高速入口](https://goo.accce.tk/qgggg/d18m)
+### [美国之音高速入口](https://bitbucket.org/ewwmakye/mo/src/master/)
 
 ***
 
