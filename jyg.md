@@ -23,7 +23,7 @@ https://dik.si/juyuange
 一键点击 轻松翻墙
 
 
-### [聚缘阁视频网站](https://v3.getop.gq/)
+### [聚缘阁视频网站](https://e1.uuuny.tk/)
 
 ### [聚缘阁禁闻导航](https://d-hrobbing-pine-5f7b.987uubtw.workers.dev)
 
