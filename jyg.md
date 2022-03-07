@@ -27,25 +27,25 @@ https://dik.si/juyuange
 
 ### [聚缘阁禁闻导航](https://d-hrobbing-pine-5f7b.987uubtw.workers.dev)
 
-### [动态网高速入口](https://ww2.frtty.ga/jjcbc/u45565p)
+### [动态网高速入口](https://g444.getop.ml/jjcbc/u45565p)
 
-### [无界网高速入口](https://ww2.frtty.ga/yybbb/r12a)
+### [无界网高速入口](https://g444.getop.ml/yybbb/r12a)
 
-### [新唐人高速入口](https://ww2.frtty.ga/ccmmm/r5r)
+### [新唐人高速入口](https://g444.getop.ml/ccmmm/r5r)
 
-### [大纪元高速入口](https://ww2.frtty.ga/ymmm/b7c)
+### [大纪元高速入口](https://g444.getop.ml/ymmm/b7c)
 
-### [退党网高速入口](https://ww2.frtty.ga/ffwww/b8c)
+### [退党网高速入口](https://g444.getop.ml/ffwww/b8c)
 
-### [明慧网高速入口](https://ww2.frtty.ga/cgggff/n3c)
+### [明慧网高速入口](https://g444.getop.ml/cgggff/n3c)
 
-### [阿波罗高速入口](https://ww2.frtty.ga/ccceee/c13a)
+### [阿波罗高速入口](https://g444.getop.ml/ccceee/c13a)
 
-### [看中国高速入口](https://ww2.frtty.ga/nnnqqq/c11n)
+### [看中国高速入口](https://g444.getop.ml/nnnqqq/c11n)
 
-### [美国之音高速入口](https://ww2.frtty.ga/ccmml/t18m)
-
+### [美国之音高速入口](https://g444.getop.ml/ccmml/t18m)
 ***
+
 
 
 ### [自由门软件下载](https://git.io/skyfree)
