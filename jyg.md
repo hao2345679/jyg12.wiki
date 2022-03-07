@@ -27,23 +27,25 @@ https://dik.si/juyuange
 
 ### [聚缘阁禁闻导航](https://d-hrobbing-pine-5f7b.987uubtw.workers.dev)
 
-### [动态网高速入口](https://g444.getop.ml/jjcbc/u45565p)
+### [动态网高速入口](https://445.domac.tk/crru/y444p)
 
-### [无界网高速入口](https://g444.getop.ml/yybbb/r12a)
+### [无界网高速入口](https://445.domac.tk/aauuu/u12t)
 
-### [新唐人高速入口](https://g444.getop.ml/ccmmm/r5r)
+### [新唐人高速入口](https://445.domac.tk/xxkkk/u5t)
 
-### [大纪元高速入口](https://g444.getop.ml/ymmm/b7c)
+### [大纪元高速入口](https://445.domac.tk/xxyyy/d7t)
 
-### [退党网高速入口](https://g444.getop.ml/ffwww/b8c)
+### [退党网高速入口](https://445.domac.tk/xxee/d8t)
 
-### [明慧网高速入口](https://g444.getop.ml/cgggff/n3c)
+### [明慧网高速入口](https://445.domac.tk/xxwww/d3e)
 
-### [阿波罗高速入口](https://g444.getop.ml/ccceee/c13a)
+### [阿波罗高速入口](https://445.domac.tk/xxoo/e13a)
 
-### [看中国高速入口](https://g444.getop.ml/nnnqqq/c11n)
+### [看中国高速入口](https://445.domac.tk/xxeee/a11n)
 
-### [美国之音高速入口](https://g444.getop.ml/ccmml/t18m)
+### [美国之音高速入口](https://445.domac.tk/xxyyy/a18m)
+
+
 ***
 
 
