@@ -27,11 +27,11 @@ https://dik.si/juyuange
 
 ### [聚缘阁禁闻导航](https://dhrobbing-silence-21c9.0fgsd-a8869.workers.dev)
 
-### [动态网高速入口](https://23e.haoel.ml/creee/y444p)
+### [动态网高速入口](https://1q.haoel.ml/creee/y444p)
 
-### [无界网高速入口](https://23e.haoel.ml/aauuu/u12t)
+### [无界网高速入口](https://2q.haoel.ml/aauuu/u12t)
 
-### [新唐人高速入口](https://23e.haoel.ml/yyyyk/u5t)
+### [新唐人高速入口](https://3q.haoel.ml/yyyyk/u5t)
 
 ### [大纪元高速入口](https://23e.haoel.ml/uuuuuy/d7t)
 
