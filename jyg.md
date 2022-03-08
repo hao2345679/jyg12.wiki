@@ -27,23 +27,23 @@ https://dik.si/juyuange
 
 ### [聚缘阁禁闻导航](https://dhrobbing-silence-21c9.0fgsd-a8869.workers.dev)
 
-### [动态网高速入口](https://34.uuuny.ga/creee/y444p)
+### [动态网高速入口](https://234e.bbbvf.tk/jjcbc/u45565p)
 
-### [无界网高速入口](https://34.uuuny.ga/aauuu/u12t)
+### [无界网高速入口](https://234e.bbbvf.tk/yybbb/r12a)
 
-### [新唐人高速入口](https://34.uuuny.ga/yyyyk/u5t)
+### [新唐人高速入口](https://234e.bbbvf.tk/ccmmm/r5r)
 
-### [大纪元高速入口](https://34.uuuny.ga/uuuuuy/d7t)
+### [大纪元高速入口](https://234e.bbbvf.tk/ymmm/b7c)
 
-### [退党网高速入口](https://34.uuuny.ga/xxee/d8t)
+### [退党网高速入口](https://234e.bbbvf.tk/ffwww/b8c)
 
-### [明慧网高速入口](https://34.uuuny.ga/xxwww/d3e)
+### [明慧网高速入口](https://234e.bbbvf.tk/cgggff/n3c)
 
-### [阿波罗高速入口](https://34.uuuny.ga/xxoo/e13a)
+### [阿波罗高速入口](https://234e.bbbvf.tk/ccceee/c13a)
 
-### [看中国高速入口](https://34.uuuny.ga/xxeee/a11n)
+### [看中国高速入口](https://234e.bbbvf.tk/nnnqqq/c11n)
 
-### [美国之音高速入口](https://34.uuuny.ga/xxyyy/a18m)
+### [美国之音高速入口](https://234e.bbbvf.tk/ccmml/t18m)
 
 
 ***
