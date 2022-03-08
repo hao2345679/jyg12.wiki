@@ -23,7 +23,7 @@ https://dik.si/juyuange
 一键点击 轻松翻墙
 
 
-### [聚缘阁视频网站](https://e1.uuuny.tk/)
+### [聚缘阁视频网站](https://yu1.yyuut.ml/)
 
 ### [聚缘阁禁闻导航](https://dhrobbing-silence-21c9.0fgsd-a8869.workers.dev)
 
