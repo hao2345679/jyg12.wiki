@@ -27,7 +27,7 @@ https://dik.si/juyuange
 
 ### [聚缘阁禁闻导航](https://weathered-paper-76a1.uioj.workers.dev)
 
-### [动态网高速入口](https://445.yuuio.ml/creee/y444p)
+### [动态网高速入口](https://678.ertyu.gq/creee/y444p)
 
 ### [无界网高速入口](https://445.yuuio.ml/aauuu/u12t)
 
