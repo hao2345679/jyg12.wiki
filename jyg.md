@@ -23,7 +23,7 @@ https://dik.si/juyuange
 一键点击 轻松翻墙
 
 
-### [聚缘阁视频网站](https://v2.bfttu.ga/)
+### [聚缘阁视频网站](https://va2.yuuio.ga/)
 
 ### [聚缘阁禁闻导航](https://weathered-paper-76a1.uioj.workers.dev)
 
