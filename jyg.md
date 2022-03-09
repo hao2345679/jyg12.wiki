@@ -27,23 +27,23 @@ https://dik.si/juyuange
 
 ### [聚缘阁禁闻导航](https://weathered-paper-76a1.uioj.workers.dev)
 
-### [动态网高速入口](https://1q.haoel.ml/creee/y444p)
+### [动态网高速入口](https://123.yyuut.cf/creee/y444p)
 
-### [无界网高速入口](https://2q.haoel.ml/aauuu/u12t)
+### [无界网高速入口](https://123.yyuut.cf/acccuu/u12t)
 
-### [新唐人高速入口](https://3q.haoel.ml/yyyyk/u5t)
+### [新唐人高速入口](https://123.yyuut.cf/yyyyk/u5t)
 
-### [大纪元高速入口](https://23e.haoel.ml/uuuuuy/d7t)
+### [大纪元高速入口](https://123.yyuut.cf/uuuuuy/d7t)
 
-### [退党网高速入口](https://23e.haoel.ml/xxee/d8t)
+### [退党网高速入口](https://123.yyuut.cf/xxee/d8t)
 
-### [明慧网高速入口](https://23e.haoel.ml/xxwww/d3e)
+### [明慧网高速入口](https://123.yyuut.cf/xxwww/d3e)
 
-### [阿波罗高速入口](https://23e.haoel.ml/xxoo/e13a)
+### [阿波罗高速入口](https://123.yyuut.cf/xxoo/e13a)
 
-### [看中国高速入口](https://23e.haoel.ml/xxeee/a11n)
+### [看中国高速入口](https://123.yyuut.cf/xtte/a11n)
 
-### [美国之音高速入口](https://23e.haoel.ml/xxyyy/a18m)
+### [美国之音高速入口](https://123.yyuut.cf/cccyy/a18m)
 
 ***
 
