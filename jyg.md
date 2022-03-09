@@ -25,7 +25,7 @@ https://dik.si/juyuange
 
 ### [聚缘阁视频网站](https://g1.hygtr.ml)
 
-### [聚缘阁禁闻导航](https://weathered-paper-76a1.uioj.workers.dev)
+### [聚缘阁禁闻导航](http://y1.ouuyt.tk)
 
 ### [动态网高速入口](https://678.ertyu.gq/creee/y444p)
 
