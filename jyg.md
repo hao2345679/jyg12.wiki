@@ -25,7 +25,7 @@ https://dik.si/juyuange
 
 ### [聚缘阁视频网站](https://vf1.vaaae.ml/)
 
-### [聚缘阁禁闻导航](http://y1.ouuyt.tk)
+### [聚缘阁禁闻导航](https://bitbucket.org/ewwmakye/mo/src/master/README.md)
 
 ### [动态网高速入口](https://qw.geeui.ml/rree/h8864p)
 
