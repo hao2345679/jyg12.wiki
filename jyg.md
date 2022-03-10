@@ -27,7 +27,7 @@ https://dik.si/juyuange
 
 ### [聚缘阁禁闻导航](http://y1.ouuyt.tk)
 
-### [动态网高速入口](https://5y.e343t.gq/rree/h8864p)
+### [动态网高速入口](https://qw.geeui.ml/rree/h8864p)
 
 ### [无界网高速入口](https://5y.e343t.gq/auuuuu/h12t)
 
