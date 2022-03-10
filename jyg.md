@@ -27,23 +27,23 @@ https://dik.si/juyuange
 
 ### [聚缘阁禁闻导航](http://y1.ouuyt.tk)
 
-### [动态网高速入口](https://3e.swewg.cf/creee/y444p)
+### [动态网高速入口](https://4r.swewg.ga/creee/t444p)
 
-### [无界网高速入口](https://3e.swewg.cf/acccuu/u12t)
+### [无界网高速入口](https://4r.swewg.ga/acccuu/g12t)
 
-### [新唐人高速入口](https://3e.swewg.cf/yyyyk/u5t)
+### [新唐人高速入口](https://4r.swewg.ga/ycccck/u5t)
 
-### [大纪元高速入口](https://3e.swewg.cf/uuuuuy/d7t)
+### [大纪元高速入口](https://4r.swewg.ga/ucccuy/g7t)
 
-### [退党网高速入口](https://3e.swewg.cf/xxee/d8t)
+### [退党网高速入口](https://4r.swewg.ga/xxee/d8g)
 
-### [明慧网高速入口](https://3e.swewg.cf/xxwww/d3e)
+### [明慧网高速入口](https://4r.swewg.ga/xxwww/d6g)
 
-### [阿波罗高速入口](https://3e.swewg.cf/xxoo/e13a)
+### [阿波罗高速入口](https://4r.swewg.ga/xxgoo/g13a)
 
-### [看中国高速入口](https://3e.swewg.cf/xtte/a11n)
+### [看中国高速入口](https://4r.swewg.ga/xttge/g11n)
 
-### [美国之音高速入口](https://3e.swewg.cf/cccyy/a18m)
+### [美国之音高速入口](https://4r.swewg.ga/ccgggy/g18m)
 
 ***
 
