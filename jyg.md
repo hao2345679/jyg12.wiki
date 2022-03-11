@@ -29,21 +29,23 @@ https://dik.si/juyuange
 
 ### [动态网高速入口](https://df.rotec.tk/creee/t444p)
 
-### [无界网高速入口](https://e4.finna.ml/acccuu/g12t)
+### [动态网高速入口](https://554.finna.cf/creee/y444p)
 
-### [新唐人高速入口](https://e4.finna.ml/ycccck/u5t)
+### [无界网高速入口](https://554.finna.cf/anvuu/y12t)
 
-### [大纪元高速入口](https://e4.finna.ml/ucccuy/g7t)
+### [新唐人高速入口](https://554.finna.cf/ycccck/m5t)
 
-### [退党网高速入口](https://e4.finna.ml/xxee/d8g)
+### [大纪元高速入口](https://554.finna.cf/ucvvuy/m7t)
 
-### [明慧网高速入口](https://e4.finna.ml/xxwww/d6g)
+### [退党网高速入口](https://554.finna.cf/xeeee/d8m)
 
-### [阿波罗高速入口](https://e4.finna.ml/xxgoo/g13a)
+### [明慧网高速入口](https://554.finna.cf/xxwww/e6m)
 
-### [看中国高速入口](https://e4.finna.ml/xttge/g11n)
+### [阿波罗高速入口](https://554.finna.cf/xxgoo/m13a)
 
-### [美国之音高速入口](https://e4.finna.ml/ccgggy/g18m)
+### [看中国高速入口](https://554.finna.cf/xttege/m11n)
+
+### [美国之音高速入口](https://554.finna.cf/cbbggy/m18m)
 
 
 ***
