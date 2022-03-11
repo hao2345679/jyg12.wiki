@@ -27,23 +27,24 @@ https://dik.si/juyuange
 
 ### [聚缘阁禁闻导航](https://bitbucket.org/ewwmakye/mo/src/master/README.md)
 
-### [动态网高速入口](https://re.feeer.cf/creee/t444p)
+### [动态网高速入口](https://gg5.feeep.tk/creee/t444p)
 
-### [无界网高速入口](https://re.feeer.cf/acccuu/g12t)
+### [无界网高速入口](https://gg5.feeep.tk/acccuu/g12t)
 
-### [新唐人高速入口](https://re.feeer.cf/ycccck/u5t)
+### [新唐人高速入口](https://gg5.feeep.tk/ycccck/u5t)
 
-### [大纪元高速入口](https://re.feeer.cf/ucccuy/g7t)
+### [大纪元高速入口](https://gg5.feeep.tk/ucccuy/g7t)
 
-### [退党网高速入口](https://re.feeer.cf/xxee/d8g)
+### [退党网高速入口](https://gg5.feeep.tk/xxee/d8g)
 
-### [明慧网高速入口](https://re.feeer.cf/xxwww/d6g)
+### [明慧网高速入口](https://gg5.feeep.tk/xxwww/d6g)
 
-### [阿波罗高速入口](https://re.feeer.cf/xxgoo/g13a)
+### [阿波罗高速入口](https://gg5.feeep.tk/xxgoo/g13a)
 
-### [看中国高速入口](https://re.feeer.cf/xttge/g11n)
+### [看中国高速入口](https://gg5.feeep.tk/xttge/g11n)
 
-### [美国之音高速入口](https://re.feeer.cf/ccgggy/g18m)
+### [美国之音高速入口](https://gg5.feeep.tk/ccgggy/g18m)
+
 
 
 ***
