@@ -27,7 +27,7 @@ https://dik.si/juyuange
 
 ### [聚缘阁禁闻导航](https://bitbucket.org/ewwmakye/mo/src/master/README.md)
 
-### [动态网高速入口](https://ju1.ahwee.tk/creee/y444p)
+### [动态网高速入口](https://ju2.ahwee.tk/creee/y444p)
 
 ### [无界网高速入口](https://ju1.ahwee.tk/anvuu/y12t)
 
