@@ -23,7 +23,7 @@ https://dik.si/juyuange
 一键点击 轻松翻墙
 
 
-### [聚缘阁视频网站](https://v1.v1.dawua.tk/)
+### [聚缘阁视频网站](https://v1.dawua.tk/)
 
 ### [聚缘阁禁闻导航](https://bitbucket.org/ewwmakye/mo/src/master/README.md)
 
