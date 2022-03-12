@@ -27,23 +27,23 @@ https://dik.si/juyuange
 
 ### [聚缘阁禁闻导航](https://bitbucket.org/ewwmakye/mo/src/master/README.md)
 
-### [动态网高速入口](https://e3.aotta.gq/cffee/u44774p)
+### [动态网高速入口](https://ju.valome.ml/cfde/u44774p)
 
-### [无界网高速入口](https://e3.aotta.gq/accuu/u12t)
+### [无界网高速入口](https://ju.valome.ml/acc3uu/u12t)
 
-### [新唐人高速入口](https://e3.aotta.gq/jjjck/t5t)
+### [新唐人高速入口](https://ju.valome.ml/jjj3ck/t5t)
 
-### [大纪元高速入口](https://e3.aotta.gq/uccvv/g7t)
+### [大纪元高速入口](https://ju.valome.ml/ucrcvv/g7t)
 
-### [退党网高速入口](https://e3.aotta.gq/xxeew/d8g)
+### [退党网高速入口](https://ju.valome.ml/xxe2ew/d8g)
 
-### [明慧网高速入口](https://e3.aotta.gq/xxaaaw/e6g)
+### [明慧网高速入口](https://ju.valome.ml/xxa2aaw/e6g)
 
-### [阿波罗高速入口](https://e3.aotta.gq/xbbbb/e13a)
+### [阿波罗高速入口](https://ju.valome.ml/xbb2bb/e13a)
 
-### [看中国高速入口](https://e3.aotta.gq/xttge/e11n)
+### [看中国高速入口](https://ju.valome.ml/xtt6ge/e11n)
 
-### [美国之音高速入口](https://e3.aotta.gq/ccgggy/e18m)
+### [美国之音高速入口](https://ju.valome.ml/ccgg8gy/e18m)
 
 
 ***
