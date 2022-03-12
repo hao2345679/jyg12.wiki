@@ -27,24 +27,23 @@ https://dik.si/juyuange
 
 ### [聚缘阁禁闻导航](https://bitbucket.org/ewwmakye/mo/src/master/README.md)
 
-### [动态网高速入口](https://ju.valome.ml/cfde/u44774p)
+### [动态网高速入口](https://ju1.ahwee.tk/creee/y444p)
 
-### [无界网高速入口](https://ju.valome.ml/acc3uu/u12t)
+### [无界网高速入口](https://ju1.ahwee.tk/anvuu/y12t)
 
-### [新唐人高速入口](https://ju.valome.ml/jjj3ck/t5t)
+### [新唐人高速入口](https://ju1.ahwee.tk/ycccck/m5t)
 
-### [大纪元高速入口](https://ju.valome.ml/ucrcvv/g7t)
+### [大纪元高速入口](https://ju1.ahwee.tk/ucvvuy/m7t)
 
-### [退党网高速入口](https://ju.valome.ml/xxe2ew/d8g)
+### [退党网高速入口](https://ju1.ahwee.tk/xeeee/d8m)
 
-### [明慧网高速入口](https://ju.valome.ml/xxa2aaw/e6g)
+### [明慧网高速入口](https://ju1.ahwee.tk/xxwww/e6m)
 
-### [阿波罗高速入口](https://ju.valome.ml/xbb2bb/e13a)
+### [阿波罗高速入口](https://ju1.ahwee.tk/xxgoo/m13a)
 
-### [看中国高速入口](https://ju.valome.ml/xtt6ge/e11n)
+### [看中国高速入口](https://ju1.ahwee.tk/xttege/m11n)
 
-### [美国之音高速入口](https://ju.valome.ml/ccgg8gy/e18m)
-
+### [美国之音高速入口](https://ju1.ahwee.tk/cbbggy/m18m)
 
 ***
 
