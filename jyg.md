@@ -27,23 +27,23 @@ https://dik.si/juyuange
 
 ### [聚缘阁禁闻导航](https://bitbucket.org/ewwmakye/mo/src/master/README.md)
 
-### [动态网高速入口](https://45.valome.gq/creee/y444p)
+### [动态网高速入口](https://68.holoavalon.com/creee/y444p)
 
-### [无界网高速入口](https://45.valome.gq/anvuu/y12t)
+### [无界网高速入口](https://68.holoavalon.com/anvuu/y12t)
 
-### [新唐人高速入口](https://45.valome.gq/ycccck/m5t)
+### [新唐人高速入口](https://68.holoavalon.com/ycccck/m5t)
 
-### [大纪元高速入口](https://45.valome.gq/ucvvuy/m7t)
+### [大纪元高速入口](https://68.holoavalon.com/ucvvuy/m7t)
 
-### [退党网高速入口](https://45.valome.gq/xeeee/d8m)
+### [退党网高速入口](https://68.holoavalon.com/xeeee/d8m)
 
-### [明慧网高速入口](https://45.valome.gq/xxwww/e6m)
+### [明慧网高速入口](https://68.holoavalon.com/xxwww/e6m)
 
-### [阿波罗高速入口](https://45.valome.gq/xxgoo/m13a)
+### [阿波罗高速入口](https://68.holoavalon.com/xxgoo/m13a)
 
-### [看中国高速入口](https://45.valome.gq/xttege/m11n)
+### [看中国高速入口](https://68.holoavalon.com/xttege/m11n)
 
-### [美国之音高速入口](https://45.valome.gq/cbbggy/m18m)
+### [美国之音高速入口](https://68.holoavalon.com/cbbggy/m18m)
 
 ***
 
