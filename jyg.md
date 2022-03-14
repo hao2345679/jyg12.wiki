@@ -27,23 +27,24 @@ https://dik.si/juyuange
 
 ### [聚缘阁禁闻导航](https://bitbucket.org/ewwmakye/mo/src/master/README.md)
 
-### [动态网高速入口](https://k8.hao8.buzz/rreee/y444p)
+### [动态网高速入口](https://e1.jsre4.ga/rreee/y444p)
 
-### [无界网高速入口](https://k8.hao8.buzz/anttu/b12t)
+### [无界网高速入口](https://e1.jsre4.ga/anttu/b12t)
 
-### [新唐人高速入口](https://k8.hao8.buzz/qqqqwck/m5b)
+### [新唐人高速入口](https://e1.jsre4.ga/vvvaak/m5b)
 
-### [大纪元高速入口](https://k8.hao8.buzz/uggguy/m7b)
+### [大纪元高速入口](https://e1.jsre4.ga/aaaauy/m7b)
 
-### [退党网高速入口](https://k8.hao8.buzz/xnnnn/d8w)
+### [退党网高速入口](https://e1.jsre4.ga/xnnnn/d8w)
 
-### [明慧网高速入口](https://k8.hao8.buzz/rrrrrw/w6m)
+### [明慧网高速入口](https://e1.jsre4.ga/rrrrrw/w6m)
 
-### [阿波罗高速入口](https://k8.hao8.buzz/ggggoo/w13a)
+### [阿波罗高速入口](https://e1.jsre4.ga/ggggoo/w13a)
 
-### [看中国高速入口](https://k8.hao8.buzz/xttege/w11n)
+### [看中国高速入口](https://e1.jsre4.ga/xttege/w11n)
 
-### [美国之音高速入口](https://k8.hao8.buzz/cccccgy/w18m)
+### [美国之音高速入口](https://e1.jsre4.ga/ccaaay/w18m)
+
 
 ***
 
