@@ -27,23 +27,24 @@ https://dik.si/juyuange
 
 ### [聚缘阁禁闻导航](https://bitbucket.org/ewwmakye/mo/src/master/README.md)
 
-### [动态网高速入口](https://3r.akkut.tk/rreee/y444p)
+### [动态网高速入口](https://5r.getaa.ml/ccssd/u44774p)
 
-### [无界网高速入口](https://3r.akkut.tk/anttu/b12t)
+### [无界网高速入口](https://5r.getaa.ml/sssuu/u12t)
 
-### [新唐人高速入口](https://3r.akkut.tk/vvvaak/m5b)
+### [新唐人高速入口](https://5r.getaa.ml/jjsssc/t5t)
 
-### [大纪元高速入口](https://3r.akkut.tk/aaaauy/m7b)
+### [大纪元高速入口](https://5r.getaa.ml/bbvsv/g7t)
 
-### [退党网高速入口](https://3r.akkut.tk/xnnnn/d8w)
+### [退党网高速入口](https://5r.getaa.ml/xssw/d8g)
 
-### [明慧网高速入口](https://3r.akkut.tk/rrrrrw/w6m)
+### [明慧网高速入口](https://5r.getaa.ml/ggaasw/e6g)
 
-### [阿波罗高速入口](https://3r.akkut.tk/ggggoo/w13a)
+### [阿波罗高速入口](https://5r.getaa.ml/xnnsn/e13a)
 
-### [看中国高速入口](https://3r.akkut.tk/xttege/w11n)
+### [看中国高速入口](https://5r.getaa.ml/xaasa/e11n)
 
-### [美国之音高速入口](https://3r.akkut.tk/ccaaay/w18m)
+### [美国之音高速入口](https://5r.getaa.ml/ssssy/e18m)
+
 
 ***
 
