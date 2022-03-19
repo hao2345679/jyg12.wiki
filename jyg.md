@@ -27,23 +27,23 @@ https://dik.si/juyuange
 
 ### [聚缘阁禁闻导航](https://bitbucket.org/ewwmakye/mo/src/master/README.md)
 
-### [动态网高速入口](https://rf.nhgyt.ml/ccssd/u44774p)
+### [动态网高速入口](https://4r.yocck.ml/rreee/y444p)
 
-### [无界网高速入口](https://rf.nhgyt.ml/sssuu/u12t)
+### [无界网高速入口](https://4r.yocck.ml/anttu/b12t)
 
-### [新唐人高速入口](https://rf.nhgyt.ml/jjsssc/t5t)
+### [新唐人高速入口](https://4r.yocck.ml/vvvaak/m5b)
 
-### [大纪元高速入口](https://rf.nhgyt.ml/bbvsv/g7t)
+### [大纪元高速入口](https://4r.yocck.ml/aaaauy/m7b)
 
-### [退党网高速入口](https://rf.nhgyt.ml/xssw/d8g)
+### [退党网高速入口](https://4r.yocck.ml/xnnnn/d8w)
 
-### [明慧网高速入口](https://rf.nhgyt.ml/ggaasw/e6g)
+### [明慧网高速入口](https://4r.yocck.ml/rrrrrw/w6m)
 
-### [阿波罗高速入口](https://rf.nhgyt.ml/xnnsn/e13a)
+### [阿波罗高速入口](https://4r.yocck.ml/ggggoo/w13a)
 
-### [看中国高速入口](https://rf.nhgyt.ml/xaasa/e11n)
+### [看中国高速入口](https://4r.yocck.ml/xttege/w11n)
 
-### [美国之音高速入口](https://rf.nhgyt.ml/ssssy/e18m)
+### [美国之音高速入口](https://4r.yocck.ml/ccaaay/w18m)
 
 ***
 
