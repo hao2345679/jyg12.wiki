@@ -38,7 +38,7 @@ https://dik.si/juyuange
 
 ### [退党网高速入口](https://44.oowwc.ml/xssw/d8g)
 
-### [明慧网高速入口](https://44.oowwc.ml/ggaasw/e6g)
+### [明慧网高速入口](https://44.oowwc.ml/ggaasw/e3g)
 
 ### [阿波罗高速入口](https://44.oowwc.ml/xnnsn/e13a)
 
