@@ -22,9 +22,9 @@ https://dik.si/juyuange
 
 一键点击 轻松翻墙
 
-### [新世纪视频系列](https://dddnowy-unit-6b0d.ccse.workers.dev/sj.html)
+### [新世纪视频系列](https://v4.ooewc.ga/sj.html)
 
-### [聚缘阁视频网站](https://dddnowy-unit-6b0d.ccse.workers.dev/)
+### [聚缘阁视频网站](https://v4.ooewc.ga/)
 
 ### [聚缘阁禁闻导航](https://bitbucket.org/ewwmakye/mo/src/master/README.md)
 
