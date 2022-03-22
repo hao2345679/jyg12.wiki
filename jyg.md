@@ -28,23 +28,23 @@ https://dik.si/juyuange
 
 ### [聚缘阁禁闻导航](https://bitbucket.org/ewwmakye/mo/src/master/README.md)
 
-### [动态网高速入口](https://4m.mssre.ga/ccssd/u44774p)
+### [动态网高速入口](https://j.etyyy.cf/ccssd/u44774p)
 
-### [无界网高速入口](https://4m.mssre.ga/sssuu/u12t)
+### [无界网高速入口](https://j.etyyy.cf/sssuu/u12t)
 
-### [新唐人高速入口](https://4m.mssre.ga/jjsssc/t5t)
+### [新唐人高速入口](https://j.etyyy.cf/jjsssc/t5t)
 
-### [大纪元高速入口](https://4m.mssre.ga/bbvsv/g7t)
+### [大纪元高速入口](https://j.etyyy.cf/bbvsv/g7t)
 
-### [退党网高速入口](https://4m.mssre.ga/xssw/d8g)
+### [退党网高速入口](https://j.etyyy.cf/xssw/d8g)
 
-### [明慧网高速入口](https://4m.mssre.ga/ggaasw/e3g)
+### [明慧网高速入口](https://j.etyyy.cf/ggaasw/e3g)
 
-### [阿波罗高速入口](https://4m.mssre.ga/xnnsn/e13a)
+### [阿波罗高速入口](https://j.etyyy.cf/xnnsn/e13a)
 
-### [看中国高速入口](https://4m.mssre.ga/xaasa/e11n)
+### [看中国高速入口](https://j.etyyy.cf/xaasa/e11n)
 
-### [美国之音高速入口](https://4m.mssre.ga/ssssy/e18m)
+### [美国之音高速入口](https://j.etyyy.cf/ssssy/e18m)
 
 
 
