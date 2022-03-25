@@ -28,23 +28,23 @@ https://dik.si/juyuange
 
 ### [聚缘阁禁闻导航](https://d-snow-3108.abjt.workers.dev)
 
-### [动态网高速入口](https://6.accte.ml/crrrd/u44774p)
+### [动态网高速入口](https://ju.ceert.ml/rrrd/r44774p)
 
-### [无界网高速入口](https://g.accte.ml/sssrrr/y12t)
+### [无界网高速入口](https://ju.ceert.ml/rrrr/b12t)
 
-### [新唐人高速入口](https://g.accte.ml/jjsrrr/b5t)
+### [新唐人高速入口](https://ju.ceert.ml/geeec/w5t)
 
-### [大纪元高速入口](https://g.accte.ml/bbvrrr/b7t)
+### [大纪元高速入口](https://ju.ceert.ml/beeee/e7t)
 
-### [退党网高速入口](https://g.accte.ml/xssw/b8g)
+### [退党网高速入口](https://ju.ceert.ml/xeeee/b8e)
 
-### [明慧网高速入口](https://g.accte.ml/ggaasw/b3g)
+### [明慧网高速入口](https://ju.ceert.ml/geeee/b3e)
 
-### [阿波罗高速入口](https://g.accte.ml/xnnsn/t13a)
+### [阿波罗高速入口](https://ju.ceert.ml/xwwww/t13e)
 
-### [看中国高速入口](https://g.accte.ml/xaasa/t11n)
+### [看中国高速入口](https://ju.ceert.ml/xwwww/t11n)
 
-### [美国之音高速入口](https://g.accte.ml/ssssy/t18m)
+### [美国之音高速入口](https://ju.ceert.ml/ssssy/q18m)
 
 
 
