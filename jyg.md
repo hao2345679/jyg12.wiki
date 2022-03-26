@@ -28,23 +28,24 @@ https://dik.si/juyuange
 
 ### [聚缘阁禁闻导航](https://d-snow-3108.abjt.workers.dev)
 
-### [动态网高速入口](https://jf.tuoo.gq/rrrd/r44774p)
+### [动态网高速入口](https://jt.fwe3.ml/9999/r44774p)
 
-### [无界网高速入口](https://jf.tuoo.gq/rrrr/b12t)
+### [无界网高速入口](https://jt.fwe3.ml/9999/b12t)
 
-### [新唐人高速入口](https://jf.tuoo.gq/geeec/w5t)
+### [新唐人高速入口](https://jt.fwe3.ml/9999/w5t)
 
-### [大纪元高速入口](https://jf.tuoo.gq/beeee/e7t)
+### [大纪元高速入口](https://jt.fwe3.ml/9999/e7t)
 
-### [退党网高速入口](https://jf.tuoo.gq/xeeee/b8e)
+### [退党网高速入口](https://jt.fwe3.ml/9999/b8e)
 
-### [明慧网高速入口](https://jf.tuoo.gq/geeee/b3e)
+### [明慧网高速入口](https://jt.fwe3.ml/9999/b3e)
 
-### [阿波罗高速入口](https://jf.tuoo.gq/xwwww/t13e)
+### [阿波罗高速入口](https://jt.fwe3.ml/9999/t13e)
 
-### [看中国高速入口](https://jf.tuoo.gq/xwwww/t11n)
+### [看中国高速入口](https://jt.fwe3.ml/9999/t11n)
 
-### [美国之音高速入口](https://jf.tuoo.gq/ssssy/q18m)
+### [美国之音高速入口](https://jt.fwe3.ml/9999/q18m)
+
 
 
 
