@@ -28,24 +28,23 @@ https://dik.si/juyuange
 
 ### [聚缘阁禁闻导航](https://df.caae.ga/)
 
-### [动态网高速入口](https://g44.caae.cf/654788/t44774p)
+### [动态网高速入口](https://j44.yiiu.tk/ccssd/u44774p)
 
-### [无界网高速入口](https://g44.caae.cf/654788/b12t)
+### [无界网高速入口](https://j44.yiiu.tk/sssuu/u12t)
 
-### [新唐人高速入口](https://g44.caae.cf/654788/b5t)
+### [新唐人高速入口](https://j44.yiiu.tk/jjsssc/t5t)
 
-### [大纪元高速入口](https://g44.caae.cf/654788/b7t)
+### [大纪元高速入口](https://j44.yiiu.tk/bbvsv/g7t)
 
-### [退党网高速入口](https://g44.caae.cf/654788/b8e)
+### [退党网高速入口](https://j44.yiiu.tk/xssw/d8g)
 
-### [明慧网高速入口](https://g44.caae.cf/654788/v3e)
+### [明慧网高速入口](https://j44.yiiu.tk/ggaasw/e3g)
 
-### [阿波罗高速入口](https://g44.caae.cf/654788/v13e)
+### [阿波罗高速入口](https://j44.yiiu.tk/xnnsn/e13a)
 
-### [看中国高速入口](https://g44.caae.cf/654788/v11n)
+### [看中国高速入口](https://j44.yiiu.tk/xaasa/e11n)
 
-### [美国之音高速入口](https://g44.caae.cf/654788/v18m)
-
+### [美国之音高速入口](https://j44.yiiu.tk/ssssy/e18m)
 
 ***
 
