@@ -22,11 +22,11 @@ https://dik.si/juyuange
 
 一键点击 轻松翻墙
 
-### [新世纪视频系列](https://v3.goou.gq/sj.html)
+### [新世纪视频系列](https://va.ceert.cf/sj.html)
 
-### [聚缘阁视频网站](https://v3.goou.gq/)
+### [聚缘阁视频网站](https://va.ceert.cf/)
 
-### [聚缘阁禁闻导航](https://v3.goou.gq/)
+### [聚缘阁禁闻导航](https://va.ceert.cf/)
 
 ### [动态网高速入口](https://jn.caae.ml/36952/u44774p)
 
