@@ -28,24 +28,23 @@ https://dik.si/juyuange
 
 ### [聚缘阁禁闻导航](https://v5.oppi.cf/)
 
-### [动态网高速入口](https://ju.deaac.tk/ccssd/u44774p)
+### [动态网高速入口](https://j1.yiiu.cf/158745/u44774p)
 
-### [无界网高速入口](https://ju.deaac.tk/sssuu/u12t)
+### [无界网高速入口](https://j1.yiiu.cf/158745/u12t)
 
-### [新唐人高速入口](https://ju.deaac.tk/jjsssc/t5t)
+### [新唐人高速入口](https://j1.yiiu.cf/158745/t5t)
 
-### [大纪元高速入口](https://ju.deaac.tk/bbvsv/g7t)
+### [大纪元高速入口](https://j1.yiiu.cf/158745/g7t)
 
-### [退党网高速入口](https://ju.deaac.tk/xssw/d8g)
+### [退党网高速入口](https://j1.yiiu.cf/158745/d8g)
 
-### [明慧网高速入口](https://ju.deaac.tk/ggaasw/e3g)
+### [明慧网高速入口](https://j1.yiiu.cf/158745/e3g)
 
-### [阿波罗高速入口](https://ju.deaac.tk/xnnsn/e13a)
+### [阿波罗高速入口](https://j1.yiiu.cf/158745/e13a)
 
-### [看中国高速入口](https://ju.deaac.tk/xaasa/e11n)
+### [看中国高速入口](https://j1.yiiu.cf/158745/e11n)
 
-### [美国之音高速入口](https://ju.deaac.tk/ssssy/e18m)
-
+### [美国之音高速入口](https://j1.yiiu.cf/158745/e18m)
 ***
 
 
