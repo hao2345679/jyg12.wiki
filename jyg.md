@@ -26,7 +26,7 @@ https://dik.si/juyuange
 
 ### [聚缘阁视频网站](https://ve-leaf-c5d1.bacte.workers.dev)
 
-### [聚缘阁禁闻导航](https://77.ccaoe.ga/)
+### [聚缘阁禁闻导航](https://d-mode-1e04.baaw.workers.dev)
 
 ### [动态网高速入口](https://3t.holoavalon.com/54786/u44774p)
 
