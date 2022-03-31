@@ -22,9 +22,9 @@ https://dik.si/juyuange
 
 一键点击 轻松翻墙
 
-### [新世纪视频系列](https://ve-leaf-c5d1.bacte.workers.dev/sj.html)
+### [新世纪视频系列](https://v44.ccaoe.gq/sj.html)
 
-### [聚缘阁视频网站](https://ve-leaf-c5d1.bacte.workers.dev)
+### [聚缘阁视频网站](https://v44.ccaoe.gq)
 
 ### [聚缘阁禁闻导航](https://d-mode-1e04.baaw.workers.dev)
 
