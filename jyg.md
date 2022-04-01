@@ -24,7 +24,7 @@ https://dik.si/juyuange
 
 
 
-### [聚缘阁禁闻导航](https://dd-shadow-a580.aoop.workers.dev/)
+### [聚缘阁禁闻导航](https://d44.421o.gq/aaa/e20b)
 
 
 ### [动态网高速入口](https://j.oppi.ml/15847/u44774p)
