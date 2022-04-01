@@ -24,7 +24,7 @@ https://dik.si/juyuange
 
 
 
-### [聚缘阁禁闻导航](https://d44.421o.gq/aaa/e20b)
+### [聚缘阁禁闻导航](https://d2.aafe.ga/aaae/e20e)
 
 
 ### [动态网高速入口](https://j9.caaee.tk/366698/u44774p)
