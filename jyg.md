@@ -27,7 +27,7 @@ https://x3.cx/jyg
 ### [聚缘阁禁闻导航](https://d2.aafe.ga/aaae/e20e)
 
 
-### [动态网高速入口](https://ju.fgae.xyz/214789/u44774p)
+### [动态网高速入口](https://x3.cx/t99)
 
 ### [无界网高速入口](https://ju.fgae.xyz/214789/u12t)
 
