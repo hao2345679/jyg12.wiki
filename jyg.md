@@ -11,7 +11,7 @@
 ### [聚缘阁代理电脑j331增强翻墙版隆重推出](https://gitlab.com/j25414/jyg/-/raw/master/j331.apk)2022/4/1
 
 
-### 无需技术制作聚缘阁代理教程。 [下载](https://gitlab.com/j25414/jyg/-/raw/master/jygdl.rar)  ![](http://daohang.juyuange.eu.org/j2.gif)
+### 无需技术制作聚缘阁代理教程[下载](https://gitlab.com/j25414/jyg/-/raw/master/jygdl.rar)  ![](http://daohang.juyuange.eu.org/j2.gif)
 
 ***
 【重要公告】本站新的网址：
