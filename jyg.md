@@ -16,7 +16,7 @@
 ***
 【重要公告】本站新的网址：
 
-https://dik.si/juyuange
+https://x3.cx/jyg
 
 ***
 
