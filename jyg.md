@@ -29,30 +29,30 @@ https://x3.cx/jyg
 
 ### [动态网高速入口](https://x3.cx/t99)
 
-### [动态网高速入口](https://tab.machatech.com/366698/u44774p)
+### [动态网高速入口](https://op1.orbanbalazs.com/15847/u44774p)
 
-### [无界网高速入口](https://tab.machatech.com/366698/u12t)
+### [无界网高速入口](https://op1.orbanbalazs.com/15847/u12t)
 
-### [新唐人高速入口](https://tab.machatech.com/366698/t5t)
+### [新唐人高速入口](https://op1.orbanbalazs.com/15847/t5t)
 
-### [大纪元高速入口](https://tab.machatech.com/366698/g7t)
+### [大纪元高速入口](https://op1.orbanbalazs.com/15847/g7t)
 
-### [退党网高速入口](https://tab.machatech.com/366698/d8g)
+### [退党网高速入口](https://op1.orbanbalazs.com/15847/d8g)
 
-### [明慧网高速入口](https://tab.machatech.com/366698/e3g)
+### [明慧网高速入口](https://op1.orbanbalazs.com/15847/e3g)
 
-### [阿波罗高速入口](https://tab.machatech.com/366698/e13a)
+### [阿波罗高速入口](https://op1.orbanbalazs.com/15847/e13a)
 
-### [看中国高速入口](https://tab.machatech.com/366698/e11n)
+### [看中国高速入口](https://op1.orbanbalazs.com/15847/e11n)
 
-### [美国之音高速入口](https://tab.machatech.com/366698/e18m)
+### [美国之音高速入口](https://op1.orbanbalazs.com/15847/e18m)
 
 
 ***
 
 
 
-### [自由门软件下载](https://git.io/skyfree)
+### [自由门软件下载](https://github.com/sglfree/freesky)
 
 ### [V2ray机场翻墙](https://github.com/bannedbook/fanqiang/wiki/V2ray%E6%9C%BA%E5%9C%BA)
 
