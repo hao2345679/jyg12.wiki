@@ -24,10 +24,8 @@ https://x3.cx/jyg
 
 
 
-### [聚缘阁禁闻导航](https://d2.aafe.ga/aaae/e20e)
+### [聚缘阁禁闻导航](https://ew.juyy.cf/aaae/e20e)
 
-
-### [动态网高速入口](https://x3.cx/t99)
 
 ### [动态网高速入口](https://op1.orbanbalazs.com/15847/u44774p)
 
