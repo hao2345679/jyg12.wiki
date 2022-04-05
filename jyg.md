@@ -24,7 +24,7 @@ https://x3.cx/jyg
 
 
 
-### [聚缘阁禁闻导航](http://55.bher.ga/aaae/e20e)
+### [聚缘阁禁闻导航](http://ju.dccae.cf/aaae/e20e)
 
 
 ### [动态网高速入口](https://ju.dccae.cf/366698/u44774p)
