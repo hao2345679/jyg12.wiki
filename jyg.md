@@ -24,7 +24,7 @@ https://x3.cx/jyg
 
 
 
-#### [聚缘阁禁闻导航](https://3e.cdez.ga/kaac/j20e)
+### [聚缘阁禁闻导航](https://3e.cdez.ga/kaac/j20e)
 
 ### [动态网高速入口](https://3e.cdez.ga/aaae/e46544p)
 
