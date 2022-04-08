@@ -22,7 +22,7 @@ https://x3.cx/jyg
 
 一键点击 轻松翻墙
 
-
+### [重点推荐翻墙入口](https://x3.cx/123)
 
 ### [聚缘阁禁闻导航](https://bv.oww3.tk/kaac/j20e)
 
