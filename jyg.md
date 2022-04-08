@@ -24,7 +24,7 @@ https://x3.cx/jyg
 
 
 
-## [动态网高速入口](https://acewcc.aouu.gq/aecwpp/u26663p)
+### [动态网高速入口](https://acewcc.aouu.gq/aecwpp/u26663p)
 
 ### [无界网高速入口](https://acewcc.aouu.gq/aecwpp/u12t)
 
