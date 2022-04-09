@@ -22,25 +22,25 @@ https://x3.cx/jyg
 
 一键点击 轻松翻墙
 
-### [聚缘阁禁闻导航](https://x3.cx/123)
+### [聚缘阁禁闻导航](https://op3.orbanbalazs.com/kaac/j20e)
 
-### [动态网高速入口](https://x3.cx/t99)
+### [动态网高速入口](https://op3.orbanbalazs.com/aaae/e46544p)
 
-### [无界网高速入口](https://x3.cx/t99)
+### [无界网高速入口](https://op3.orbanbalazs.com/aaae/u12r)
 
-### [新唐人高速入口](https://x3.cx/t99)
+### [新唐人高速入口](https://op3.orbanbalazs.com/aaae/t5r)
 
-### [大纪元高速入口](https://x3.cx/t99)
+### [大纪元高速入口](https://op3.orbanbalazs.com/aaae/r7t)
 
-### [退党网高速入口](https://x3.cx/t99)
+### [退党网高速入口](https://op3.orbanbalazs.com/aaae/r8g)
 
-### [明慧网高速入口](https://x3.cx/t99)
+### [明慧网高速入口](https://op3.orbanbalazs.com/aaae/r3g)
 
-### [阿波罗高速入口](https://x3.cx/t99)
+### [阿波罗高速入口](https://op3.orbanbalazs.com/aaae/e13w)
 
-### [看中国高速入口](https://x3.cx/t99)
+### [看中国高速入口](https://op3.orbanbalazs.com/aaae/w11n)
 
-### [美国之音高速入口](https://x3.cx/t99)
+### [美国之音高速入口](https://op3.orbanbalazs.com/aaae/w18m)
 
 
 ***
