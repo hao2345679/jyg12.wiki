@@ -24,25 +24,25 @@ https://x3.cx/jyg
 
 ### [重点推荐翻墙入口](https://x3.cx/123)
 
-### [聚缘阁禁闻导航](http://33.daaq.doubleblack.ca/j20e)
+### [聚缘阁禁闻导航](http://daaq.doubleblack.ca/j20e)
 
-### [动态网高速入口](http://33.daaq.doubleblack.ca/e46544p)
+### [动态网高速入口](http://daaq.doubleblack.ca/e46544p)
 
-### [无界网高速入口](http://33.daaq.doubleblack.ca/u12r)
+### [无界网高速入口](http://daaq.doubleblack.ca/u12r)
 
-### [新唐人高速入口](http://33.daaq.doubleblack.ca/t5r)
+### [新唐人高速入口](http://daaq.doubleblack.ca/t5r)
 
-### [大纪元高速入口](http://33.daaq.doubleblack.ca/r7t)
+### [大纪元高速入口](http://daaq.doubleblack.ca/r7t)
 
-### [退党网高速入口](http://33.daaq.doubleblack.ca/r8g)
+### [退党网高速入口](http://daaq.doubleblack.ca/r8g)
 
-### [明慧网高速入口](http://33.daaq.doubleblack.ca/r3g)
+### [明慧网高速入口](http://daaq.doubleblack.ca/r3g)
 
-### [阿波罗高速入口](http://33.daaq.doubleblack.ca/e13w)
+### [阿波罗高速入口](http://daaq.doubleblack.ca/e13w)
 
-### [看中国高速入口](http://33.daaq.doubleblack.ca/w11n)
+### [看中国高速入口](http://daaq.doubleblack.ca/w11n)
 
-### [美国之音高速入口](http://33.daaq.doubleblack.ca/w18m)
+### [美国之音高速入口](http://daaq.doubleblack.ca/w18m)
 
 ***
 
