@@ -24,25 +24,26 @@ https://x3.cx/jyg
 
 ### [重点推荐翻墙入口](https://x3.cx/123)
 
-### [聚缘阁禁闻导航](http://5b.mmre.modl.cc/j20e)
+### [聚缘阁禁闻导航](http://123.xxxgfsblog.com/j20e)
 
-### [动态网高速入口](http://5b.mmre.modl.cc/e46544p)
+### [动态网高速入口](http://123.xxxgfsblog.com/e46544p)
 
-### [无界网高速入口](http://5b.mmre.modl.cc/u12r)
+### [无界网高速入口](http://123.xxxgfsblog.com/u12r)
 
-### [新唐人高速入口](http://5b.mmre.modl.cc/t5r)
+### [新唐人高速入口](http://123.xxxgfsblog.com/t5r)
 
-### [大纪元高速入口](http://5b.mmre.modl.cc/r7t)
+### [大纪元高速入口](http://123.xxxgfsblog.com/r7t)
 
-### [退党网高速入口](http://5b.mmre.modl.cc/r8g)
+### [退党网高速入口](http://123.xxxgfsblog.com/r8g)
 
-### [明慧网高速入口](http://5b.mmre.modl.cc/r3g)
+### [明慧网高速入口](http://123.xxxgfsblog.com/r3g)
 
-### [阿波罗高速入口](http://5b.mmre.modl.cc/e13w)
+### [阿波罗高速入口](http://123.xxxgfsblog.com/e13w)
 
-### [看中国高速入口](http://5b.mmre.modl.cc/w11n)
+### [看中国高速入口](http://123.xxxgfsblog.com/w11n)
 
-### [美国之音高速入口](http://5b.mmre.modl.cc/w18m)
+### [美国之音高速入口](http://123.xxxgfsblog.com/w18m)
+
 ***
 
 
