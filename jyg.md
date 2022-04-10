@@ -24,25 +24,25 @@ https://x3.cx/jyg
 
 ### [重点推荐翻墙入口](https://x3.cx/123)
 
-### [聚缘阁禁闻导航](https://op3.orbanbalazs.com/kaac/j20e)
+### [聚缘阁禁闻导航](https://5b.hao4.gq/kaac/j20e)
 
-### [动态网高速入口](https://op3.orbanbalazs.com/aaae/e46544p)
+### [动态网高速入口](https://5b.hao4.gq/aaae/e46544p)
 
-### [无界网高速入口](https://op3.orbanbalazs.com/aaae/u12r)
+### [无界网高速入口](https://5b.hao4.gq/aaae/u12r)
 
-### [新唐人高速入口](https://op3.orbanbalazs.com/aaae/t5r)
+### [新唐人高速入口](https://5b.hao4.gq/aaae/t5r)
 
-### [大纪元高速入口](https://op3.orbanbalazs.com/aaae/r7t)
+### [大纪元高速入口](https://5b.hao4.gq/aaae/r7t)
 
-### [退党网高速入口](https://op3.orbanbalazs.com/aaae/r8g)
+### [退党网高速入口](https://5b.hao4.gq/aaae/r8g)
 
-### [明慧网高速入口](https://op3.orbanbalazs.com/aaae/r3g)
+### [明慧网高速入口](https://5b.hao4.gq/aaae/r3g)
 
-### [阿波罗高速入口](https://op3.orbanbalazs.com/aaae/e13w)
+### [阿波罗高速入口](https://5b.hao4.gq/aaae/e13w)
 
-### [看中国高速入口](https://op3.orbanbalazs.com/aaae/w11n)
+### [看中国高速入口](https://5b.hao4.gq/aaae/w11n)
 
-### [美国之音高速入口](https://op3.orbanbalazs.com/aaae/w18m)
+### [美国之音高速入口](https://5b.hao4.gq/aaae/w18m)
 
 
 ***
