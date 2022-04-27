@@ -22,27 +22,27 @@ https://x3.cx/jyg
 
 一键点击 轻松翻墙
 
-### [重点推荐翻墙入口](https://x3.cx/123)
+### [重点推荐翻墙入口](https://bitbucket.org/ewwmakye/mo/src/master/)
 
-### [聚缘阁禁闻导航](https://x3.cx/123)
+### [聚缘阁禁闻导航](https://bitbucket.org/ewwmakye/mo/src/master/)
 
-### [动态网高速入口](https://x3.cx/123)
+### [动态网高速入口](https://bitbucket.org/ewwmakye/mo/src/master/)
 
-### [无界网高速入口](https://x3.cx/123)
+### [无界网高速入口](https://bitbucket.org/ewwmakye/mo/src/master/)
 
-### [新唐人高速入口](https://x3.cx/123)
+### [新唐人高速入口](https://bitbucket.org/ewwmakye/mo/src/master/)
 
-### [大纪元高速入口](https://x3.cx/123)
+### [大纪元高速入口](https://bitbucket.org/ewwmakye/mo/src/master/)
 
-### [退党网高速入口](https://x3.cx/123)
+### [退党网高速入口](https://bitbucket.org/ewwmakye/mo/src/master/)
 
-### [明慧网高速入口](https://x3.cx/123)
+### [明慧网高速入口](https://bitbucket.org/ewwmakye/mo/src/master/)
 
-### [阿波罗高速入口](https://x3.cx/123)
+### [阿波罗高速入口](https://bitbucket.org/ewwmakye/mo/src/master/)
 
-### [看中国高速入口](https://x3.cx/123)
+### [看中国高速入口](https://bitbucket.org/ewwmakye/mo/src/master/)
 
-### [美国之音高速入口](https://x3.cx/123)
+### [美国之音高速入口](https://bitbucket.org/ewwmakye/mo/src/master/)
 
 ***
 
