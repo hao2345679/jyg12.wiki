@@ -24,7 +24,7 @@ https://cut.gt/juyuange
 
 ### [聚缘阁视频网站](https://3214.sg4r.cf/)
 
-### [动态网高速入口](https://3214.haa4.ml/3254/u44324p)
+### [动态网高速入口](https://3214.haa4.tk/3254/u44324p)
 
 ### [无界网高速入口](https://3214.haa4.ml/3254/a12t)
 
