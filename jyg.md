@@ -24,15 +24,15 @@ https://cut.gt/juyuange
 
 
 
-### [动态网高速入口](https://69.ouop.tk/32656/u44774p)
+### [动态网高速入口](https://69.ouop.tk/32656/u44774e)
 
-### [无界网高速入口](https://25.ouop.tk/32656/u12t)
+### [无界网高速入口](https://25.ouop.tk/32656/u12e)
 
-### [新唐人高速入口](https://aa5ca.mop9.cf/32656/t5t)
+### [新唐人高速入口](https://aa5ca.mkii.ml/32656/t5e)
 
-### [大纪元高速入口](https://aa5ca.caww3.tk/32656/g7t)
+### [大纪元高速入口](https://aa5ca.mkii.ml/32656/g7e)
 
-### [退党网高速入口](https://aa5ca.bfoo.gq/32656/d8g)
+### [退党网高速入口](https://aa5ca.mkii.ml/32656/d8g)
 
 ### [明慧网高速入口](https://aa5cae.mkii.ga.tk/32684/e3g)
 
