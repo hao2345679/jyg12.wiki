@@ -24,23 +24,23 @@ https://cut.gt/juyuange
 
 
 
-### [动态网高速入口](https://aa5c.abbe4.tk/32656/u44774p)
+### [动态网高速入口](https://aa5ca.abbe4.tk/32656/u44774p)
 
-### [无界网高速入口](https://aa5c.abbe4.tk/32656/u12t)
+### [无界网高速入口](https://aa5ca.abbe4.tk/32656/u12t)
 
-### [新唐人高速入口](https://aa5c.mop9.cf/32656/t5t)
+### [新唐人高速入口](https://aa5ca.mop9.cf/32656/t5t)
 
-### [大纪元高速入口](https://aa5c.caww3.tk/32656/g7t)
+### [大纪元高速入口](https://aa5ca.caww3.tk/32656/g7t)
 
-### [退党网高速入口](https://aa5c.bfoo.gq/32656/d8g)
+### [退党网高速入口](https://aa5ca.bfoo.gq/32656/d8g)
 
-### [明慧网高速入口](https://aa5ca.mkii.ga.tk/32684/e3g)
+### [明慧网高速入口](https://aa5cae.mkii.ga.tk/32684/e3g)
 
-### [阿波罗高速入口](https://aa5ca.mkii.ga/32954/e13a)
+### [阿波罗高速入口](https://aa5cae.mkii.ga/32954/e13a)
 
-### [看中国高速入口](https://aa5a.mkii.ga/326654/e11n)
+### [看中国高速入口](https://aa5ae.mkii.ga/326654/e11n)
 
-### [美国之音高速入口](https://aa5ca.abbe4.tk/32654/e18m)
+### [美国之音高速入口](https://aa5cae.abbe4.tk/32654/e18m)
 
 ***
 
