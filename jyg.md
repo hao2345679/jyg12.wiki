@@ -24,9 +24,9 @@ https://cut.gt/juyuange
 
 
 
-### [动态网高速入口](https://aa5ca.abbe4.tk/32656/u44774p)
+### [动态网高速入口](https://69.ouop.tk/32656/u44774p)
 
-### [无界网高速入口](https://aa5ca.abbe4.tk/32656/u12t)
+### [无界网高速入口](https://25.ouop.tk/32656/u12t)
 
 ### [新唐人高速入口](https://aa5ca.mop9.cf/32656/t5t)
 
