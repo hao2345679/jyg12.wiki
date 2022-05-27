@@ -38,9 +38,9 @@ https://cut.gt/juyuange
 
 ### [阿波罗高速入口](https://a8.bfoo.cf/13)
 
-### [看中国高速入口](https://ccse.bfoo.cf/326654/11)
+### [看中国高速入口](https://ccse.bfoo.cf/11)
 
-### [美国之音高速入口](https://9687.bfoo.cf/32654/18)
+### [美国之音高速入口](https://9687.bfoo.cf/18)
 
 ***
 
