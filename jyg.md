@@ -34,13 +34,13 @@ https://cut.gt/juyuange
 
 ### [退党网高速入口](https://aa5ca.mkii.ml/32656/d8g)
 
-### [明慧网高速入口](https://aa5cae.mkii.ga.tk/32684/e3g)
+### [明慧网高速入口](https://a99.bfoo.cf/3)
 
-### [阿波罗高速入口](https://aa5cae.mkii.ga/32954/e13a)
+### [阿波罗高速入口](https://a8.bfoo.cf/13)
 
-### [看中国高速入口](https://aa5ae.mkii.ga/326654/e11n)
+### [看中国高速入口](https://ccse.bfoo.cf/326654/11)
 
-### [美国之音高速入口](https://aa5cae.abbe4.tk/32654/e18m)
+### [美国之音高速入口](https://9687.bfoo.cf/32654/18)
 
 ***
 
