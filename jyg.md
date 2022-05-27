@@ -24,11 +24,11 @@ https://cut.gt/juyuange
 
 
 
-### [动态网高速入口](https://69.ouop.tk/32656/u44774e)
+### [动态网高速入口](https://69.bfoo.ga/6)
 
-### [无界网高速入口](https://25.ouop.tk/32656/u12e)
+### [无界网高速入口](https://25.bfoo.ga/2)
 
-### [新唐人高速入口](https://aa5ca.mkii.ml/32656/t5e)
+### [新唐人高速入口](https://a321.bfoo.ga/5)
 
 ### [大纪元高速入口](https://547.bfoo.cf/7)
 
