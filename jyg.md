@@ -22,7 +22,7 @@ https://cut.gt/juyuange
 
 一键点击 轻松翻墙
 
-### [聚缘阁禁闻导航](https://32432.abbe4.tk/25588/j20e)
+
 
 ### [动态网高速入口](https://32432.abbe4.tk/32654/u44774p)
 
