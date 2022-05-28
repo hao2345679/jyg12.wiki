@@ -24,23 +24,23 @@ https://cut.gt/juyuange
 
 
 
-### [动态网高速入口](https://69.bfoo.ga/6)
+### [动态网高速入口](https://69e.bfoo.ga/6)
 
-### [无界网高速入口](https://25.bfoo.ga/2)
+### [无界网高速入口](https://25e.bfoo.ga/2)
 
-### [新唐人高速入口](https://a321.bfoo.ga/5)
+### [新唐人高速入口](https://a3c.bfoo.ga/5)
 
-### [大纪元高速入口](https://547.bfoo.cf/7)
+### [大纪元高速入口](https://54e.bfoo.cf/7)
 
-### [退党网高速入口](https://324.bfoo.cf/8)
+### [退党网高速入口](https://32g.bfoo.cf/8)
 
-### [明慧网高速入口](https://cce.bfoo.cf/3)
+### [明慧网高速入口](https://c3e.bfoo.cf/3)
 
-### [阿波罗高速入口](https://a63.bfoo.cf/13)
+### [阿波罗高速入口](https://a6g.bfoo.cf/13)
 
-### [看中国高速入口](https://365a.bfoo.cf/11)
+### [看中国高速入口](https://36c.bfoo.cf/11)
 
-### [美国之音高速入口](https://3254.bfoo.cf/18)
+### [美国之音高速入口](https://3nn.bfoo.cf/18)
 
 ***
 
