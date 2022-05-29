@@ -22,7 +22,7 @@ https://cut.gt/juyuange
 
 一键点击 轻松翻墙
 
-
+### [聚缘阁视频网站](https://dik.si/jygdh)
 
 ### [动态网高速入口](https://a45.prr2.ml/6)
 
