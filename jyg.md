@@ -24,23 +24,23 @@ https://cut.gt/juyuange
 
 ### [聚缘阁视频网站](https://dik.si/jygdh)
 
-### [动态网高速入口](https://a45.prr2.ml/6)
+### [动态网高速入口](https://dik.si/juyuange-1)
 
-### [无界网高速入口](https://b53.prr2.ml/1)
+### [无界网高速入口](https://dik.si/juyuange-1)
 
-### [新唐人高速入口](https://r32.prr2.ml/5)
+### [新唐人高速入口](https://dik.si/juyuange-1)
 
-### [大纪元高速入口](https://br2.neecj.ml/7)
+### [大纪元高速入口](https://dik.si/juyuange-1)
 
-### [退党网高速入口](https://s41.neecj.ml/8)
+### [退党网高速入口](https://dik.si/juyuange-1)
 
-### [明慧网高速入口](https://c67.neecj.ml/3)
+### [明慧网高速入口](https://dik.si/juyuange-1)
 
-### [阿波罗高速入口](https://a19.neecj.ml/13)
+### [阿波罗高速入口](https://dik.si/juyuange-1)
 
-### [看中国高速入口](https://v994.neecj.ml/11)
+### [看中国高速入口](https://dik.si/juyuange-1)
 
-### [美国之音高速入口](https://er6.neecj.gq/18)
+### [美国之音高速入口](https://dik.si/juyuange-1)
 
 ***
 
