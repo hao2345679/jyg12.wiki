@@ -22,6 +22,9 @@ https://cut.gt/juyuange
 
 一键点击 轻松翻墙
 
+### [聚缘阁视频网站](https://cut.webs.com.gt/jygdh)
+
+
 ### [聚缘阁视频网站](https://cut.gt/jyttv)
 
 ### [动态网高速入口](https://dik.si/juyuange-1)
