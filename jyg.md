@@ -25,8 +25,6 @@ https://cut.gt/juyuange
 ### [聚缘阁视频网站](https://cut.webs.com.gt/jygdh)
 
 
-### [聚缘阁视频网站](https://cut.gt/jyttv)
-
 ### [动态网高速入口](https://cut.webs.com.gt/jyg-t1)
 
 ### [无界网高速入口](https://cut.webs.com.gt/jyg-t1)
