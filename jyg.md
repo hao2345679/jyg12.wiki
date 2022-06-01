@@ -37,11 +37,11 @@ https://cut.gt/juyuange
 
 ### [明慧网高速入口](https://cut.pewe.gq/6/63654/e3t)
 
-### [阿波罗高速入口](https://cut.pewe.gq/6/63654/e445t)
+### [阿波罗高速入口](https://cut.pewe.gq/6/63654/e13t)
 
 ### [看中国高速入口](https://cut.pewe.gq/6/63654/e11t)
 
-### [美国之音高速入口](https://cut.webs.com.gt/jyg-t1)
+### [美国之音高速入口](https://cut.pewe.gq/6/63654/e18t)
 
 ***
 
