@@ -29,7 +29,7 @@ https://cut.gt/juyuange
 
 ### [无界网高速入口](https://dik.si/juyuange-1)
 
-### [新唐人高速入口](https://dik.si/juyuange-1)
+### [新唐人高速入口](https://goo.by/jyg6)
 
 ### [大纪元高速入口](https://dik.si/juyuange-1)
 
