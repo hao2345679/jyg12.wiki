@@ -16,7 +16,7 @@
 ***
 【重要公告】本站新的网址：
 
-https://cut.gt/juyuange
+https://goo.gs/juyuange
 
 ***
 
