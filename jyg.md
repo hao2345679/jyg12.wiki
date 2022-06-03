@@ -22,7 +22,7 @@ https://goo.gs/juyuange
 
 一键点击 轻松翻墙
 
-### [聚缘阁视频网站](https://dik.si/juyuange-1)
+### [聚缘阁视频网站]([https://goo.by/jygtv)
 
 
 ### [动态网高速入口](https://dik.si/juyuange-1)
