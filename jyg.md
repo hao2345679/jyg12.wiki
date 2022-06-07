@@ -22,14 +22,14 @@ https://goo.gs/juyuange
 
 一键点击 轻松翻墙
 
-### [聚缘阁视频网站](https://goo.by/jygtv)
+### [聚缘阁视频网站](https://cut.webs.com.gt/66-t1)
 
 
 ### [动态网高速入口](https://dik.si/juyuange-1)
 
-### [无界网高速入口](https://goo.by/go1)
+### [无界网高速入口](https://cut.webs.com.gt/66-t1)
 
-### [新唐人高速入口](https://goo.by/jyg6)
+### [新唐人高速入口](https://cut.webs.com.gt/66-t1)
 
 ### [大纪元高速入口](https://dik.si/juyuange-1)
 
