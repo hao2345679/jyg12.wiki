@@ -22,26 +22,26 @@ https://goo.gs/juyuange
 
 一键点击 轻松翻墙
 
-### [聚缘阁视频网站](https://cut.webs.com.gt/66-t1)
+### [聚缘阁视频网站](https://cut.webs.com.gt/juyuang-1)
 
 
-### [动态网高速入口](https://dik.si/juyuange-1)
+### [动态网高速入口](https://cut.webs.com.gt/juyuang-1)
 
-### [无界网高速入口](https://cut.webs.com.gt/66-t1)
+### [无界网高速入口](https://cut.webs.com.gt/juyuang-1)
 
-### [新唐人高速入口](https://cut.webs.com.gt/66-t1)
+### [新唐人高速入口](https://cut.webs.com.gt/juyuang-1)
 
-### [大纪元高速入口](https://dik.si/juyuange-1)
+### [大纪元高速入口](https://cut.webs.com.gt/juyuang-1)
 
-### [退党网高速入口](https://dik.si/juyuange-1)
+### [退党网高速入口](https://cut.webs.com.gt/juyuang-1)
 
-### [明慧网高速入口](https://dik.si/juyuange-1)
+### [明慧网高速入口](https://cut.webs.com.gt/juyuang-1)
 
-### [阿波罗高速入口](https://dik.si/juyuange-1)
+### [阿波罗高速入口](https://cut.webs.com.gt/juyuang-1)
 
-### [看中国高速入口](https://dik.si/juyuange-1)
+### [看中国高速入口](https://cut.webs.com.gt/juyuang-1)
 
-### [美国之音高速入口](https://dik.si/juyuange-1)
+### [美国之音高速入口](https://cut.webs.com.gt/juyuang-1)
 
 ***
 
