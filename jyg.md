@@ -22,26 +22,26 @@ https://goo.gs/juyuange
 
 一键点击 轻松翻墙
 
-### [聚缘阁视频网站](https://cut.webs.com.gt/juyuang-1)
+### [聚缘阁视频网站](https://j224.prcca.cf/cccc/g75559m)
 
 
-### [动态网高速入口](https://cut.webs.com.gt/juyuang-1)
+### [动态网高速入口](https://j224.prcca.cf/cccc/g75559m)
 
-### [无界网高速入口](https://cut.webs.com.gt/juyuang-1)
+### [无界网高速入口](https://j224.prcca.cf/cccc/g2m)
 
-### [新唐人高速入口](https://cut.webs.com.gt/juyuang-1)
+### [新唐人高速入口](https://j224.prcca.cf/cccc/g5m)
 
-### [大纪元高速入口](https://cut.webs.com.gt/juyuang-1)
+### [大纪元高速入口](https://j224.prcca.cf/cccc/g7m)
 
-### [退党网高速入口](https://cut.webs.com.gt/juyuang-1)
+### [退党网高速入口](https://j224.prcca.cf/cccc/g8m)
 
-### [明慧网高速入口](https://cut.webs.com.gt/juyuang-1)
+### [明慧网高速入口](https://j224.prcca.cf/cccc/g3m)
 
-### [阿波罗高速入口](https://cut.webs.com.gt/juyuang-1)
+### [阿波罗高速入口](https://j224.prcca.cf/cccc/g13m)
 
-### [看中国高速入口](https://cut.webs.com.gt/juyuang-1)
+### [看中国高速入口](https://j224.prcca.cf/cccc/g11m)
 
-### [美国之音高速入口](https://cut.webs.com.gt/juyuang-1)
+### [美国之音高速入口](https://j224.prcca.cf/cccc/g18m)
 
 ***
 
