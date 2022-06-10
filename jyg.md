@@ -22,7 +22,7 @@ https://goo.gs/juyuange
 
 一键点击 轻松翻墙
 
-### [聚缘阁禁闻导航](https://cut.gt/juyuang-1)
+### [聚缘阁禁闻导航](https://cut.gt/jyg-t1)
 
 ### [动态网高速入口](https://cut.gt/juyuang-1)
 
