@@ -22,25 +22,25 @@ https://goo.gs/juyuange
 
 一键点击 轻松翻墙
 
-### [聚缘阁禁闻导航](https://cut.gt/jyg-t1)
+### [聚缘阁禁闻导航](https://t.hk.uy/bdsn)
 
-### [动态网高速入口](https://cut.gt/juyuang-1)
+### [动态网高速入口](https://cn.hk.uy/TFa)
 
-### [无界网高速入口](https://cut.gt/juyuang-1)
+### [无界网高速入口](https://cn.hk.uy/TFb)
 
-### [新唐人高速入口](https://cut.gt/juyuang-1)
+### [新唐人高速入口](https://cn.hk.uy/TFb)
 
-### [大纪元高速入口](https://cut.gt/juyuang-1)
+### [大纪元高速入口](https://cn.hk.uy/TFb)
 
-### [退党网高速入口](https://cut.gt/juyuang-1)
+### [退党网高速入口](https://cn.hk.uy/TFb)
 
-### [明慧网高速入口](https://cut.gt/juyuang-1)
+### [明慧网高速入口](https://cn.hk.uy/TFb)
 
-### [阿波罗高速入口](https://cut.gt/juyuang-1)
+### [阿波罗高速入口](https://cn.hk.uy/TFb)
 
-### [看中国高速入口](https://cut.gt/juyuang-1)
+### [看中国高速入口](https://cn.hk.uy/TFb)
 
-### [美国之音高速入口](https://cut.gt/juyuang-1)
+### [美国之音高速入口](https://cn.hk.uy/TFb)
 
 ***
 
