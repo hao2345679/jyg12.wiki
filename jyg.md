@@ -26,7 +26,7 @@ https://goo.gs/juyuange
 
 ### [动态网高速入口](https://cn.hk.uy/TFa)
 
-### [无界网高速入口](https://cn.hk.uy/TFb)
+### [无界网高速入口](https://split.to/jyg9))
 
 ### [新唐人高速入口](https://cn.hk.uy/TFb)
 
