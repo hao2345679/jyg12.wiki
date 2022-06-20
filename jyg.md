@@ -28,11 +28,11 @@ https://goo.gs/juyuange
 
 ### [无界网高速入口](https://split.to/jyg9))
 
-### [新唐人高速入口](https://cn.hk.uy/TFb)
+### [新唐人高速入口](https://split.to/juyuange1)
 
-### [大纪元高速入口](https://cn.hk.uy/TFb)
+### [大纪元高速入口](https://split.to/juyuange1)
 
-### [退党网高速入口](https://cn.hk.uy/TFb)
+### [退党网高速入口](https://split.to/juyuange1)
 
 ### [明慧网高速入口](https://cn.hk.uy/TFb)
 
