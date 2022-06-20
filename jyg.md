@@ -34,13 +34,13 @@ https://goo.gs/juyuange
 
 ### [退党网高速入口](https://split.to/juyuange1)
 
-### [明慧网高速入口](https://cn.hk.uy/TFb)
+### [明慧网高速入口](https://split.to/juyuange3)
 
-### [阿波罗高速入口](https://cn.hk.uy/TFb)
+### [阿波罗高速入口](https://split.to/juyuange3)
 
-### [看中国高速入口](https://cn.hk.uy/TFb)
+### [看中国高速入口](https://split.to/juyuange3)
 
-### [美国之音高速入口](https://cn.hk.uy/TFb)
+### [美国之音高速入口](https://split.to/juyuange3)
 
 ***
 
