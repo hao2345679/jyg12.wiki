@@ -24,23 +24,23 @@ https://goo.gs/juyuange
 
 ### [聚缘阁禁闻导航](https://tny.sh/dong9)
 
-### [动态网高速入口](https://tny.sh/juyuange)
+### [动态网高速入口](https://tny.sh/juyuange-1)
 
-### [无界网高速入口](https://split.to/jyg9))
+### [无界网高速入口](https://tny.sh/juyuange-1))
 
-### [新唐人高速入口](https://split.to/juyuange1)
+### [新唐人高速入口](https://tny.sh/juyuange-1)
 
-### [大纪元高速入口](https://split.to/juyuange1)
+### [大纪元高速入口](https://tny.sh/juyuange-1)
 
-### [退党网高速入口](https://split.to/juyuange1)
+### [退党网高速入口](https://tny.sh/juyuange-1)
 
-### [明慧网高速入口](https://split.to/juyuange3)
+### [明慧网高速入口](https://tny.sh/juyuange-1)
 
-### [阿波罗高速入口](https://split.to/juyuange3)
+### [阿波罗高速入口](https://tny.sh/juyuange-1)
 
-### [看中国高速入口](https://split.to/juyuange3)
+### [看中国高速入口](https://tny.sh/juyuange-1)
 
-### [美国之音高速入口](https://split.to/juyuange3)
+### [美国之音高速入口](https://tny.sh/juyuange-1)
 
 ***
 
