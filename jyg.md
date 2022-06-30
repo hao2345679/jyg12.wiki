@@ -32,7 +32,7 @@ https://goo.gs/juyuange
 
 ### [大纪元高速入口](https://cut.tw/juyuange2)
 
-### [退党网高速入口](https://tny.sh/juyuange-1)
+### [退党网高速入口](https://x3.cx/juyuange3)
 
 ### [明慧网高速入口](https://tny.sh/juyuange-1)
 
