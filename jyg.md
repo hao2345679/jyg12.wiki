@@ -30,7 +30,7 @@ https://goo.gs/juyuange
 
 ### [新唐人高速入口](https://x3.cx/juyuange1)
 
-### [大纪元高速入口](https://tny.sh/juyuange-1)
+### [大纪元高速入口](https://cut.tw/juyuange2)
 
 ### [退党网高速入口](https://tny.sh/juyuange-1)
 
