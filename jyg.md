@@ -22,7 +22,7 @@ https://goo.gs/juyuange
 
 一键点击 轻松翻墙
 
-### [聚缘阁禁闻导航](https://tny.sh/dong9)
+### [聚缘阁禁闻导航](https://x3.cx/zhibo)
 
 ### [动态网高速入口](https://tny.sh/juyuange-1)
 
