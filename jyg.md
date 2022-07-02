@@ -22,11 +22,11 @@ https://goo.gs/juyuange
 
 一键点击 轻松翻墙
 
-### [聚缘阁禁闻导航](https://x3.cx/zhibo)
+### [聚缘阁禁闻导航](https://x3.cx/juyuange1)
 
-### [动态网高速入口](https://tny.sh/juyuange-1)
+### [动态网高速入口](https://x3.cx/juyuange1)
 
-### [无界网高速入口](https://tny.sh/juyuange-1))
+### [无界网高速入口](https://x3.cx/juyuange1)
 
 ### [新唐人高速入口](https://x3.cx/juyuange1)
 
