@@ -11,8 +11,6 @@
 ### [聚缘阁代理安卓j509版隆重推出](https://gitlab.com/j25414/jyg/-/raw/master/j509.apk)2022/7/3
 
 
-### 无需技术制作聚缘阁代理教程[下载](https://gitlab.com/j25414/jyg/-/raw/master/jygdl.rar)  ![](http://daohang.juyuange.eu.org/j2.gif)
-
 ***
 【重要公告】本站新的网址：
 
