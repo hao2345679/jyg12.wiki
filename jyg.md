@@ -28,7 +28,7 @@ https://goo.gs/juyuange
 
 ### [无界网高速入口](https://x3.cx/juyuange1)
 
-### [新唐人高速入口](https://x3.cx/juyuange1)
+### [新唐人高速入口](https://cut.tw/d-xtr)
 
 ### [大纪元高速入口](https://cut.tw/juyuange2)
 
