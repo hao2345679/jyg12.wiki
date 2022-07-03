@@ -32,13 +32,13 @@ https://goo.gs/juyuange
 
 ### [退党网高速入口](https://x3.cx/juyuange3)
 
-### [明慧网高速入口](https://tny.sh/juyuange-1)
+### [明慧网高速入口](https://x3.cx/juyuange1)
 
-### [阿波罗高速入口](https://tny.sh/juyuange-1)
+### [阿波罗高速入口](https://x3.cx/juyuange1)
 
-### [看中国高速入口](https://tny.sh/juyuange-1)
+### [看中国高速入口](https://x3.cx/juyuange1)
 
-### [美国之音高速入口](https://tny.sh/juyuange-1)
+### [美国之音高速入口](https://x3.cx/juyuange1)
 
 ***
 
