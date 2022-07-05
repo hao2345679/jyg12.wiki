@@ -24,7 +24,7 @@ https://goo.gs/juyuange
 
 ### [动态网高速入口](https://x3.cx/juyuange1)
 
-### [无界网高速入口](https://x3.cx/juyuange1)
+### [聚缘阁视频网站](https://x3.cx/jtv)
 
 ### [新唐人高速入口](https://cut.tw/d-xtr)
 
