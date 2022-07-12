@@ -20,11 +20,11 @@ https://goo.gs/juyuange
 
 一键点击 轻松翻墙
 
-### [聚缘阁禁闻导航](https://x3.cx/juyuange1)
+### [聚缘阁禁闻导航](https://x3.cx/juyuange3)
 
-### [动态网高速入口](https://x3.cx/juyuange1)
+### [动态网高速入口](https://x3.cx/juyuange3)
 
-### [聚缘阁视频网站](https://x3.cx/juyuange1)
+### [聚缘阁视频网站](https://x3.cx/juyuange3)
 
 ### [新唐人高速入口](https://x3.cx/juyuange3)
 
@@ -32,13 +32,13 @@ https://goo.gs/juyuange
 
 ### [退党网高速入口](https://x3.cx/juyuange3)
 
-### [明慧网高速入口](https://x3.cx/juyuange1)
+### [明慧网高速入口](https://x3.cx/juyuange3)
 
-### [阿波罗高速入口](https://x3.cx/juyuange1)
+### [阿波罗高速入口](https://x3.cx/juyuange3)
 
-### [看中国高速入口](https://x3.cx/juyuange1)
+### [看中国高速入口](https://x3.cx/juyuange3)
 
-### [美国之音高速入口](https://x3.cx/juyuange1)
+### [美国之音高速入口](https://x3.cx/juyuange3)
 
 ***
 
