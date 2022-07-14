@@ -26,7 +26,7 @@ https://goo.gs/juyuange
 
 ### [聚缘阁视频网站](https://x3.cx/juyuange3)
 
-### [新唐人高速入口](https://x3.cx/juyuange3)
+### [新唐人高速入口](https://cut.tw/juyuange2)
 
 ### [大纪元高速入口](https://cut.tw/juyuange2)
 
