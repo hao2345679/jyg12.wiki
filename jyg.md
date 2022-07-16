@@ -22,15 +22,15 @@ https://goo.gs/juyuange
 
 ### [聚缘阁禁闻导航](https://x3.cx/juyuange3)
 
-### [动态网高速入口](https://x3.cx/juyuange3)
+### [动态网高速入口](https://x3.cx/juyuange1)
 
-### [聚缘阁视频网站](https://x3.cx/juyuange3)
+### [聚缘阁视频网站](https://x3.cx/juyuange1)
 
 ### [新唐人高速入口](https://cut.tw/juyuange2)
 
 ### [大纪元高速入口](https://cut.tw/juyuange2)
 
-### [退党网高速入口](https://x3.cx/juyuange3)
+### [退党网高速入口](https://x3.cx/juyuange1)
 
 ### [明慧网高速入口](https://x3.cx/juyuange3)
 
