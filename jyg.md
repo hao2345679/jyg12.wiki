@@ -14,7 +14,7 @@
 ***
 【重要公告】本站新的网址：
 
-https://goo.gs/juyuange
+https://hby.tn/juyuange
 
 ***
 
