@@ -20,25 +20,25 @@ https://hby.tn/juyuange
 
 一键点击 轻松翻墙
 
-### [聚缘阁禁闻导航](https://x3.cx/juyuange3)
+### [聚缘阁禁闻导航](https://hby.tn/juyuange1)
 
-### [动态网高速入口](https://x3.cx/juyuange1)
+### [动态网高速入口](https://hby.tn/juyuange1)
 
-### [聚缘阁视频网站](https://x3.cx/juyuange1)
+### [聚缘阁视频网站](https://hby.tn/juyuange1)
 
-### [新唐人高速入口](https://cut.tw/juyuange2)
+### [新唐人高速入口](https://hby.tn/juyuange1)
 
-### [大纪元高速入口](https://cut.tw/juyuange2)
+### [大纪元高速入口](https://hby.tn/juyuange1)
 
-### [退党网高速入口](https://x3.cx/juyuange1)
+### [退党网高速入口](https://hby.tn/juyuange1)
 
-### [明慧网高速入口](https://x3.cx/juyuange3)
+### [明慧网高速入口](https://hby.tn/juyuange1)
 
-### [阿波罗高速入口](https://x3.cx/juyuange3)
+### [阿波罗高速入口](https://hby.tn/juyuange1)
 
-### [看中国高速入口](https://x3.cx/juyuange3)
+### [看中国高速入口](https://hby.tn/juyuange1)
 
-### [美国之音高速入口](https://x3.cx/juyuange3)
+### [美国之音高速入口](https://hby.tn/juyuange1)
 
 ***
 
