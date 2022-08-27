@@ -20,7 +20,7 @@ https://hby.tn/juyuange
 
 一键点击 轻松翻墙
 
-### [聚缘阁禁闻导航](https://hby.tn/juyuange1)
+### [聚缘阁禁闻导航](https://lihi2.cc/Er0u0)
 
 ### [动态网高速入口](https://hby.tn/juyuange1)
 
