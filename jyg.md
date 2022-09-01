@@ -22,7 +22,7 @@ https://hby.tn/juyuange
 
 ### [聚缘阁禁闻导航](https://lihi2.cc/Er0u0)
 
-### [动态网高速入口](https://hby.tn/juyuange1)
+### [动态网高速入口](https://lihi3.cc/ruEaA)
 
 ### [聚缘阁视频网站](https://hby.tn/juyuange1)
 
